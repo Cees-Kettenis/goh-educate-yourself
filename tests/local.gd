@@ -128,6 +128,19 @@ func run():
 			"moving", "bonus", "setback":
 				if game.s.phase == "setback":
 					setback = true
+				if plays == 1 and game.s.phase == "moving":
+					key(KEY_ESCAPE)
+					var step = game.world.movement.get_total_elapsed_time()
+					var advance = net.advance
+					await process_frame
+					await process_frame
+					assert(
+						(
+							net.advance == advance
+							and game.world.movement.get_total_elapsed_time() == step
+						)
+					)
+					key(KEY_ESCAPE)
 				net.advance = 0.00001
 			"question":
 				if plays == 1:
@@ -138,6 +151,14 @@ func run():
 					assert(
 						actions.any(func(b): return b.text.begins_with("Passport") and b.disabled)
 					)
+					var remaining = net.time_left_ms()
+					press(game.overlay, "How to play")
+					OS.delay_msec(25)
+					await process_frame
+					assert(net.time_left_ms() == remaining)
+					key(KEY_ESCAPE)
+					net.command("answer", 0)
+					assert(game.s.phase == "question")
 					net.publish()
 					assert(game.overlay and not game.ui.visible and net.phase_end_ms == deadline)
 					key(KEY_ESCAPE)
@@ -153,6 +174,8 @@ func run():
 							1
 							if (
 								game.s.picture.is_empty()
+								or game.s.picture == "coast"
+								or game.s.picture.begins_with("sound-")
 								or game.s.picture.begins_with("item-")
 								or game.s.picture.begins_with("flag-")
 							)
@@ -185,11 +208,37 @@ func run():
 				assert(game.s.phase == "lobby")
 				press(game.ui, "Back")
 				assert(game.screen == "home")
-				print("Completed a six-player game and reviewed missed answers.")
+				check_lan_menu(game)
+				print("Completed a six-player game, reviewed missed answers and checked LAN menus.")
 				quit()
 				return
 	printerr("Local match did not finish")
 	quit(1)
+
+
+func check_lan_menu(game):
+	var net = game.net
+	net.host(false)
+	net.command("start")
+	var race = net.race
+	net.mode = "guest"
+	key(KEY_ESCAPE)
+	press(game.overlay, "Leave game")
+	var confirm = game.overlay
+	race.player().pos = 1
+	race.s.specials[1] = ""
+	race.ask(0)
+	net.sync(net.PROTOCOL, race.s.duplicate(true), 12000)
+	game.update_menu_clock()
+	assert(game.overlay == confirm and not game.ui.visible)
+	assert(game.menu_clock.text.contains("LAN") and net.paused_at < 0)
+	press(game.overlay, "Stay")
+	race.resolve_answer(-1)
+	net.sync(net.PROTOCOL, race.s.duplicate(true), 5000)
+	assert(game.overlay and not game.ui.visible)
+	key(KEY_ESCAPE)
+	assert(game.ui.visible and game.s.phase == "reveal")
+	net.close()
 
 
 func key(code):

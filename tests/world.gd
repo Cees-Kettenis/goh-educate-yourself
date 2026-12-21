@@ -13,6 +13,7 @@ func run():
 	var world = World.new()
 	root.add_child(world)
 	var routes = {}
+	var combinations = {}
 	var coasts = {}
 	var min_sea = 10
 	for i in Race.COUNTRIES.size():
@@ -27,8 +28,18 @@ func run():
 		world.menu(i)
 		world.board(game.s)
 		assert(world.spots.size() == 71)
-		assert(world.scenery.houses_built <= 720)
+		assert(world.scenery.houses_built <= 2 * ceili(game.s.length / 10.0))
 		assert(is_equal_approx(world.unit * world.map_root.scale.x, World.TILE_SIZE))
+		var visits = world.scenery.scene_order.duplicate()
+		visits.sort()
+		assert(visits.size() >= 4 and not combinations.has(visits), d.name)
+		combinations[visits] = true
+		for kind in visits:
+			assert(visits.count(kind) == 1)
+			var stop = world.scenery.get_node_or_null("Visit_" + kind)
+			assert(stop and stop.get_child_count() > 0, d.name + " " + kind)
+		assert(world.weather.season == Destinations.visits[d.code][0])
+		world.weather.advance(.1, Vector3.ZERO, true)
 		var coast_key = hash(world.atlas.coasts)
 		var route_key = hash(world.atlas.route.get_baked_points())
 		assert(not coasts.has(coast_key) and not routes.has(route_key))
@@ -39,8 +50,10 @@ func run():
 			if child.name.begins_with("Coast_"):
 				assert(not seen.has(child.name))
 				seen[child.name] = true
+		if d.code in world.scenery.INLAND:
+			assert(not seen.has("Coast_whale") and not seen.has("Coast_palm"))
 		min_sea = mini(min_sea, seen.size())
-		assert(seen.size() <= 10)
+		assert(seen.size() <= ceili(game.s.length / 10.0))
 		if i % 10 == 0:
 			print(d.name, " checked")
 		await process_frame

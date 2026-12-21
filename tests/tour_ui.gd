@@ -59,6 +59,13 @@ func run():
 	race.s.chosen = 0
 	net.publish()
 	net.advance = .001
+	press(game.ui, "Esc")
+	press(game.overlay, "Leave game")
+	await process_frame
+	await process_frame
+	assert(game.overlay and net.s.phase == "reveal" and net.advance == .001)
+	press(game.overlay, "Stay")
+	press(game.overlay, "Back to game")
 	await process_frame
 	await process_frame
 	assert(net.s.phase == "over" and not game.tour.profile.checkpoint)
@@ -90,10 +97,11 @@ func run():
 					press(game.overlay, "Show next stop")
 					assert(game.travel.code == "MY")
 					press(game.ui, "Goals and rewards")
-					press(game.overlay, "Start a new race")
+					press(game.overlay, "Back")
+					press(game.travel.ticket, "New game")
 					assert(game.tour.profile.checkpoint.round == 2)
 					game.dismiss()
-					press(game.ui, "Resume")
+					press(game.travel.ticket, "Resume")
 					assert(net.s.tiles == layout and net.s.round == 2)
 					resumed = true
 				net.command("roll")
@@ -118,7 +126,7 @@ func run():
 				assert(game.wardrobe.look == ["MY", "MY", "MY"])
 				check_traveller_card(game)
 				check_finish_choices(game)
-				check_region_unlock(game)
+				await check_region_unlock(game)
 				press(game.ui, "Esc")
 				press(game.overlay, "My collection")
 				press(game.ui, "Trophy case")
@@ -171,6 +179,21 @@ func run():
 	quit(1)
 
 
+func check_restart(game):
+	var previous = game.net.s
+	var stars = game.tour.star_count()
+	press(game.ui, "Esc")
+	press(game.overlay, "Leave game")
+	press(game.overlay, "Leave")
+	press(game.travel.ticket, "New game")
+	assert(game.tour.profile.checkpoint.layout_seed == previous.layout_seed)
+	press(game.overlay, "Start new game")
+	var fresh = game.net.s
+	assert(fresh.tour.code == previous.tour.code and fresh.tour.cup == previous.tour.cup)
+	assert(fresh.layout_seed != previous.layout_seed and fresh.round == 1)
+	assert(fresh.players[0].total == 0 and game.tour.star_count() == stars)
+
+
 func check_region_unlock(game):
 	game.travel.select("MY")
 	game.travel.select("JP")
@@ -184,6 +207,7 @@ func check_region_unlock(game):
 	game.travel.open("MY")
 	assert(not game.tour.can_visit("JP"))
 	press(game.ui, "Race in the Southeast Asia Cup")
+	check_restart(game)
 	var race = game.net.race
 	assert(race.s.tour.cup == 0 and race.s.players.size() == 3)
 	var events = race.s.tour.events
@@ -196,23 +220,30 @@ func check_region_unlock(game):
 		race.landed()
 		game.net.publish()
 		assert(game.s.phase == "event")
-		var event = game.overlay.get_child(0).get_child(0)
+		var event = game.ui.find_child("CupEvent", true, false)
 		assert(event.code == events[pos])
 		if i == 2:
-			press(game.overlay, "Pass")
+			press(event, "Pass")
 		else:
-			press(game.overlay, "Play event")
+			press(event, "Play event")
+			press(game.ui, "Esc")
+			var frozen = game.net.match_time_ms()
+			await process_frame
+			await process_frame
+			assert(game.net.match_time_ms() == frozen and game.s.phase == "event")
+			press(game.overlay, "Back to game")
+			assert(event.is_visible_in_tree() and not event.puzzle.finished)
 			if i == 0:
-				event.puzzle.opens = Time.get_ticks_msec()
+				event.puzzle.opens = game.net.match_time_ms()
 				event.tick(event.puzzle.opens)
 				for tile in event.puzzle.answer:
 					event.tiles[tile].pressed.emit()
-				press(game.overlay, "Check")
+				press(event, "Check")
 				assert(event.puzzle.won)
 			else:
 				event.tick(event.puzzle.deadline)
 				assert(not event.puzzle.won)
-			press(game.overlay, "Continue")
+			press(event, "Continue")
 		assert(not game.overlay and game.tour.star_count() == stars)
 		assert(race.s.players[0].pos == pos + (3 if i == 0 else 0))
 		assert(race.s.phase == ("bonus" if i == 0 else "roll"))
@@ -236,6 +267,8 @@ func check_finish_choices(game):
 	for attempt in 3:
 		game.travel.select("SG")
 		game.travel.launch()
+		if attempt == 1:
+			check_restart(game)
 		var race = game.net.race
 		if attempt == 2:
 			# An earlier streak still qualifies after a miss resets the active streak.

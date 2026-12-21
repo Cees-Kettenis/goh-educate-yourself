@@ -7,7 +7,7 @@ signal left(reason: String)
 const Race = preload("res://game/race.gd")
 const PORT = 37951
 const DISCOVERY = 37952
-const PROTOCOL = "goh-trivia-14"
+const PROTOCOL = "goh-trivia-15"
 var race = Race.new()
 var persist := true
 var save_dir = "user://"
@@ -19,6 +19,8 @@ var peer: ENetMultiplayerPeer
 var next_scan := 0
 var deadline := 0
 var phase_end_ms := 0
+var paused_at := -1
+var paused_ms := 0
 var advance := 0.0
 var local_id := 1
 var gear := 0
@@ -40,7 +42,7 @@ func join_traveller(animal: int, style: int, items: Array, alias_name: String):
 		return
 	if (
 		animal < 0
-		or animal >= Race.NAMES.size()
+		or animal not in Race.CAST
 		or style < 0
 		or style >= Race.Cup.FIRST_MEDAL + Race.Cup.ENAMEL.size()
 	):
@@ -87,6 +89,8 @@ func _ready():
 
 func close():
 	mode = "off"
+	paused_at = -1
+	paused_ms = 0
 	advance = 0
 	phase_end_ms = 0
 	udp.close()
@@ -198,6 +202,8 @@ func _disconnected(id: int):
 
 
 func command(op: String, value := 0):
+	if paused_at >= 0:
+		return
 	if mode == "guest":
 		request.rpc_id(1, s.seq, op, value)
 	elif mode in ["local", "host"]:
@@ -219,15 +225,30 @@ func _apply(id: int, op: String, value: int):
 		publish()
 
 
+func pause_local(paused: bool):
+	if mode != "local" or paused == (paused_at >= 0):
+		return
+	if paused:
+		paused_at = Time.get_ticks_msec()
+	else:
+		paused_ms += Time.get_ticks_msec() - paused_at
+		paused_at = -1
+
+
+# Question, timeout reveal and cup event deadlines share the same match clock.
+func match_time_ms() -> int:
+	return (paused_at if paused_at >= 0 else Time.get_ticks_msec()) - paused_ms
+
+
 func time_left_ms() -> int:
-	return maxi(0, phase_end_ms - Time.get_ticks_msec())
+	return maxi(0, phase_end_ms - match_time_ms())
 
 
 func expire_phase() -> bool:
 	if phase_end_ms == 0 or time_left_ms() > 0 or mode not in ["local", "host"]:
 		return false
 	if race.s.phase == "question":
-		race.resolve_answer(-1)
+		race.expire_question()
 	else:
 		race.finish_reveal()
 	publish()
@@ -241,7 +262,7 @@ func publish():
 			advance = Race.ROLL_SECONDS + 0.18
 		elif race.s.phase in Race.MOVE_PHASES:
 			advance = (
-				Race.roll_duration(race.s.phase)
+				Race.movement_delay(race.s)
 				+ Race.Cup.flight_time(race.s)
 				+ absi(race.player().pos - race.s.origin) * Race.STEP_SECONDS
 				+ 0.32
@@ -254,12 +275,14 @@ func publish():
 			else:
 				advance /= Race.BOT_SPEED
 		if race.s.phase == "question":
-			phase_end_ms = Time.get_ticks_msec() + Race.QUESTION_MS
+			phase_end_ms = match_time_ms() + Race.QUESTION_MS
 		elif race.s.phase == "reveal" and race.s.chosen == -1:
-			phase_end_ms = Time.get_ticks_msec() + Race.TIMEOUT_REVEAL_MS
+			phase_end_ms = match_time_ms() + Race.TIMEOUT_REVEAL_MS
 		else:
 			phase_end_ms = 0
-	race.s.seq += 1
+	# Simultaneous submissions may refer to the same question snapshot.
+	if race.s.phase != "question" or s.get("phase") != "question":
+		race.s.seq += 1
 	s = race.s.duplicate(true)
 	if mode == "host":
 		sync.rpc(PROTOCOL, s, time_left_ms())
@@ -280,6 +303,8 @@ func sync(version: String, state: Dictionary, remaining_ms: int):
 
 
 func _process(delta):
+	if paused_at >= 0:
+		return
 	expire_phase()
 	if advance > 0:
 		advance -= delta

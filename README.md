@@ -14,11 +14,21 @@ You go first. The computer rival rolls and moves automatically. Rivals get sligh
 
 Each country has three permanent stars. Win the race for the first. Get at least 60% correct in a win for the second. For the third, get three correct answers in a row at any point in the race and win. Once you’ve hit three in a row, later misses and timeouts won’t undo it. You can earn all three in one race or collect them across separate wins.
 
+After leaving a race, choose **Resume** on the country card to continue or **New game** to restart that race or cup. Confirming a restart replaces your saved turn and keeps your earned stars and rewards.
+
 Choose **Goals & rewards** to preview the clothing for each star. The results screen shows your best streak, accuracy and new rewards. Choose **Try outfit** to see your traveller wearing the new pieces or **Continue travelling** to return to the globe.
 
 Your knowledge points become XP when the race ends. **My collection** shows your 3D souvenirs, passport clues, topic scores and gear. Missed local questions can return only on their own country’s board after an intervening trip. General questions can return on any board that includes them. A correct comeback earns two extra points.
 
+### Travel room and discoveries
+
+Open **Esc → My collection → Travel room**. The room displays your latest souvenirs, trophies and a wall map of countries you have won. Click the wardrobe to change clothes. **Postcards** opens your album with your current traveller beside each destination. Each save keeps its own album.
+
+Postcards appear briefly before selected rolls. They never pause play or change the question draw. They draw on local teaching notes, so you might recognise a fact later.
+
 ### Dress your traveller
+
+Choose from Jia Ren, Cees, Faris, Bexter, Jayid and Anne. Old profiles using a retired animal switch to Jia Ren and keep their name, clothing and progress. In shared-PC play, selecting another player's character swaps the two animals.
 
 Each country has a matching three-piece outfit. Each permanent star unlocks a specific piece, even if you earn the stars on different visits.
 
@@ -68,6 +78,17 @@ Choose **Multiplayer** then **Host LAN** for a game on a trusted local network. 
 
 If discovery fails, check that the devices can reach each other. The host uses UDP 37951 for the game and UDP 37952 for discovery. LAN play has no password or encryption. A guest who disconnects during a race hands their piece to the host until the next lobby. Closing the host ends the game.
 
+### Party rounds
+
+Before starting a multiplayer race, the host can switch on **Party rounds**. Starting on turn 2, every third round includes shared questions. END stays individual. On LAN each player clicks an answer. On one PC each player has four keys in A, B, C, D order, shown beside their name. You can also click for the first local player still thinking.
+
+Everyone has the same 15 seconds. The host reveals the result after all participating players lock in or time runs out. The roller still earns normal points and movement, and only the roller risks a penalty. Extra points count toward the multiplayer tiebreak.
+
+- **Everyone** gives each correct player 2 extra points.
+- **Duel** gives 2 extra points to the only correct player in a pair.
+- **Team up** gives both partners 2 extra points if both get it right.
+- **Steal** gives 2 extra points to the first correct rival if the roller misses.
+
 ## Rules
 
 In multiplayer, roll once each to set the playing order. Highest goes first and the host shuffles tied players. These rolls do not move pieces. Solo games skip the opening rolls. The numbered player list shows the playing order.
@@ -85,6 +106,12 @@ A roll or bonus move that reaches or passes **END** stops there. Answer a Goh Ed
 | Impossible | 4 | 5 | 1 to 4 | 140 |
 | Goh Educate Yourself | 6 | 8 | 1 to 3 | 93 |
 
+Three optional choices are available once per player per race. Use **How to play → Extra rules** for a reminder.
+
+- **Choose route** appears from space 5 when you have a regular die and both paths are clear. Walk three spaces for Easy or fly five for Impossible instead of rolling. These options override the tile colour. Special effects still apply.
+- **50 / 50** removes two wrong options on an individual question. The clock keeps running.
+- **Risk it** offers a harder question after a correct individual answer worth up to four bonus spaces, provided the bonus would not reach END. Double the movement or lose it. The extra answer counts for points, accuracy and streaks. A miss on this card leaves your next roll alone.
+
 Hover over a numbered space before rolling to see the reward and miss penalty. A **+2** star adds two spaces to a correct answer. It doesn't change the points. A **SAFE** shield prevents a reduced die and a new dunce cap. Shields only appear above Easy. **STAMP** marks a book. Book spaces earn a passport stamp even on a bonus landing. Each player also gets a stamp after their first ordinary question. Read the clue when the stamp appears or open **Passport** between turns. The finish draws from the same 93 Goh cards as the rest of the race. Collecting stamps does not affect the draw.
 
 Each country has 12 collectible clues. Players sharing a PC share a collection. In LAN play each computer keeps its local player’s collection. Your passport persists across matches and is closed during timed questions.
@@ -93,11 +120,11 @@ When time runs out, you forfeit the question and earn no bonus. The correct answ
 
 Miss a Goh Educate Yourself question or let its timer run out and your character wears the pointed **dunce cap**. A shield prevents a new cap but leaves an existing one in place. Your next correct answer at any difficulty removes the cap.
 
-Press **Esc** or click the menu button to see the bonus spaces, special tiles, sound settings, passport, map and rules. Choose **Leave game** to exit. The question timer keeps running while the menu is open.
+Press **Esc** or click the menu button to see the bonus spaces, special tiles, sound settings, passport, map and rules. Choose **Leave game** to exit. World Tour and shared-PC races pause while you use the menu, including question timers and cup events. On LAN the game continues for everyone, and the menu stays open until you close it.
 
 Use the mouse wheel or the + and − keys to zoom. Press **M** or choose **Full map** in the menu to explore the board. Zoom towards the pointer and drag to pan. Press **M** again or choose **Follow** to return to the active player at your previous zoom. Camera controls only affect your own screen.
 
-Zooming in lowers the camera to show the characters in motion. Jayid gallops, Cees runs, Anne the koala bounds along and the hornbill flies. Each character covers a space in the same amount of time.
+Zooming in lowers the camera to show the characters in motion. Jayid gallops, Cees runs and Anne bounds along. Each character covers a space in the same amount of time.
 
 ## Run from source
 
@@ -125,6 +152,8 @@ In free play, while both sources have fresh cards, each draw has an 80% chance o
 World Tour prioritises a fresh local question on arrival, at the finish and in championships. Computer rivals simulate answers and leave your cards in the deck.
 
 Each JSON row holds the difficulty, prompt, correct answer, three alternatives, teaching note, category, source and metadata. The compiler takes a single card per subject from the original country notes and checks for overlapping clues and answers. The original packs remain in `archive/` for reference. The twelve passport clues stay in their existing order, independent of the finish draw.
+
+Each country has a sourced [discovery question](tools/discoveries.txt) and a local food picture round. [Tasting cards](tools/tasting.txt) pair food clues with 3D plate designs, while Malaysia uses its existing hawker plates. The outline round covers 96 countries. [Board profiles](data/visits.json) set the weather and the animated scenes for each country. Bird sounds are synthesized imitations. The written clues work with sound off.
 
 Edit `tools/general.txt` to change shared trivia. The first digit on each line sets difficulty from 0 to 3. The compiler draws alternatives from the same topic and generates nearby numbers for arithmetic. Edit `tools/stories.txt` and `tools/extra.txt` for local stories with explicit alternatives. Use `tools/prompts.txt` to give an existing subject a custom question while keeping the alternatives in its category. All generated files are included for offline play.
 
@@ -154,6 +183,7 @@ godot --headless --script tests/world.gd
 godot --headless --script tests/race.gd
 godot --headless --script tests/tour.gd
 godot --headless --script tests/cups.gd
+godot --headless --script tests/side_trips.gd
 godot --headless --script tests/tour_ui.gd
 godot --headless --script tests/saves.gd
 godot --headless --script tests/challenges.gd

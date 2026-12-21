@@ -4,6 +4,7 @@ const Clothes = preload("res://game/clothes.gd")
 const Race = preload("res://game/race.gd")
 const Pet = preload("res://game/pet.gd")
 const Globe = preload("res://game/globe.gd")
+const Keepsakes = preload("res://game/keepsakes.gd")
 const Vistas = preload("res://game/vistas.gd")
 const Places = preload("res://game/destinations.gd")
 const INK = Color("123651")
@@ -219,8 +220,12 @@ func draw_ticket():
 	for j in 3:
 		star(link, 6 + j * 47, 7, j)
 	g.txt(link, "Goals & rewards  >", 183, 4, 351, 63, 26, BLUE, 2)
-	var action = "Resume" if resume else ("Race again" if record else "Start race")
-	g.btn(ticket, action, 46, 414, 524, 80, launch.bind(-1, resume), GOLD, 33)
+	if resume:
+		g.btn(ticket, "Resume", 46, 414, 254, 80, launch.bind(-1, true), GOLD, 30)
+		g.btn(ticket, "New game", 316, 414, 254, 80, launch.bind(run.tour.cup), SKY, 30)
+	else:
+		var action = "Race again" if record else "Start race"
+		g.btn(ticket, action, 46, 414, 524, 80, launch, GOLD, 33)
 	if not tour.storage_error:
 		var hint = (
 			"%s    •    %d / %d countries won"
@@ -270,9 +275,7 @@ func star(parent, x, y, slot):
 
 
 func goals():
-	var run = tour.profile.checkpoint
-	var resume = not run.is_empty() and run.tour.code == code
-	var p = g.dialog(756, 704 if resume else 630)
+	var p = g.dialog(756, 630)
 	var idx = tour.codes.find(code)
 	g.flag(p, idx, 35, 30, 76)
 	g.txt(
@@ -308,8 +311,6 @@ func goals():
 		g.txt(row, Clothes.name_of(code, slot), 190, 8, 478, 44, 26, INK, 0)
 		var rule = g.wardrobe.RULES[slot]
 		g.txt(row, rule, 190, 51, 478, 39, 21, BLUE, 0)
-	if resume:
-		g.btn(p, "Start a new race", 220, 617, 316, 51, launch, SKY, 21)
 	g.btn(p, "Try outfit", 178, 530, 400, 62, g.wardrobe.open.bind(code), GOLD, 24)
 
 
@@ -410,10 +411,10 @@ func launch(cup = -1, restore = false, replace = false):
 		return
 	if tour.profile.checkpoint and not restore and not replace:
 		var p = g.dialog(620, 266)
-		g.txt(p, "You have a trip in progress", 20, 20, 580, 58, 32)
-		g.txt(p, "Starting a new board replaces your saved turn.", 26, 85, 568, 57, 22, BLUE)
+		g.txt(p, "Start a new game?", 20, 20, 580, 58, 32)
+		g.txt(p, "This replaces your current race.\nYou keep your stars and rewards.", 26, 81, 568, 65, 22, BLUE)
 		g.btn(p, "Resume", 37, 169, 263, 59, launch.bind(-1, true), GOLD, 23)
-		g.btn(p, "Start new trip", 319, 169, 263, 59, launch.bind(cup, false, true), SKY, 23)
+		g.btn(p, "Start new game", 319, 169, 263, 59, launch.bind(cup, false, true), SKY, 23)
 		return
 	g.dismiss()
 	g.last_phase = "lobby"
@@ -469,15 +470,28 @@ func results(dim):
 			g.txt(p, ["Victory", "60% right", "3 in a row"][i], x + 52, 119, 145, 48, 21, BLUE, 0)
 	var champion = r.won and t.cup >= 0 and t.cup < tour.routes.size()
 	if champion:
-		souvenir(p, -1, 226, 113, 1.1, t.cup)
+		Keepsakes.new().podium(g, p, t.cup)
 		var route = tour.routes[t.cup]
+		var flags = []
 		var width = mini(48, 634 / route.size() - 6)
 		for i in route.size():
 			var x = 363 + (i - (route.size() - 1) * .5) * (width + 6) - width / 2
 			g.flag(p, tour.codes.find(route[i]), x, 332 - width * .375, width)
 			var icon = p.get_child(-1)
+			flags.append(icon)
 			icon.modulate.a = 0.
 			icon.create_tween().tween_property(icon, "modulate:a", 1., .18).set_delay(i * .08)
+		# Replay every crossing, including detours after a failed finish.
+		var journey = t.get("journey", range(route.size()))
+		var dot = g.frame(p, GOLD, flags.front().position.x, 357, width, 6, 3)
+		var replay = dot.create_tween().set_trans(Tween.TRANS_SINE)
+		replay.tween_interval(.33)
+		for i in journey:
+			replay.tween_property(
+				dot, "position:x", flags[i].position.x, clampf(2.7 / journey.size(), .07, .34)
+			)
+	elif r.won and t.cup == tour.routes.size():
+		Keepsakes.new().podium(g, p, -1)
 	elif show_items:
 		unlocked_items(p, t.code, r)
 	else:
@@ -554,6 +568,13 @@ func return_to_tour():
 		var target = tour.suggestion()
 		if previous != target:
 			select(target)
+		var opened = tour.summary.get("opened_region", -1)
+		if opened >= 0:
+			globe.reveal_region(tour.routes[opened])
+
+
+func room():
+	Keepsakes.new().room(g)
 
 
 func collection(page = 0):
@@ -566,7 +587,8 @@ func collection(page = 0):
 	g.audio.select()
 	sky()
 	g.btn(g.ui, "World Tour", 38, 29, 197, 54, open, INK, 22, PAPER)
-	g.txt(g.ui, "My collection", 262, 22, 480, 64, 42, PAPER, 0)
+	g.txt(g.ui, "My collection", 258, 22, 309, 64, 38, PAPER, 0)
+	g.btn(g.ui, "Travel room", 573, 29, 216, 54, room, GOLD, 22)
 	g.btn(g.ui, "Study notes", 1030, 29, 201, 54, study, MINT, 22)
 	g.btn(g.ui, "Home", 1251, 29, 146, 54, g.home, INK, 22, PAPER)
 	var profile = tour.profile
@@ -828,5 +850,7 @@ func equip(item):
 	tour.save()
 	if g.screen == "match":
 		g.dismiss()
+	elif g.screen == "room":
+		room()
 	else:
 		collection(collection_page)

@@ -9,9 +9,13 @@ func _initialize():
 	var total = 0
 	var local = 0
 	var owners = {}
+	var toys = preload("res://game/toys.gd").new()
+	var dishes = preload("res://game/dishes.gd").new(toys)
 	for name in Race.COUNTRIES:
 		var d = Deck.new(name, false)
 		assert(d.stamps.size() == 12, name)
+		var discoveries = 0
+		var plates = 0
 		var facts = {}
 		var prompts = {}
 		var notes = {}
@@ -21,6 +25,24 @@ func _initialize():
 			assert(d.piles[level].any(func(card): return card[9].has("general")))
 			for card in d.piles[level]:
 				assert(card.size() == 10 and int(card[0]) == level)
+				if card[9].format == "discovery":
+					assert(
+						(
+							level == 3
+							and card[8].begins_with("https://")
+							and not card[9].has("general")
+						)
+					)
+					discoveries += 1
+				var image = card[9].get("picture", "")
+				if image.begins_with("dish-"):
+					var plate = toys.group(toys)
+					dishes.serve(plate, image.trim_prefix("dish-"), Race.COUNTRIES.find(name))
+					assert(plate.get_child(-1).get_child_count() > 0, name)
+					plate.free()
+					plates += 1
+				elif image in ["rice", "skewers"]:
+					plates += 1
 				var key = card[1].strip_edges().to_lower()
 				var prompt = " " + punctuation.sub(key, " ", true).strip_edges() + " "
 				var answer = punctuation.sub(card[2].to_lower(), " ", true).strip_edges()
@@ -44,6 +66,8 @@ func _initialize():
 					local += 1
 				total += 1
 		assert(facts.size() == 700)
+		assert(discoveries == 1 and plates > 0, name)
+	toys.free()
 	assert(Deck.shared.size() == 700)
 	# Exercise complete shuffle cycles on a large and a small local pack.
 	for name in ["Malaysia", "Nauru"]:

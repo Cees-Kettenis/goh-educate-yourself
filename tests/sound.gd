@@ -32,7 +32,15 @@ func run():
 		for voice in sound.voices:
 			voice.stop()
 		await create_timer(.12).timeout
+	for cue in ["cuckoo", "woodpecker"]:
+		sound.call_sound(cue)
+		assert(await audible())
+		sound.voices.back().stop()
+	sound.shower(true)
+	assert(sound.rain.playing and await audible())
 	sound.toggle_effects()
+	assert(not sound.rain.playing)
+	await create_timer(.2).timeout
 	sound.play("wrong")
 	assert(not await audible())
 	sound.select()
@@ -42,7 +50,9 @@ func run():
 	sound.shutdown()
 	AudioServer.remove_bus_effect(0, 0)
 	await create_timer(.24).timeout
-	print("Verified all country loops, eight effects, music transitions and separate mute switches.")
+	print(
+		"Verified all country loops, bird calls, rain, eight effects, music transitions and separate mute switches."
+	)
 	quit()
 
 

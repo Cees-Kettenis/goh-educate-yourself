@@ -11,6 +11,7 @@ const GOLD = Color("ffcb3d")
 const MINT = Color("a4f1ce")
 const SKY = Color("d9f3f4")
 const ROSE = Color("ffafa8")
+var trips = preload("res://game/side_trips.gd").new(self)
 var saves = preload("res://game/saves.gd").new()
 var tour = saves.read(saves.active)
 var wardrobe = preload("res://game/wardrobe.gd").new(self)
@@ -23,6 +24,7 @@ var ui: Control
 var overlay: Control
 var dialog_back: Callable
 var menu_clock: Label
+var in_game_menu := false
 var pointer := Vector2(-1, -1)
 var space_tip: Control
 var hovered_space := -1
@@ -70,6 +72,7 @@ func _ready():
 	add_child(layer)
 	add_child(audio)
 	world.step_landed.connect(audio.landed)
+	world.shower.connect(audio.shower)
 	world.entering_country.connect(welcome)
 	net.changed.connect(refresh)
 	net.rooms_changed.connect(render_rooms)
@@ -93,6 +96,8 @@ func wipe(where):
 	if screen == "match" and is_instance_valid(overlay):
 		# LAN updates can rebuild the board while a local dialog is open.
 		ui.hide()
+		if net.paused_at >= 0:
+			ui.process_mode = Node.PROCESS_MODE_DISABLED
 
 
 func style(color, radius = 22, depth = 0, border = 0, edge = INK):
@@ -455,25 +460,36 @@ func navigation():
 
 
 func dialog(w, h, back: Callable = dismiss):
-	dismiss()
+	# Switching between menu pages must not resume the race.
+	clear_dialog()
 	dialog_back = back
 	if screen == "match":
 		ui.hide()
 	overlay = frame(layer, Color("0e314c99"), 0, 0, 1440, 810, 0)
-	if screen == "match" and s.phase == "question":
+	if in_game_menu and (s.phase == "question" or net.mode != "local"):
 		var clock_face = frame(overlay, INK, 574, maxi(2, (810 - h) / 2 - 48), 292, 35, 17)
 		menu_clock = txt(clock_face, "", 0, 0, 292, 35, 20, GOLD)
-		update_clock()
+		update_menu_clock()
 	return frame(overlay, PAPER, (1440 - w) / 2, (810 - h) / 2, w, h, 33, 10)
 
 
-func dismiss():
+func clear_dialog():
 	if is_instance_valid(overlay):
 		overlay.hide()
 		overlay.queue_free()
 		overlay = null
 		menu_clock = null
 		dialog_back = Callable()
+
+
+func dismiss():
+	clear_dialog()
+	if in_game_menu:
+		in_game_menu = false
+		net.pause_local(false)
+		world.process_mode = Node.PROCESS_MODE_INHERIT
+		ui.process_mode = Node.PROCESS_MODE_INHERIT
+	if ui:
 		ui.show()
 
 
@@ -486,8 +502,23 @@ func menu_button():
 
 
 func game_menu():
+	in_game_menu = true
+	net.pause_local(true)
+	if net.mode == "local":
+		world.process_mode = Node.PROCESS_MODE_DISABLED
+		ui.process_mode = Node.PROCESS_MODE_DISABLED
 	var p = dialog(858, 558)
-	txt(p, "Game menu", 36, 21, 340, 57, 39, INK, 0)
+	txt(
+		p,
+		"Paused" if net.mode == "local" and s.phase != "over" else "Game menu",
+		36,
+		21,
+		340,
+		57,
+		39,
+		INK,
+		0
+	)
 	var location = Race.COUNTRIES[Race.Cup.country(s, s.players[s.turn].pos)]
 	if s.phase == "roll":
 		var city = world.nearby_city(s)
@@ -612,8 +643,9 @@ func help():
 		19,
 		BLUE
 	)
-	btn(note, "Credits", 97, 649, 251, 59, credits, SKY)
-	btn(note, "Got it", 385, 649, 251, 59, back, GOLD)
+	btn(note, "Credits", 31, 649, 171, 59, credits, SKY, 23)
+	btn(note, "Extra rules", 222, 649, 265, 59, trips.rules, SKY, 23)
+	btn(note, "Got it", 507, 649, 210, 59, back, GOLD)
 
 
 func credits():
@@ -751,21 +783,33 @@ func refresh():
 		else:
 			stamps = Race.Deck.new(Race.COUNTRIES[s.country], false).stamps
 	if s.phase != previous:
-		dismiss()
+		if not in_game_menu:
+			dismiss()
+		elif dialog_back == dismiss or (s.phase == "question" and overlay.has_meta("passport")):
+			# Refresh the available actions on LAN. Keep Help and Leave open.
+			game_menu()
 		if s.phase in ["roll", "reveal"]:
 			record_stamps()
 		match s.phase:
 			"moving", "order_die", "setback":
-				audio.play("roll", -12.0)
+				if s.phase == "moving" and s.get("route", 0):
+					audio.play("flip", -13.)
+				else:
+					audio.play("roll", -12.0)
 			"question":
 				last_tick = 0
 				audio.play("flip", -14.0)
+				if s.picture.begins_with("sound-"):
+					audio.call_sound(s.picture.trim_prefix("sound-"))
 			"reveal":
 				audio.play("right" if s.chosen == s.correct else "wrong")
 				if s.chosen != s.correct and not s.players[s.turn].get("bot", false):
-					missed.append([s.prompt, s.options[s.correct], s.fact])
+					missed.append([s.prompt, Race.solution(s), s.fact])
 			"over":
 				audio.play("wrong" if s.has("tour") and s.turn != 0 else "win", -8.0)
+	audio.finish_stretch(
+		s.phase != "over" and s.players.any(func(who): return who.pos >= s.length - 6)
+	)
 	if s.phase in Race.MOVE_PHASES:
 		if previous != s.phase:
 			world.move(s)
@@ -781,8 +825,9 @@ func refresh():
 			world.roll([s.die])
 		return
 	if (
-		s.phase not in ["over", "question", "reveal"]
+		s.phase not in ["over", "question", "reveal", "event"]
 		or (s.phase == "reveal" and s.players[s.turn].get("bot", false))
+		or (s.phase == "event" and s.players[s.turn].get("bot", false))
 	):
 		hud()
 	if s.phase == "reveal" and s.players[s.turn].get("bot", false):
@@ -804,9 +849,8 @@ func refresh():
 				audio.play("flip", -14.0)
 				var event = preload("res://game/challenge_ui.gd").new()
 				event.open(self, s.tour.events[racer.pos])
-				return
 		"question", "reveal":
-			card()
+			card(previous != s.phase)
 		"over":
 			finish()
 		"roll":
@@ -816,6 +860,7 @@ func refresh():
 			if s.stamp >= 0 and active:
 				stamp_note(ui, s.stamp)
 			if active:
+				trips.roll()
 				if net.race.tour:
 					travel.tracker()
 				btn(
@@ -832,7 +877,13 @@ func refresh():
 			else:
 				banner("Waiting for " + Race.display(p))
 		"moving":
-			banner("Rolled a %d" % s.die)
+			banner(
+				(
+					("Scenic path" if s.route == 3 else "Express shortcut")
+					if s.get("route", 0)
+					else "Rolled a %d" % s.die
+				)
+			)
 		"bonus":
 			banner("+1 space!" if s.bonus == 1 else "+%d spaces!" % s.bonus)
 		"setback":
@@ -1142,7 +1193,21 @@ func lobby():
 		if guest:
 			b.mouse_filter = Control.MOUSE_FILTER_IGNORE
 			b.focus_mode = Control.FOCUS_NONE
-	txt(p, "Choose your character", 28, 300, 451, 36, 23, BLUE, 0)
+	txt(p, "Characters", 28, 300, 230, 36, 23, BLUE, 0)
+	var party = s.get("party", false)
+	var toggle = btn(
+		p,
+		"Party rounds " + ("on" if party else "off"),
+		260,
+		298,
+		224,
+		38,
+		net.command.bind("party"),
+		MINT if party else SKY,
+		19
+	)
+	toggle.disabled = guest
+	toggle.tooltip_text = "Play together every third round for extra points. On one PC, use the keys beside your name."
 	var mine = 0
 	for i in s.players.size():
 		var person = s.players[i]
@@ -1223,22 +1288,27 @@ func lobby():
 func pick(slot):
 	var p = dialog(970, 562)
 	txt(p, "Choose a character", 0, 16, 970, 65, 40)
-	for j in Race.NAMES.size():
+	for index in Race.CAST.size():
+		var j = Race.CAST[index]
 		var b = btn(
 			p,
 			"",
-			31 + (j % 5) * 184,
-			92 + (j / 5) * 178,
-			171,
+			32 + (index % 3) * 305,
+			92 + (index / 3) * 178,
+			290,
 			163,
 			net.command.bind("pick", slot * 10 + j),
 			SKY
 		)
-		portrait(b, j, 35, 1, 101)
-		txt(b, Race.NAMES[j], 1, 99, 169, 31, 21)
-		txt(b, Race.SPECIES[j], 1, 128, 169, 25, 17, BLUE)
+		portrait(b, j, 8, 4, 87)
+		txt(b, Race.NAMES[j], 93, 13, 186, 35, 25)
+		txt(b, Race.SPECIES[j], 93, 48, 186, 25, 18, BLUE)
+		txt(b, Race.BIO[j], 12, 86, 266, 70, 17, INK, 1, true)
 		for other in s.players:
 			if other.avatar == j:
+				if net.mode == "local" and s.players[slot] != other:
+					b.tooltip_text = "Swap with " + Race.display(other)
+					continue
 				b.disabled = true
 				b.modulate = Color("ffffff77")
 	btn(p, "Cancel", 367, 465, 237, 60, dismiss, GOLD)
@@ -1332,6 +1402,9 @@ func toggle_view():
 
 
 func _input(event):
+	if screen == "match" and s.phase == "question" and not overlay and trips.keyboard(event):
+		get_viewport().set_input_as_handled()
+		return
 	if (
 		is_instance_valid(overlay)
 		and is_instance_valid(country_grid)
@@ -1352,6 +1425,10 @@ func _input(event):
 
 
 func _process(delta):
+	if menu_clock:
+		update_menu_clock()
+	if net.paused_at >= 0:
+		return
 	if countdown:
 		update_clock()
 	if screen == "match" and s.phase == "roll":
@@ -1437,11 +1514,18 @@ func space_preview(pos):
 	return tip
 
 
+func update_menu_clock():
+	var status = "Paused" if net.mode == "local" else "LAN game continues"
+	if s.phase == "question":
+		status += "  •  %d s left" % ceili(net.time_left_ms() / 1000.0)
+	elif s.phase == "over":
+		status = "Race finished"
+	menu_clock.text = status
+
+
 func update_clock():
 	var left = net.time_left_ms()
 	var seconds = ceili(left / 1000.0)
-	if menu_clock:
-		menu_clock.text = "Question  •  %d s left" % seconds
 	if time_bar:
 		if seconds in [1, 2, 3] and seconds != last_tick:
 			last_tick = seconds
@@ -1484,7 +1568,7 @@ func miss_rule(pos):
 	return "Miss or time out and your next roll is 1 to %d." % sides
 
 
-func card():
+func card(entering = true):
 	var reveal = s.phase == "reveal"
 	var person = s.players[s.turn]
 	var final = person.pos == s.length
@@ -1515,19 +1599,29 @@ func card():
 				shade = ROSE
 			else:
 				shade = Color("e7e7e2")
-		var b = btn(
-			p, "", 42 + i % 2 * 402, 250 + i / 2 * 99, 384, 83, net.command.bind("answer", i), shade
-		)
+		var b = btn(p, "", 42 + i % 2 * 402, 250 + i / 2 * 99, 384, 83, trips.submit.bind(i), shade)
 		b.add_theme_stylebox_override("normal", style(shade, 21))
 		txt(b, "ABCD"[i], 9, 0, 49, 82, 22, BLUE)
-		var size = 25 if s.options[i].length() < 21 else 20
-		txt(b, s.options[i], 62, 0, 305, 82, size, INK, 0, true)
-		if reveal or not active:
+		if s.options[i].begins_with("outline-"):
+			var idx = tour.codes.find(s.options[i].trim_prefix("outline-"))
+			preload("res://game/outline.gd").new().setup(
+				b, idx, Rect2(61, 6, 290 if not reveal else 108, 70)
+			)
+			if reveal:
+				txt(b, Race.COUNTRIES[idx], 175, 0, 190, 82, 20, INK, 0, true)
+		else:
+			var size = 25 if s.options[i].length() < 21 else 20
+			txt(b, s.options[i], 62, 0, 305, 82, size, INK, 0, true)
+		if not reveal and i in s.hidden:
+			b.modulate.a = .2
+		if reveal or i in s.hidden or (trips.voters().is_empty() if s.party_kind else not active):
 			b.mouse_filter = Control.MOUSE_FILTER_IGNORE
 			b.focus_mode = Control.FOCUS_NONE
 	show_reaction(dim, person)
+	if s.party_kind:
+		trips.party(dim, reveal)
 	if reveal:
-		if s.stamp >= 0:
+		if s.stamp >= 0 and not s.party_kind:
 			stamp_note(dim, s.stamp)
 		var line = (
 			"Correct!  +%s  •  +%d %s" % [value, s.bonus, "space" if s.bonus == 1 else "spaces"]
@@ -1535,7 +1629,9 @@ func card():
 		if s.chosen != s.correct:
 			line = "Time's up! " if s.chosen == -1 else ""
 			line += "The answer was %s. " % "ABCD"[s.correct]
-			if final:
+			if s.stake:
+				line += "Bonus lost. Keep your regular die."
+			elif final:
 				line += "Move back by the sum of both dice."
 			else:
 				if s.specials[person.pos] == "Shield":
@@ -1553,7 +1649,21 @@ func card():
 			update_clock()
 		elif active:
 			var action = "Roll 2 dice" if final and s.chosen != s.correct else "Continue"
-			btn(p, action, 260, 593, 350, 60, net.command.bind("next"), GOLD, 24)
+			if Race.can_risk(s):
+				btn(p, "Continue", 44, 593, 290, 60, net.command.bind("next"), GOLD, 24)
+				btn(
+					p,
+					"Risk it   •   %s for +%d or 0" % [Race.LEVELS[s.level + 1], s.bonus * 2],
+					349,
+					593,
+					478,
+					60,
+					net.command.bind("risk"),
+					SKY,
+					20
+				)
+			else:
+				btn(p, action, 260, 593, 350, 60, net.command.bind("next"), GOLD, 24)
 		else:
 			txt(p, "Waiting for " + Race.display(person), 0, 588, 870, 66, 22)
 	else:
@@ -1561,10 +1671,14 @@ func card():
 		var track = frame(p, SKY, 673, 78, 104, 7, 4)
 		time_bar = frame(track, Color.WHITE, 0, 0, 104, 7, 4)
 		update_clock()
-		var reward = Race.reward(s, person.pos)
+		var reward = Race.prize(s)
 		var action = "Correct answer earns %d %s" % [reward, "space" if reward == 1 else "spaces"]
-		if not active:
+		if s.party_kind:
+			action = "Only %s moves. Everyone else plays for points." % Race.display(person)
+		elif not active:
 			action = "Waiting for " + Race.display(person)
+		elif s.stake:
+			action = "Double or nothing   •   Get +%d or lose the bonus." % reward
 		elif final:
 			action = "Answer correctly to finish. Miss and move back by the sum of two dice."
 		elif s.specials[person.pos] != "":
@@ -1582,7 +1696,12 @@ func card():
 				"Comeback   •   +%d %s and 2 extra points"
 				% [reward, "space" if reward == 1 else "spaces"]
 			)
-		txt(p, action, 43, 459, 784, 63, 23, BLUE, 0, true)
+		var help_ready = active and not person.get("help_used", false) and not s.party_kind
+		if help_ready:
+			btn(p, "50 / 50", 680, 466, 144, 48, net.command.bind("help"), MINT, 21).tooltip_text = "Remove two wrong answers once per race."
+		txt(p, action, 43, 459, 615 if help_ready else 784, 63, 21, BLUE, 0, true)
+		if not entering:
+			return
 		p.pivot_offset = p.size * 0.5
 		(
 			p
@@ -1722,6 +1841,8 @@ func _unhandled_key_input(event):
 			game_menu()
 		elif screen in ["home", "tour"]:
 			navigation()
+		elif screen == "room":
+			travel.collection()
 		elif screen == "collection":
 			travel.open()
 		elif screen != "home":
@@ -1830,6 +1951,21 @@ func show_reaction(parent, person):
 		27,
 		GOLD if show_cap or streak >= 2 else PAPER
 	)
+	if not show_cap:
+		var lines = Race.QUIPS[person.avatar][0 if happy else 1]
+		var quote = frame(panel, PAPER, 23, 383, 264, 86, 22, 4)
+		txt(
+			quote,
+			lines[(person.total + s.layout_seed) % lines.size()],
+			10,
+			4,
+			244,
+			78,
+			19,
+			INK,
+			1,
+			true
+		)
 	if show_cap:
 		txt(plate, "Get one right to take it off!", 0, 45, 276, 34, 19, PAPER)
 	panel.pivot_offset = Vector2(155, 240)
@@ -1927,6 +2063,7 @@ func stamp_note(parent, index):
 func open_passport(back: Callable = dismiss):
 	var ids = collected()
 	var p = dialog(1050, 675, back)
+	overlay.set_meta("passport", true)
 	txt(
 		p,
 		Race.COUNTRIES[s.country] + "   /   Travel passport",
@@ -1984,6 +2121,13 @@ func open_passport(back: Callable = dismiss):
 
 
 func picture(panel, id):
+	if id == "coast":
+		preload("res://game/outline.gd").new().setup(panel, s.country, Rect2(45, 141, 205, 124))
+		return
+	if id.begins_with("sound-"):
+		var cue = id.trim_prefix("sound-")
+		btn(panel, "Play sound", 59, 180, 211, 61, audio.call_sound.bind(cue), GOLD, 23)
+		return
 	if id.begins_with("item-"):
 		var index = int(id.trim_prefix("item-"))
 		var icon = AtlasTexture.new()
@@ -2020,6 +2164,11 @@ func picture(panel, id):
 	var model = world.group(view)
 	model.rotation.y = -0.37
 	match id:
+		"rice", "skewers":
+			world.scenery.hawker_plate(model, id == "rice")
+			camera.rotation_degrees.x = -56
+			camera.size = 3.63
+			camera.position = camera.basis.z * 6
 		"landmark":
 			var location = s.country
 			world.landmark(model, Vector3.ZERO, location, [0.35, 0.36, 0.45, 0.35][location])
@@ -2037,9 +2186,22 @@ func picture(panel, id):
 			world.scenery.kangaroo(model)
 		"pagoda":
 			world.scenery.pagoda(model)
+		_ when id.begins_with("dish-"):
+			preload("res://game/dishes.gd").new(world).serve(
+				model, id.trim_prefix("dish-"), s.country
+			)
+			camera.rotation_degrees.x = -52
+			view.msaa_3d = Viewport.MSAA_4X
+			view.render_target_update_mode = SubViewport.UPDATE_ONCE
+			camera.size = 2.52
+			camera.position = Vector3.UP * .24 + camera.basis.z * 6
 		_:
 			world.animal(model, int(id))
-	if id != "landmark" and not id.is_valid_int():
+	if (
+		not id.begins_with("dish-")
+		and id not in ["landmark", "rice", "skewers"]
+		and not id.is_valid_int()
+	):
 		model.scale = Vector3.ONE * (2.7 if id == "tulips" else 1.39)
 	var img = TextureRect.new()
 	panel.add_child(img)

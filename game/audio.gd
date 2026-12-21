@@ -28,6 +28,7 @@ var enabled = DisplayServer.get_name() != "headless"
 
 func _ready():
 	add_child(music)
+	add_child(rain)
 	for i in 5:
 		var voice = AudioStreamPlayer.new()
 		add_child(voice)
@@ -35,6 +36,8 @@ func _ready():
 
 
 func select(country := -1):
+	if country == -1:
+		finish_stretch(false)
 	var next = (
 		MENU
 		if country == -1
@@ -76,6 +79,7 @@ func toggle_music():
 
 func toggle_effects():
 	effects_on = not effects_on
+	shower(shower_active)
 	if effects_on:
 		play("click")
 	else:
@@ -101,8 +105,90 @@ func landed(index: int, direction: int):
 
 func shutdown():
 	enabled = false
+	rain.stop()
 	if fade:
 		fade.kill()
 	music.stop()
 	for voice in voices:
 		voice.stop()
+
+
+# Short original imitations. A text clue remains available with effects muted.
+var calls = {}
+
+
+func call_sound(which):
+	if not enabled or not effects_on:
+		return
+	if not calls.has(which):
+		var samples = PackedByteArray()
+		var rate = 22050
+		samples.resize(rate * 3)
+		var knock = which == "woodpecker"
+		for i in samples.size() / 2:
+			var t = float(i) / rate
+			var x = fmod(t, .75)
+			var b = fmod(x, .061 if knock else .32)
+			var hz = 645. if knock else (650. if x < .32 else 516.)
+			var sample = sin(TAU * b * hz) + .26 * sin(TAU * b * hz * 2.)
+			if knock:
+				sample += .4 * sin(TAU * b * 1761.)
+			var envelope = minf(1, b * 190.) * exp(-b * (150. if knock else 8.))
+			if x > .54 or (not knock and b > .21):
+				envelope = 0.
+			samples.encode_s16(i * 2, int(14000 * sample * envelope))
+		var stream = AudioStreamWAV.new()
+		stream.format = AudioStreamWAV.FORMAT_16_BITS
+		stream.mix_rate = rate
+		stream.data = samples
+		calls[which] = stream
+	var voice = voices.back()
+	voice.stream = calls[which]
+	voice.pitch_scale = 1.
+	voice.volume_db = -7.
+	voice.play()
+
+
+var tension: Tween
+
+
+func finish_stretch(close):
+	var tempo = 1.075 if close else 1.
+	if tension:
+		tension.kill()
+	if not is_equal_approx(tempo, music.pitch_scale):
+		tension = create_tween()
+		tension.tween_property(music, "pitch_scale", tempo, .7)
+
+
+# Low, filtered noise under the local music during a passing shower.
+var rain = AudioStreamPlayer.new()
+var shower_active = false
+
+
+func shower(wet):
+	shower_active = wet
+	if not enabled:
+		return
+
+	if not wet or not effects_on:
+		rain.stop()
+		return
+	if not rain.stream:
+		var stream = AudioStreamWAV.new()
+		stream.format = AudioStreamWAV.FORMAT_16_BITS
+		stream.mix_rate = 22050
+		stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
+		stream.loop_end = 44100
+		var rng = RandomNumberGenerator.new()
+		rng.seed = 3934
+		var samples = PackedByteArray()
+		samples.resize(stream.loop_end * 2)
+		var value = 0.
+		for i in stream.loop_end:
+			value = lerpf(value, rng.randf_range(-1, 1), .28)
+			samples.encode_s16(i * 2, int(value * 20500))
+		stream.data = samples
+		rain.stream = stream
+	rain.volume_db = -29.
+	rain.play()

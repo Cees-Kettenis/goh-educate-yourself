@@ -1,5 +1,7 @@
 extends "res://game/toys.gd"
 
+signal shower(active)
+var weather
 signal entering_country(country: int)
 signal step_landed(index: int, direction: int)
 
@@ -79,6 +81,8 @@ func reset(menu: bool):
 		dice.free()
 	if scene:
 		scene.free()
+	weather = null
+	shower.emit(false)
 	special_dice = false
 	fast_roll = false
 	title = menu
@@ -618,6 +622,9 @@ func flight_path(a, b):
 
 func board(s):
 	reset(false)
+	weather = preload("res://game/weather.gd").new()
+	scene.add_child(weather)
+	weather.shower.connect(shower.emit)
 	cam.rotation_degrees.x = -56
 	cam.size = 20
 	cam.position = cam.basis.z * 32
@@ -738,8 +745,11 @@ func nearby_city(s):
 
 
 func place(s):
+	weather.climate(Race.Cup.codes[s.country])
+	weather.progress = float(s.players.map(func(p): return p.pos).max()) / s.length
 	if aircraft:
 		aircraft.hide()
+	if sections:
 		var section = sections[Race.Cup.leg(s, s.players[0].pos)]
 		atlas = section.atlas
 		map_root = section.root
@@ -892,14 +902,32 @@ func move(s):
 	movement = n.create_tween()
 	if fast_roll:
 		movement.set_speed_scale(Race.BOT_SPEED)
-	if s.phase == "moving":
+	if s.phase == "moving" and not s.get("route", 0):
 		roll([s.die], s.sides)
 	elif s.phase == "setback":
 		roll(s.setback_dice)
-	movement.tween_interval(Race.roll_duration(s.phase))
+	movement.tween_interval(Race.movement_delay(s))
 	var from = n.position
 	var destination = s.players[s.turn].pos
 	var step = 1 if destination > s.origin else -1
+	# Fly straight over the intervening spaces on the express route.
+	if s.phase == "moving" and s.get("route", 0) == 5:
+		if not aircraft:
+			aircraft = make_plane(scene)
+			aircraft.hide()
+		var delta = spots[destination] - from
+		var country = Race.Cup.country(s, destination)
+		if country != Race.Cup.country(s, s.origin):
+			movement.tween_callback(entering_country.emit.bind(country))
+		movement.tween_method(
+			fly_step.bind(n, from, spots[destination], atan2(delta.x, delta.z)),
+			0.,
+			1.,
+			Race.STEP_SECONDS * 5 + Race.Cup.flight_time(s)
+		)
+		movement.tween_callback(land_effect.bind(destination, 2))
+		movement.tween_callback(n.stop_running)
+		return
 	var last_heading = 0.0
 	for j in range(s.origin + step, destination + step, step):
 		var delta = spots[j] - from
@@ -930,7 +958,11 @@ func move(s):
 				n, "scale", Vector3.ONE * TILE_SIZE * 0.59, Race.STEP_SECONDS
 			)
 		if j == destination:
-			movement.tween_callback(land_effect.bind(j, s.tiles[j]))
+			movement.tween_callback(
+				land_effect.bind(
+					j, 0 if s.phase == "moving" and s.get("route", 0) == 3 else s.tiles[j]
+				)
+			)
 		movement.tween_callback(step_landed.emit.bind(absi(j - s.origin) - 1, step))
 		from = spots[j]
 	movement.tween_method(settle.bind(n), 0.0, 1.0, 0.20)
@@ -1067,7 +1099,11 @@ func build_die(block, sides, result, side, duration):
 func _process(delta):
 	clock += delta
 	if not title:
-		light.light_color = Color.WHITE.lerp(Color("ffc38c"), 0.32 - 0.32 * cos(clock * 0.034))
+		if weather:
+			weather.advance(delta, camera_center, following)
+			light.light_color = Color.WHITE.lerp(Color("ffb580"), weather.warmth * .84)
+			if weather.raining:
+				light.light_color = light.light_color.lerp(Color("b0c4ea"), .63)
 		for wing in birds:
 			wing[0].rotation.z = wing[1] * (0.22 + 0.49 * sin(clock * 6 + wing[2]))
 		for flock in flocks:

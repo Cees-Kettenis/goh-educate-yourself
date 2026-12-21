@@ -40,7 +40,10 @@ var pattern_colour
 func open(game, target):
 	g = game
 	code = target
-	var container = g.dialog(910, 664, leave)
+	# The event is part of the race. Keep it intact underneath the Esc menu.
+	var dim = g.frame(g.ui, Color("0e314c99"), 0, 0, 1440, 810, 0)
+	var container = g.frame(dim, g.PAPER, 265, 73, 910, 664, 33, 10)
+	name = "CupEvent"
 	container.add_child(self)
 	size = container.size
 	pattern_colour = Color(Clothes.catalog[code].colors[0])
@@ -96,8 +99,8 @@ func begin():
 	g.frame(area, g.SKY, 62, 86, 786, 9, 5)
 	timer_bar = g.frame(area, g.MINT, 62, 86, 786, 9, 5)
 	draw_task()
-	puzzle.begin(Time.get_ticks_msec())
-	tick(Time.get_ticks_msec())
+	puzzle.begin(g.net.match_time_ms())
+	tick(g.net.match_time_ms())
 
 
 func draw_task():
@@ -183,24 +186,24 @@ func update_tiles():
 
 
 func choose(i):
-	puzzle.choose(i, Time.get_ticks_msec())
+	puzzle.choose(i, g.net.match_time_ms())
 	g.audio.play("click", -19.0)
 	update_tiles()
 
 
 func undo():
-	if puzzle.can_select(Time.get_ticks_msec()) and puzzle.selected:
+	if puzzle.can_select(g.net.match_time_ms()) and puzzle.selected:
 		puzzle.selected.pop_back()
 		update_tiles()
 
 
 func submit():
-	tick(Time.get_ticks_msec(), true)
+	tick(g.net.match_time_ms(), true)
 
 
 func _process(_delta):
 	if puzzle and not puzzle.finished and is_visible_in_tree():
-		tick(Time.get_ticks_msec())
+		tick(g.net.match_time_ms())
 
 
 func tick(now, checking = false):

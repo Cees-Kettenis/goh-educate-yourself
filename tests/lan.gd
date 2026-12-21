@@ -28,6 +28,8 @@ func run():
 	)
 	if host:
 		session.host(true)
+		if "party" in OS.get_cmdline_user_args():
+			session.command("party")
 		session.command("country", Session.Race.COUNTRIES.find("Brazil"))
 	else:
 		session.browse()
@@ -114,6 +116,16 @@ func run():
 			and s.players[s.turn].pos != s.length
 		):
 			assert(s.stamp in s.players[s.turn].stamps)
+		if s.phase == "question" and s.party_kind:
+			var seat = 0 if host else 1
+			assert(not s.has("correct") and not s.has("chosen") and not s.has("votes"))
+			if seat in s.participants and seat not in s.locked:
+				seen += 1
+				session.command(
+					"vote", seat * 4 + (s.options.find(session.race.answer) if host else 0)
+				)
+				print("Party vote for ", s.party_kind)
+			continue
 		if s.players[s.turn].id != session.local_id:
 			continue
 		match s.phase:

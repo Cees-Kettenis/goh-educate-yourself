@@ -295,3 +295,20 @@ func _gui_input(event):
 		longitude -= event.relative.x * cam.size / size.x
 		latitude = clampf(latitude + event.relative.y * cam.size / size.y, -1.55, 1.55)
 		rotate_map()
+
+
+func reveal_region(countries):
+	# Leave the status palette untouched. Only the rendered copy pulses.
+	var flash = create_tween()
+	flash.tween_method(highlight.bind(countries), 0., 1., .48)
+	flash.tween_method(highlight.bind(countries), 1., 0., .64)
+	flash.tween_callback(lookup.update.bind(colours))
+
+
+func highlight(weight, countries):
+	var frame = colours.duplicate()
+	for code in countries:
+		frame.set_pixel(
+			tour.codes.find(code) + 1, 0, country_color(code).lerp(Color("ffdb48"), weight)
+		)
+	lookup.update(frame)

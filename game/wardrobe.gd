@@ -244,12 +244,13 @@ func draw_model():
 	g.animated_pet(details, avatar, Pet.Mood.IDLE, false, Vector2(47, 29), 1.37, gear, look)
 	g.btn(details, "<", 52, 284, 51, 51, change_pet.bind(-1), g.INK, 22, g.PAPER)
 	g.btn(details, ">", 414, 284, 51, 51, change_pet.bind(1), g.INK, 22, g.PAPER)
-	g.txt(details, Race.SPECIES[avatar], 56, 486, 405, 50, 26)
+	g.txt(details, Race.SPECIES[avatar], 56, 465, 405, 35, 23)
+	g.txt(details, Race.BIO[avatar], 70, 501, 380, 62, 17, g.BLUE, 1, true)
 	g.txt(details, "Traveller name", 43, 648, 435, 39, 19, g.BLUE)
 
 
 func change_pet(by):
-	avatar = posmod(avatar + by, Race.NAMES.size())
+	avatar = Race.CAST[posmod(Race.CAST.find(avatar) + by, Race.CAST.size())]
 	nickname.placeholder_text = Race.NAMES[avatar]
 	refresh()
 
@@ -304,7 +305,9 @@ func save():
 		return
 	g.net.traveller(profile)
 	g.dismiss()
-	if g.screen == "collection":
+	if g.screen == "room":
+		g.travel.room()
+	elif g.screen == "collection":
 		g.travel.collection(g.travel.collection_page)
 	elif g.screen == "tour":
 		g.travel.draw_ticket()

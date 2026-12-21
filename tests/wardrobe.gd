@@ -28,7 +28,7 @@ func run():
 		assert(d.colors.size() == 3 and d.colors.all(func(c): return Color.html_is_valid(c)))
 		for slot in 3:
 			assert(not Clothes.name_of(code, slot).is_empty())
-		for kind in Race.NAMES.size():
+		for kind in Race.CAST:
 			var p = toys.animal(toys, kind)
 			toys.outfit(p, 0, [code, code, code])
 			assert(p.headwear and p.headwear.visible)
@@ -59,7 +59,7 @@ func run():
 			p.free()
 		await process_frame
 	print(
-		"Checked all 197 sets on 10 animals in motion, in question poses and with the penalty cap."
+		"Checked all 197 sets on 6 animals in motion, in question poses and with the penalty cap."
 	)
 	quit()
 

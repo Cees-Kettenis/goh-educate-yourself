@@ -2,6 +2,8 @@ extends RefCounted
 ## The first four IDs are stable for the original hand-built boards.
 const FLAGS = preload("res://art/world_flags.png")
 static var all = JSON.parse_string(FileAccess.get_file_as_string("res://data/destinations.json"))
+# Each row gives the weather followed by the animated stops along the route.
+static var visits = JSON.parse_string(FileAccess.get_file_as_string("res://data/visits.json"))
 static var neighbours = JSON.parse_string(
 	FileAccess.get_file_as_string("res://data/neighbours.json")
 )

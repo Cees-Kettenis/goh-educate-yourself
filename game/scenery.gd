@@ -6,32 +6,24 @@ var occupied = []
 var country: int
 var expanded: bool
 var trim: Array
-var remaining = []
+var climate = ""
 var scene_order = []
+var code = ""
 var houses_built = 0
 var house_offset = 0
 
 
 func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
+	code = atlas.style.code
 	country = atlas.theme
 	expanded = atlas.index >= 4
 	trim = atlas.style.trim
-	remaining = [
-		[market, terraces.bind(true), terraces.bind(false), lodge, city],
-		[pagoda, gate, city, terraces.bind(true)],
-		[city, canyon, cactus],
-		[tulips, canal_house, pasture]
-	][country]
-	if expanded:
-		remaining = [market, city, lodge]
-		if country != 2:
-			remaining.append_array([terraces.bind(true), pasture])
-		else:
-			remaining.append(canyon)
 	rng.seed = layout_seed
 	house_offset = layout_seed % 720
-	scene_order = [0, 1, 3] if expanded or country != 2 else [0, 1, 2]
-	for j in range(2, 0, -1):
+	var profile = preload("res://game/destinations.gd").visits[code]
+	climate = profile[0]
+	scene_order = profile.slice(1)
+	for j in range(scene_order.size() - 1, 0, -1):
 		var k = rng.randi_range(0, j)
 		var temp = scene_order[k]
 		scene_order[k] = scene_order[j]
@@ -44,54 +36,83 @@ func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
 		shores.append(ring)
 	# Reserve sites for small animated scenes before filling the gaps.
 	var local_sites = []
-	for i in range(1, points.size(), 3):
-		if local_sites.size() == 3:
-			break
-		for j in 28:
-			var angle = j * TAU / 14
-			var p = (
-				points[i] / unit
-				+ Vector3(cos(angle), 0, sin(angle)) * (2.07 + 0.84 * floor(j / 14.0))
-			)
-			if clear(p, 0.897, points, unit) and on_land(p, 0.45):
-				local_sites.append(p)
-				occupied.append([p, 0.897])
-				break
-	# Place larger pieces first so small details can fill the gaps.
-	for pass_index in 3:
-		for i in points.size():
-			var center = points[i] / unit
-			var attempts = [24, 16, 21][pass_index]
-			var placed = 0
-			for j in attempts:
-				var dir = Vector2.from_angle(rng.randf_range(0, TAU))
-				var p = center + Vector3(dir.x, 0, dir.y) * rng.randf_range(1.14, 4.47)
-				var radius = [0.72, 0.43, 0.16][pass_index]
-				if not clear(p, radius, points, unit):
-					continue
-				var land = on_land(p, radius * 0.41)
-				if not land:
-					continue
-				var prop = group(self, p)
-				prop.rotation.y = rng.randf_range(-0.51, 0.51)
-				prop.scale = Vector3.ONE * rng.randf_range(0.81, 1.03)
-				if pass_index == 0:
-					village(prop)
-				elif pass_index == 1:
-					if rng.randf() < 0.35:
-						dwelling(prop)
-					else:
-						tree(prop)
-				else:
-					ground_cover(prop)
-				occupied.append([p, radius])
-				placed += 1
-				if placed == [2, 4, 7][pass_index]:
-					break
+	# Spread set pieces throughout the trip, even on 70-space routes.
+	for segment in scene_order.size():
+		var i = mini(points.size() - 1, int((segment + .38) * points.size() / scene_order.size()))
+		var site = find_site(points, unit, i)
+		if site != null:
+			local_sites.append(site)
+			occupied.append([site, 0.897])
+	# Leave clear ground around the landmarks and the moving pieces.
+	for i in occupied.size():
+		occupied[i] = [occupied[i][0], occupied[i][1] + .67]
+	# The original maps also have a few hand-picked local buildings and fields.
+	if not expanded and shared_coast == null:
+		var sights = [
+			[market, terraces.bind(false), lodge, city],
+			[pagoda, gate, city, terraces.bind(true)],
+			[city, canyon],
+			[tulips, canal_house, pasture],
+		][country]
+		for i in sights.size():
+			var index = int((i + .76) * points.size() / sights.size())
+			place_detail(points, unit, index, .86, sights[i])
+	# Allow at most one settlement per ten spaces. Short cup legs already
+	# have their own flag, monument and four or five moving scenes.
+	if shared_coast == null:
+		scatter(points, unit, 10, .93, village)
+	scatter(points, unit, 3 if climate == "dust" else 2, .66, grove)
+	scatter(points, unit, 1, .31, ground_cover)
 	batch(self)
 	coast(points, unit, shared_coast)
 	for i in local_sites.size():
 		local_scene(local_sites[i], i)
+
+
+# Each stretch gets a single opportunity, even if there is room for more.
+# Skipping cramped or offshore sites keeps the empty stretches intentional.
+func scatter(points, unit, stride, radius, build):
+	for start in range(0, points.size() - 1, stride):
+		var index = rng.randi_range(start, mini(start + stride - 1, points.size() - 1))
+		place_detail(points, unit, index, radius, build)
+
+
+func place_detail(points, unit, index, radius, build):
+	for j in 8:
+		var dir = Vector2.from_angle(rng.randf_range(0, TAU))
+		var p = points[index] / unit + Vector3(dir.x, 0, dir.y) * rng.randf_range(1.68, 4.86)
+		if not clear(p, radius, points, unit) or not on_land(p, radius * .7):
+			continue
+		var prop = group(self, p)
+		prop.rotation.y = rng.randf_range(-.51, .51)
+		prop.scale = Vector3.ONE * rng.randf_range(.78, .97)
+		build.call(prop)
+		occupied.append([p, radius])
+		return
+
+
+# On a narrow peninsula, try neighbouring bends before using a small offshore terrace.
+func find_site(points, unit, start):
+	var terrace = null
+	for offset in [0, -1, 1, -3, 3, -5, 5]:
+		var i = (start + offset) % points.size()
+		for j in 42:
+			var angle = j * TAU / 14
+			var p = (
+				points[i] / unit
+				+ Vector3(cos(angle), 0, sin(angle)) * (2.07 + .84 * floor(j / 14.))
+			)
+			if not clear(p, .897, points, unit):
+				continue
+			if on_land(p, .45):
+				return p
+			if terrace == null and offshore(p):
+				terrace = p
+	if terrace != null:
+		var platform = group(self, terrace)
+		cone(platform, Vector3.DOWN * .24, .94, .86, .42, "ddac73", 12)
+		cone(platform, Vector3.DOWN * .04, .88, .84, .08, "ffdf95", 12)
+	return terrace
 
 
 func clear(p, radius, points, unit):
@@ -154,8 +175,7 @@ func canal_house(n):
 	box(n, Vector3(0, 0.16, 0.27), Vector3(0.2, 0.32, 0.05), "204440", 0.016)
 
 
-# A visit uses at most 568 houses on a 70-space board. Cycle through 720
-# different combinations, changing the roof profile on every placement.
+# Vary roof, walls and details between the few settlements along the route.
 func dwelling(n):
 	var pattern = (house_offset + houses_built * 137) % 720
 	houses_built += 1
@@ -168,6 +188,13 @@ func dwelling(n):
 	]
 	var wall = walls[country][pattern / 5 % 6]
 	var roof = [trim[0], "245069", "cf582e", trim[1], "588b70", "7b423a"][pattern / 30 % 6]
+	if climate == "snow":
+		profile = 4 if pattern % 2 else 0
+		roof = "d8eaf0" if pattern % 3 else "475d70"
+	elif climate == "dust" and country == 2:
+		profile = 2 if pattern % 3 else 3
+		wall = ["eac18c", "f2d8a4", "d7905b"][pattern % 3]
+		roof = "ba7246"
 	var detail = pattern / 180
 	var base = n.get_child_count()
 	box(n, Vector3.UP * 0.26, Vector3(0.67, 0.52, 0.54), wall, 0.036)
@@ -249,7 +276,17 @@ func house(n):
 
 
 func tree(n):
-	if expanded and country == 1:
+	if (climate == "spray" and country == 0) or (climate == "dust" and country == 2):
+		cone(n, Vector3.UP * .395, .092, .057, .79, "9c582e", 8).rotation.z = -.11
+		for i in 7:
+			var angle = TAU * i / 7
+			var pos = Vector3(.08 + .23 * sin(angle), .822 + .046 * (i % 2), .23 * cos(angle))
+			var frond = ball(
+				n, pos, Vector3(.222, .105, .615), ["358049", "6db243", "55933b"][i % 3]
+			)
+			frond.rotation = Vector3(.25 if i % 2 else -.35, angle, 0)
+		return
+	if climate == "snow":
 		cone(n, Vector3.UP * 0.23, 0.082, 0.067, 0.47, "834431")
 		for k in 3:
 			cone(
@@ -258,7 +295,7 @@ func tree(n):
 				0.4 - k * 0.075,
 				0.017,
 				0.62,
-				["186648", "288450", "48aa4f"][k],
+				["196348", "37845e", "dbf5fa"][k],
 				8
 			)
 		return
@@ -268,6 +305,18 @@ func tree(n):
 		["4e8060", "739d64", "89b87e"],
 		["1b804e", "62a549", "3d9046"]
 	][country]
+	if expanded:
+		match climate:
+			"leaves":
+				leaves = ["a04a2f", "df802d", "ddae46"]
+			"dust":
+				leaves = ["938a38", "b8a84a", "78833d"]
+			"rain", "spray":
+				leaves = ["20755a", "58b843", "207d42"]
+			"petals":
+				leaves = ["e88aa8", "ffb7bf", "ffd2ba"]
+			_:
+				leaves = ["3b8e47", "87b746", "488653"]
 	cone(n, Vector3.UP * 0.32, 0.095, 0.05, 0.64, "84543a", 8)
 	for j in 3:
 		var size = 0.59 if j == 1 else 0.47
@@ -277,7 +326,7 @@ func tree(n):
 			Vector3(size, size * 0.91, size),
 			leaves[j]
 		)
-	if country == 1:
+	if climate == "petals":
 		for j in 5:
 			ball(
 				n,
@@ -288,7 +337,7 @@ func tree(n):
 
 
 func ground_cover(n):
-	if country == 3:
+	if code == "NL":
 		var color = ["f14151", "ffb910", "f25caa", "ff6230"][rng.randi_range(0, 3)]
 		for i in 3:
 			var x = (i - 1) * 0.15
@@ -296,21 +345,22 @@ func ground_cover(n):
 			box(n, Vector3(x, 0.11, z), Vector3(0.034, 0.22, 0.034), "196442")
 			cone(n, Vector3(x, 0.26, z), 0.045, 0.081, 0.145, color, 7)
 		return
-	var rock = country == 2 and rng.randf() < 0.6
+	var rock = climate in ["dust", "snow"] or (code == "AU" and rng.randf() < 0.6)
+	var shades = ["8195ab", "aac3ce"] if climate == "snow" else ["df945d", "c67846"]
 	for j in 3:
 		if rock:
 			box(
 				n,
 				Vector3(0.12 * (j - 1), 0.05, 0.06 * j),
 				Vector3(0.2, 0.17, 0.16),
-				"bc633e" if j % 2 else "db8446",
+				shades[j % 2],
 				0.06
 			)
 		else:
 			ball(n, Vector3(0.084 * (j - 1), 0.12, 0), Vector3(0.104, 0.28, 0.132), "42874a" if j % 2 else "73ab33").rotation.z = (
 				(1 - j) * 0.67
 			)
-	if not rock:
+	if not rock and rng.randf() < .38:
 		ball(
 			n,
 			Vector3(0.0, 0.24, 0.06),
@@ -324,11 +374,69 @@ const COAST_SCENES = [
 	"palm", "rocks", "beacon", "whale", "sail", "raft", "turtle", "buoy", "treasure", "ferry"
 ]
 
+const INLAND = [
+	"AF",
+	"AD",
+	"AM",
+	"AT",
+	"AZ",
+	"BY",
+	"BT",
+	"BO",
+	"BW",
+	"BF",
+	"BI",
+	"CF",
+	"TD",
+	"CZ",
+	"SZ",
+	"ET",
+	"HU",
+	"KZ",
+	"XK",
+	"KG",
+	"LA",
+	"LS",
+	"LI",
+	"LU",
+	"MW",
+	"ML",
+	"MD",
+	"MN",
+	"NP",
+	"NE",
+	"MK",
+	"PY",
+	"RW",
+	"SM",
+	"RS",
+	"SK",
+	"SS",
+	"CH",
+	"TJ",
+	"TM",
+	"UG",
+	"UZ",
+	"VA",
+	"ZM",
+	"ZW"
+]
+
 
 func coast(points, unit, shared_coast):
-	var scenes = COAST_SCENES.duplicate() if shared_coast == null else shared_coast
+	# Exclusions belong to this country. Only remove placed pieces from the shared cup pool.
+	var scenes = (COAST_SCENES if shared_coast == null else shared_coast).duplicate()
+	if code in INLAND:
+		scenes.erase("whale")
+	if code in INLAND or climate in ["snow", "leaves"]:
+		scenes.erase("palm")
+		scenes.erase("turtle")
+	for kind in ["sail", "turtle"]:
+		if scene_order.has("sails" if kind == "sail" else kind):
+			scenes.erase(kind)
 	var candidates = range(points.size())
-	while scenes and candidates:
+	var budget = ceili((points.size() - 1) / 10.0)
+	while scenes and candidates and budget > 0:
 		var i = candidates.pop_at(rng.randi_range(0, candidates.size() - 1))
 		for attempt in 12:
 			var dir = Vector2.from_angle(rng.randf() * TAU)
@@ -336,12 +444,16 @@ func coast(points, unit, shared_coast):
 			if not offshore(at) or not clear(at, 0.86, points, unit):
 				continue
 			var kind = scenes.pop_at(rng.randi_range(0, scenes.size() - 1))
+			if code == "AU" and not has_node("Coast_surf"):
+				kind = "surf"
 			var n = group(self, at + Vector3.DOWN * 0.29)
 			n.rotation.y = rng.randf_range(-0.64, 0.64)
 			n.name = "Coast_" + kind
 			occupied.append([at, 1.54])
 			sea_scene(n, kind)
+			budget -= 1
 			if shared_coast != null:
+				shared_coast.erase(kind)
 				return
 			break
 
@@ -356,6 +468,17 @@ func sea_scene(n, kind):
 		motion.tween_property(n, "position:y", -0.27 + 0.062 * d, rate)
 		motion.parallel().tween_property(n, "rotation:z", d * 0.077, rate)
 	match kind:
+		"surf":
+			ball(n, Vector3.ZERO, Vector3(1.64, .19, .44), "ff692b")
+			ball(n, Vector3.UP * .074, Vector3(1.48, .08, .32), "ffdb42")
+			for j in 6:
+				ball(
+					n,
+					Vector3(-.74 + .23 * j, .15, -.29),
+					Vector3(.41, .13 + .13 * sin(j * .74), .25),
+					"ddffff"
+				)
+			rider(group(n, Vector3.UP * .13))
 		"whale":
 			ball(n, Vector3.ZERO, Vector3(1.31, 0.83, 0.88), "336398")
 			for side in [-1, 1]:
@@ -497,30 +620,26 @@ func reef(n, kind):
 
 
 func village(n):
-	if remaining:
-		ball(
-			n,
-			Vector3.DOWN * 0.055,
-			Vector3(1.66, 0.17, 1.39),
-			["64af43", "83bb56", "ce7941", "5da74b"][country]
-		)
-		remaining.pop_at(rng.randi_range(0, remaining.size() - 1)).call(n)
-		return
-	# Smaller settlements have different footprints, roofs, gardens and orientations.
-	var places = rng.randi_range(2, 4)
+	cluster(n, rng.randi_range(2, 4), true)
+
+
+func grove(n):
+	cluster(n, 1 if climate == "dust" else rng.randi_range(1, 3), false)
+
+
+func cluster(n, places, settlement):
 	var angle = rng.randf_range(0, TAU)
 	for i in places:
 		var offset = Vector3.RIGHT.rotated(Vector3.UP, angle + i * TAU / places)
 		var start = n.get_child_count()
-		if i == 0 or (i == 2 and places == 4):
+		if settlement and (i == 0 or (i == 2 and places == 4)):
 			dwelling(n)
 		else:
 			tree(n)
+		var scale_by = rng.randf_range(.53, .8) if places > 1 else .99
 		var local = Transform3D(
-			Basis(Vector3.UP, rng.randf_range(-0.7, 0.7)).scaled(
-				Vector3.ONE * rng.randf_range(0.43, 0.72)
-			),
-			offset * rng.randf_range(0.26, 0.49)
+			Basis(Vector3.UP, rng.randf_range(-0.7, 0.7)).scaled(Vector3.ONE * scale_by),
+			offset * (.4 if settlement else .28) if places > 1 else Vector3.ZERO
 		)
 		for j in range(start, n.get_child_count()):
 			n.get_child(j).transform = local * n.get_child(j).transform
@@ -695,10 +814,13 @@ func mill(n):
 	cone(n, Vector3.UP * 0.455, 0.378, 0.236, 0.91, "9e4527", 10)
 	cone(n, Vector3.UP * 0.986, 0.36, 0, 0.377, "214954", 10)
 	box(n, Vector3(0, 0.175, 0.346), Vector3(0.159, 0.33, 0.08), "452932")
-	for d in [-1, 1]:
-		box(n, Vector3(0, 0.81, 0.295), Vector3(0.108, 1.413, 0.054), "ffefbc").rotation.z = (
-			d * 0.785
-		)
+	var rotor = group(n, Vector3(0, .81, .295))
+	for i in 4:
+		var blade = group(rotor)
+		blade.rotation.z = i * PI / 2
+		box(blade, Vector3(0, .38, 0), Vector3(.049, .74, .055), "552d26")
+		box(blade, Vector3(.087, .49, 0), Vector3(.15, .49, .034), "ffefbc")
+	rotor.create_tween().set_loops().tween_property(rotor, "rotation:z", TAU, 7.).from(0.)
 	ball(n, Vector3(0, 0.81, 0.334), Vector3.ONE * 0.172, "e73223")
 
 
@@ -706,16 +828,19 @@ func mill(n):
 func local_scene(at, zone):
 	var base = group(self, at)
 	base.rotation.y = rng.randf_range(-0.35, 0.35)
-	match scene_order[zone]:
-		0:
-			vendor(base)
-		1:
-			train(base)
-		2:
-			kangaroo(base)
-		3:
-			canal(base)
-	base.name = "Visit" + str(zone)
+	var kind = scene_order[zone]
+	match kind:
+		"bike", "taxi":
+			street(base, kind == "taxi")
+		"elephant", "camel":
+			safari(base, kind == "elephant")
+		"sails", "turtle", "canoe":
+			lagoon(base, kind)
+		"grapes", "coffee", "wheat":
+			harvest(base, kind)
+		_:
+			Callable(self, kind).call(base)
+	base.name = "Visit_" + kind
 
 
 func vendor(base):
@@ -727,7 +852,7 @@ func vendor(base):
 	box(base, Vector3.UP * 0.48, Vector3(1.07, 0.055, 0.51), "ffdfab")
 	for i in 9:
 		var x = (i - 4) * 0.132
-		var tint = "ffb222" if i % 2 else "fff4db"
+		var tint = ("ffb222" if code == "MY" else trim[0]) if i % 2 else "fff4db"
 		box(base, Vector3(x, 0.998, 0), Vector3(0.132, 0.057, 0.77), tint, 0.012).rotation.x = 0.19
 		ball(base, Vector3(x, 0.91, 0.36), Vector3(0.134, 0.152, 0.079), tint)
 	for i in 5:
@@ -751,7 +876,7 @@ func train(base):
 	box(base, Vector3(0, 0.412, 0), Vector3(1.95, 0.135, 0.42), "445774")
 	var carriage = group(base, Vector3.UP * 0.641)
 	box(carriage, Vector3.ZERO, Vector3(1.03, 0.322, 0.336), "fffae8", 0.147)
-	box(carriage, Vector3(0, -0.053, 0), Vector3(1.006, 0.052, 0.348), "205691")
+	box(carriage, Vector3(0, -0.053, 0), Vector3(1.006, 0.052, 0.348), trim[0])
 	for i in 5:
 		box(
 			carriage,
@@ -812,3 +937,386 @@ func kangaroo(base):
 	for j in 2:
 		t.tween_property(roo, "position:y", 0.251, 0.22).set_ease(Tween.EASE_OUT)
 		t.tween_property(roo, "position:y", 0, 0.21).set_ease(Tween.EASE_IN)
+
+
+func hawker_plate(base, rice):
+	cone(base, Vector3.ZERO, .81, .98, .11, "f8f6df", 48)
+	ball(base, Vector3(0, .065, 0), Vector3(1.7, .07, 1.61), "3c934f")
+	if rice:
+		ball(base, Vector3(-.19, .105, 0), Vector3(.86, .63, .86), "fffef1")
+		ball(base, Vector3(.39, .15, .24), Vector3(.53, .21, .51), "bf3823")
+		ball(base, Vector3(.36, .15, -.27), Vector3(.43, .15, .5), "fff9eb")
+		ball(base, Vector3(.36, .245, -.27), Vector3(.25, .09, .26), "ffb51d")
+		for i in 3:
+			var slice_at = Vector3(-.6 + i * .18, .14 + i * .013, .37 + i * .1)
+			cone(base, slice_at, .156, .156, .065, "227b43")
+			cone(base, slice_at + Vector3.UP * .034, .131, .131, .016, "c5ee86")
+	else:
+		for i in 4:
+			var row = group(base, Vector3(-.54 + i * .25, .19, 0))
+			row.rotation.y = (i - 1) * .09
+			box(row, Vector3.ZERO, Vector3(.035, .035, 1.54), "ffcc86")
+			for j in 4:
+				var chunk = box(
+					row,
+					Vector3(0, 0, -.53 + .22 * j),
+					Vector3(.21, .245, .21),
+					"b74115" if (i + j) % 3 == 0 else "ea7723",
+					.074
+				)
+				chunk.rotation.y = sin(i * j) * .21
+				box(chunk, Vector3.UP * .12, Vector3(.18, .014, .033), "813820")
+		cone(base, Vector3(.56, .16, .04), .23, .28, .23, "fff3d6")
+		cone(base, Vector3(.56, .28, .04), .24, .24, .02, "b96121")
+
+
+func lanterns(base):
+	for d in [-1, 1]:
+		cone(base, Vector3(.78 * d, .61, 0), .042, .04, 1.22, "703821")
+		var pot = group(base, Vector3(.58 * d, .04, .24))
+		cone(pot, Vector3.UP * .11, .11, .16, .23, "c4592f")
+		for j in 4:
+			ball(pot, Vector3((j - 1.5) * .054, .29, .02), Vector3(.12, .36, .12), "85d54c").rotation.z = (
+				(1.5 - j) * .42
+			)
+	for i in 5:
+		var x = (i - 2) * .315
+		var y = 1.05 + x * x * .31
+		box(base, Vector3(x, y, 0), Vector3(.34, .023, .023), "3f302a").rotation.z = x * .6
+		var lamp = group(base, Vector3(x, y, 0))
+		cone(lamp, Vector3.DOWN * .24, .04, .04, .4, "f5a72b")
+		var bulb = ball(
+			lamp,
+			Vector3.DOWN * .22,
+			Vector3(.239, .283, .239),
+			"ff6131" if i % 2 == 0 else "ffca32"
+		)
+		bulb.material_override = bulb.material_override.duplicate()
+		bulb.material_override.emission_enabled = true
+		bulb.material_override.emission = Color("f65411") * .47
+		var sway = lamp.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+		for side in [-1, 1]:
+			sway.tween_property(lamp, "rotation:z", side * .35, .81 + i * .04)
+
+
+func canopy(base):
+	for d in [-1, 1]:
+		cone(base, Vector3(.71 * d, .66, -.1), .109, .065, 1.32, "784223")
+		ball(base, Vector3(.72 * d, 1.32, -.08), Vector3(.72, .54, .74), "2ab563")
+		ball(base, Vector3(.83 * d, 1.55, -.08), Vector3(.51, .49, .51), "86d43b")
+	box(base, Vector3(0, 1.34, 0), Vector3(1.48, .105, .11), "945729")
+	var vine = group(base, Vector3.UP * 1.34)
+	cone(vine, Vector3.DOWN * .32, .028, .028, .64, "33762b")
+	var monkey = group(vine, Vector3(0, -.72, .09))
+	ball(monkey, Vector3.DOWN * .16, Vector3(.31, .4, .28), "8b4627")
+	ball(monkey, Vector3.ZERO, Vector3(.44, .39, .4), "99401d")
+	ball(monkey, Vector3(0, -.03, .13), Vector3(.36, .29, .19), "ffca84")
+	for d in [-1, 1]:
+		ball(monkey, Vector3(.207 * d, .017, .02), Vector3.ONE * .145, "af542a")
+		ball(monkey, Vector3(.078 * d, .018, .219), Vector3.ONE * .055, INK)
+		ball(monkey, Vector3(.12 * d, .003, 0), Vector3(.097, .36, .09), "a24b27").rotation.z = (
+			d * .53
+		)
+		ball(monkey, Vector3(.115 * d, -.321, .03), Vector3(.121, .15, .148), "734022")
+	for i in 10:
+		ball(
+			monkey,
+			Vector3(.15 + .19 * sin(i * .39), -.124 - .14 * cos(i * .39), -.14),
+			Vector3.ONE * .076,
+			"8b4627"
+		)
+	var swing = vine.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	for d in [-1, 1]:
+		swing.tween_property(vine, "rotation:z", d * .58, .96)
+
+
+func rider(node):
+	for d in [-1, 1]:
+		ball(node, Vector3(.11 * d, .13, 0), Vector3(.11, .34, .12), "203d62").rotation.z = d * .52
+		ball(node, Vector3(.21 * d, .38, 0), Vector3(.33, .086, .1), "e89957").rotation.z = -.24
+	ball(node, Vector3(0, .35, 0), Vector3(.27, .33, .25), "fa6841")
+	ball(node, Vector3(0, .607, 0), Vector3.ONE * .266, "ffa565")
+	ball(node, Vector3(0, .691, 0), Vector3(.31, .15, .31), "ffdd38")
+
+
+func street(base, taxi):
+	box(base, Vector3.ZERO, Vector3(1.96, .04, .81), "7f8295")
+	var vehicle = group(base, Vector3.UP * .2)
+	for d in [-1, 1]:
+		var wheel = group(vehicle, Vector3(.322 * d, 0, 0))
+		for j in 2:
+			var tire = cone(
+				wheel,
+				Vector3.BACK * (.022 * j),
+				.183 - .057 * j,
+				.183 - .057 * j,
+				.071,
+				"273244" if not j else "e2e2cf"
+			)
+			tire.rotation.x = PI / 2
+		box(wheel, Vector3.BACK * .063, Vector3(.032, .264, .02), "a45136")
+		wheel.create_tween().set_loops().tween_property(wheel, "rotation:z", -TAU, 1.3).from(0.)
+	if taxi:
+		box(vehicle, Vector3.UP * .21, Vector3(.78, .266, .48), "13ab9a")
+		for d in [-1, 1]:
+			box(vehicle, Vector3(.32 * d, .54, 0), Vector3(.05, .64, .4), "176797")
+		box(vehicle, Vector3.UP * .83, Vector3(.9, .116, .58), "ffcb34")
+		ball(vehicle, Vector3(.395, .24, .14), Vector3.ONE * .136, "fff3ba")
+	else:
+		for d in [-1, 1]:
+			box(vehicle, Vector3(.18 * d, .144, 0), Vector3(.072, .49, .074), "ec582f").rotation.z = (
+				d * .77
+			)
+		box(vehicle, Vector3.UP * .29, Vector3(.51, .062, .073), "ed5237")
+		rider(group(vehicle, Vector3.UP * .19))
+	var trip = vehicle.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	for d in [1, -1]:
+		trip.tween_property(vehicle, "position:x", .441 * d, 1.71)
+		trip.tween_property(vehicle, "rotation:y", PI if d == 1 else 0., .65)
+
+
+func safari(base, elephant):
+	var fur = "8896ad" if elephant else "bb7236"
+	for d in [-1, 1]:
+		for z in [-1, 1]:
+			cone(base, Vector3(.28 * d, .32, z * .19), .088, .121, .61, fur)
+	ball(base, Vector3.UP * .64, Vector3(1., .67, .68), fur)
+	var head = group(base, Vector3(.49, .81, 0))
+	if not elephant:
+		ball(base, Vector3(-.11, .9, 0), Vector3(.49, .43, .43), fur)
+		ball(head, Vector3(.038, .134, 0), Vector3(.25, .77, .28), fur).rotation.z = -.31
+	var face = group(head, Vector3(.18, .44, 0) if not elephant else Vector3.ZERO)
+	ball(face, Vector3.ZERO, Vector3(.58, .5, .53) if elephant else Vector3(.407, .27, .27), fur)
+	for d in [-1, 1]:
+		ball(face, Vector3(.145, .03, (.226 if elephant else .113) * d), Vector3.ONE * .064, INK)
+		ball(
+			face,
+			Vector3(-.11, .072, (.25 if elephant else .088) * d),
+			Vector3(.4, .48, .164) if elephant else Vector3(.08, .22, .073),
+			fur
+		)
+	if elephant:
+		for i in 9:
+			ball(
+				face,
+				Vector3(.185 + .034 * i, -.05 - .12 * sin(.49 * i), 0),
+				Vector3.ONE * (.17 - .008 * i),
+				fur
+			)
+	var sway = head.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	for d in [1, -1]:
+		sway.tween_property(head, "rotation:z", .22 * d, 1.3)
+
+
+func swing(node, property, low, high, duration):
+	node.set_indexed(property, low)
+	var t = node.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	t.tween_property(node, property, high, duration)
+	t.tween_property(node, property, low, duration)
+
+
+func cable(base):
+	for d in [-1, 1]:
+		var peak = group(base, Vector3(.58 * d, 0, -.15))
+		var h = 1.08 + .16 * d
+		cone(peak, Vector3.UP * h * .5, .37, 0, h, "5f7798", 7)
+		cone(peak, Vector3.UP * h * .82, .14, 0, h * .38, "f4ffff", 7)
+		box(peak, Vector3(0, h - .12, .21), Vector3(.05, .67, .05), "233f62")
+	box(base, Vector3(0, 1.23, .06), Vector3(1.29, .027, .035), INK).rotation.z = .27
+	var line = group(base, Vector3(0, 1.23, .06))
+	line.rotation.z = .27
+	var cabin = group(line)
+	cabin.rotation.z = -.27
+	box(cabin, Vector3.DOWN * .11, Vector3(.037, .24, .04), INK)
+	box(cabin, Vector3.DOWN * .35, Vector3(.45, .37, .35), trim[0], .095)
+	box(cabin, Vector3.DOWN * .31, Vector3(.46, .16, .36), "8bd9ed")
+	box(cabin, Vector3.DOWN * .31, Vector3(.026, .17, .37), MILK)
+	box(cabin, Vector3.DOWN * .18, Vector3(.42, .045, .34), MILK)
+	swing(cabin, "position:x", -.52, .52, 3.1)
+
+
+func balloon(base):
+	var basket = group(base)
+	cone(basket, Vector3.UP * .09, .091, .13, .18, "ab5a29", 8)
+	for d in [-1, 1]:
+		box(basket, Vector3(d * .155, .29, 0), Vector3(.019, .32, .019), INK).rotation.z = -d * .29
+	for i in 10:
+		var panel = group(basket)
+		panel.rotation.y = TAU * i / 10
+		ball(panel, Vector3(0, .83, .214), Vector3(.304, 1., .45), trim[0] if i % 2 else MILK)
+	cone(basket, Vector3.UP * .39, .124, .25, .18, trim[1])
+	swing(basket, "position:y", .034, .33, 2.5)
+	swing(basket, "rotation:z", -.14, .12, 3.)
+
+
+func kite(base):
+	var spool = group(base)
+	spool.rotation.z = -.35
+	box(spool, Vector3.UP * .59, Vector3(.014, 1.2, .014), MILK)
+	var wing = group(spool, Vector3.UP * 1.18)
+	wing.rotation.z = PI / 4
+	box(wing, Vector3.ZERO, Vector3(.57, .57, .04), trim[0])
+	box(wing, Vector3.BACK * .023, Vector3(.39, .39, .033), MILK)
+	box(wing, Vector3.BACK * .045, Vector3(.26, .26, .02), trim[1])
+	var tail = group(wing, Vector3(-.27, -.27, 0))
+	for i in 4:
+		box(tail, Vector3(0, -.12 * i, 0), Vector3(.028, .15, .028), "ffc739")
+		box(tail, Vector3(0, -.12 * i, 0), Vector3(.14, .071, .047), trim[i % 2]).rotation.z = .35
+	swing(tail, "rotation:z", -1.5, -.88, .54)
+	swing(spool, "rotation:z", -.41, .23, 2.)
+
+
+func pottery(base):
+	cone(base, Vector3.UP * .088, .53, .45, .18, "744135", 12)
+	var wheel = group(base, Vector3.UP * .18)
+	cone(wheel, Vector3.UP * .039, .49, .51, .078, "efb765")
+	cone(wheel, Vector3.UP * .27, .22, .36, .4, trim[0])
+	cone(wheel, Vector3.UP * .58, .36, .143, .23, trim[0])
+	cone(wheel, Vector3.UP * .79, .14, .21, .21, trim[1])
+	cone(wheel, Vector3.UP * .892, .162, .167, .015, INK)
+	for i in 12:
+		var panel = group(wheel)
+		panel.rotation.y = i * PI / 6
+		box(panel, Vector3(0, .46, .341), Vector3(.126, .126, .032), MILK if i % 2 else "ffb93e").rotation.z = (
+			PI / 4
+		)
+	wheel.create_tween().set_loops().tween_property(wheel, "rotation:y", TAU, 5.).from(0.)
+
+
+func loom(base):
+	for side in [-1, 1]:
+		box(base, Vector3(.58 * side, .61, 0), Vector3(.087, 1.22, .14), "74442b")
+		box(base, Vector3(.58 * side, .062, 0), Vector3(.16, .124, .56), "643627")
+		box(base, Vector3(0, .66 + .43 * side, 0), Vector3(1.32, .098, .107), "aa6738")
+	for i in 13:
+		var x = (i - 6) * .076
+		box(base, Vector3(x, .65, 0), Vector3(.024, .86, .025), MILK)
+		box(base, Vector3(x, .42, 0), Vector3(.08, .384, .061), trim[i % 2])
+		box(base, Vector3(x, .47 + .067 * cos(i * 1.55), .039), Vector3(.082, .082, .024), "ffda73").rotation.z = (
+			PI / 4
+		)
+	var shuttle = group(base, Vector3(0, .69, .044))
+	ball(shuttle, Vector3.ZERO, Vector3(.34, .106, .12), "ffb454")
+	box(shuttle, Vector3.ZERO, Vector3(.13, .126, .137), trim[1])
+	swing(shuttle, "position:x", -.44, .44, .75)
+
+
+func drums(base):
+	for i in 3:
+		var drum = group(base, Vector3((i - 1) * .475, 0, .16 if i == 1 else 0.))
+		var h = [.48, .66, .55][i]
+		cone(drum, Vector3.UP * h * .5, .158, .228, h, trim[i % 2], 12)
+		for j in 8:
+			var cord = group(drum)
+			cord.rotation.y = j * PI / 4.
+			box(cord, Vector3(0, h * .5, .194), Vector3(.023, h, .025), "ffc452").rotation.x = .12
+		cone(drum, Vector3.UP * h, .226, .229, .061, MILK)
+		var mallet = group(drum, Vector3(0, h + .096, -.31))
+		box(mallet, Vector3.BACK * .15, Vector3(.035, .035, .36), INK)
+		ball(mallet, Vector3.BACK * .31, Vector3.ONE * .126, "ef6441")
+		swing(mallet, "rotation:x", -.88, 0., [.23, .46, .345][i])
+
+
+func fountain(base):
+	cone(base, Vector3.UP * .085, .73, .75, .17, "ffcc84", 12)
+	cone(base, Vector3.UP * .174, .67, .67, .026, "39cbf3", 12)
+	cone(base, Vector3.UP * .38, .19, .093, .44, MILK)
+	cone(base, Vector3.UP * .62, .16, .371, .14, trim[0], 12)
+	cone(base, Vector3.UP * .686, .33, .33, .027, "65e7ff", 12)
+	for i in 6:
+		var jet = group(base)
+		jet.rotation.y = TAU * i / 6.
+		for j in 3:
+			var drop = ball(jet, Vector3.ZERO, Vector3.ONE * .09, "a8f9ff")
+			var t = drop.create_tween().set_loops()
+			t.tween_interval(j * .28)
+			t.tween_method(splash.bind(drop), 0., 1., .84)
+			t.tween_interval(.56 - j * .28)
+
+
+func splash(phase, drop):
+	drop.position = Vector3(0, .7 + .46 * sin(phase * PI) - .52 * phase * phase, .12 + .43 * phase)
+
+
+func parrot(base):
+	cone(base, Vector3.UP * .29, .1, .076, .58, "693425")
+	box(base, Vector3.UP * .56, Vector3(1.23, .09, .13), "995220")
+	var bird = group(base, Vector3.UP * .59)
+	ball(bird, Vector3(0, .28, 0), Vector3(.36, .59, .39), "eb452b")
+	ball(bird, Vector3(.083, .606, .01), Vector3.ONE * .424, "e73927")
+	ball(bird, Vector3(.252, .561, .053), Vector3(.213, .277, .271), "ffba38")
+	ball(bird, Vector3(.292, .482, .053), Vector3(.115, .151, .221), INK)
+	for side in [-1, 1]:
+		ball(bird, Vector3(.152, .643, .17 * side), Vector3.ONE * .123, MILK)
+		ball(bird, Vector3(.167, .649, .214 * side), Vector3.ONE * .068, INK)
+		var wing = group(bird, Vector3(-.04, .42, side * .14))
+		ball(wing, Vector3(-.121, -.176, 0), Vector3(.23, .54, .147), "126fbd").rotation.z = -.51
+		ball(wing, Vector3(-.057, -.099, 0), Vector3(.26, .32, .172), "ffd72e")
+		swing(wing, "rotation:x", -side * 1.04, -side * .08, .49)
+	swing(bird, "rotation:y", -.95, .25, 1.8)
+
+
+func harvest(base, kind):
+	var wheat = kind == "wheat"
+	for i in 11 if wheat else 3:
+		var stem = group(
+			base, Vector3((i - 5) * .114 if wheat else (i - 1) * .478, 0, sin(i * 2.) * .16)
+		)
+		box(stem, Vector3.UP * .38, Vector3(.046, .765, .043), "ac7939")
+		for d in [-1, 1]:
+			ball(stem, Vector3(.11 * d, .77, 0), Vector3(.32, .122, .23), "388e45").rotation.z = (
+				d * .46
+			)
+		for j in 6 if wheat else 10:
+			var x = (j % 2 - .5) * .078 if wheat else sin(j * 1.9) * .122 * (1. - j * .076)
+			var at = Vector3(
+				x, 1.16 - j * .067 if wheat else .712 - .039 * j, .079 + cos(j * 1.9) * .055
+			)
+			var color = "fdb72a" if wheat else ("db3925" if kind == "coffee" else "64318e")
+			ball(stem, at, Vector3(.104, .142, .112), color)
+		swing(stem, "rotation:z", -.169, .146, 1.2 + .17 * sin(i))
+
+
+func lagoon(base, kind):
+	ball(base, Vector3.UP * .027, Vector3(1.74, .121, 1.19), "55e4ef")
+	ball(base, Vector3.UP * .065, Vector3(1.49, .117, 1.03), "17a4cc")
+	if kind == "turtle":
+		for i in 3:
+			var baby = group(base, Vector3(-.24 + i * .24, .15, (i % 2 - .5) * .45))
+			ball(baby, Vector3.ZERO, Vector3(.36, .199, .282), "3e8648")
+			ball(baby, Vector3.UP * .061, Vector3(.24, .102, .21), "9bd544")
+			ball(baby, Vector3(.194, .036, 0), Vector3.ONE * .151, "92ce45")
+			for d in [-1, 1]:
+				ball(baby, Vector3(.222, .061, d * .061), Vector3.ONE * .033, INK)
+				var fin = ball(baby, Vector3(.055, 0, .15 * d), Vector3(.145, .076, .21), "65ba44")
+				swing(fin, "rotation:y", -.92, .72, .48)
+			swing(baby, "position:x", -.42 + i * .24, -.01 + i * .24, 2.2)
+		return
+	var hull = group(base, Vector3.UP * .157)
+	ball(hull, Vector3.ZERO, Vector3(1.103, .223, .281), trim[0])
+	box(hull, Vector3.UP * .059, Vector3(.97, .046, .234), MILK)
+	if kind == "sails":
+		cone(hull, Vector3.UP * .51, .024, .02, .981, "663b2a")
+		for side in [-1, 1]:
+			var sail = cone(
+				hull,
+				Vector3(side * .179, .53, 0),
+				.183,
+				.017,
+				.723,
+				trim[1] if side == 1 else MILK,
+				8
+			)
+			sail.scale.z = .37
+			sail.rotation.z = side * .36
+	else:
+		for d in [-1, 1]:
+			box(hull, Vector3(.27 * d, .052, -.127), Vector3(.052, .044, .367), "f1ba65")
+		ball(hull, Vector3(0, .012, -.31), Vector3(.863, .085, .105), "b56133")
+		var oar = group(hull, Vector3(0, .134, .161))
+		box(oar, Vector3.ZERO, Vector3(.042, .644, .05), "a77234")
+		ball(oar, Vector3.DOWN * .239, Vector3(.133, .242, .05), trim[1])
+		oar.rotation.x = -.94
+		swing(oar, "rotation:z", -.88, .88, .88)
+	swing(hull, "rotation:z", -.113, .07, 1.49)
+	swing(hull, "position:x", -.15, .14, 2.1)

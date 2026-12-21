@@ -50,6 +50,7 @@ func run():
 			assert(
 				world.atlas.index == idx and state.country == idx and state.tour.code == leg.code
 			)
+			assert(world.scenery.houses_built == 0)
 			assert(state.phase == "question" and not state.general)
 			var expected = Race.Deck.new(Race.COUNTRIES[idx], false)
 			assert(tour.question in expected.piles[state.level])
@@ -123,6 +124,7 @@ func check_resume():
 	assert(resume.player().stamps == [1, 2] and resume.s.tour.code == "SG")
 	resume.move(-2, "setback")
 	resume.landed()
+	assert(resume.s.tour.journey == [0, 1, 0])
 	assert(resume.s.tour.code == "MY" and resume.s.players[0].stamps == [5])
 	resume.pass_turn()
 	resume.pass_turn()

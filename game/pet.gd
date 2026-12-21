@@ -34,6 +34,7 @@ var travel := 0.0
 var bearing := 0.0
 var distance_steps := 0.0
 var greeting := false
+var champion := false
 var graduation: Node3D
 var headwear: Node3D
 var spin = false
@@ -165,6 +166,13 @@ func _process(delta):
 		idle_gesture()
 	if travel > 0:
 		run_pose()
+	elif mood != Mood.THINKING:
+		personality(jump, droop)
+	if champion:
+		for i in 2:
+			var a = smoothstep(.32, 1., elapsed)
+			arms[i].rotation = Vector3(-1.6 - a * .82, 0, (2 * i - 1) * .14)
+			arms[i].scale.y = 1.64 + a * .52
 	accessories(droop)
 	if cap.visible:
 		cap.rotation.z = 0.035 * breath + 0.12 * travel * sin(distance_steps * TAU)
@@ -361,3 +369,36 @@ func segment(node, a, b):
 	if not a.is_equal_approx(b):
 		node.quaternion = Quaternion(Vector3.UP, a.direction_to(b))
 	node.scale.y = a.distance_to(b) + 0.18
+
+
+func personality(jump, droop):
+	var beat = pow(maxf(0., sin(phase * 1.8)), 4)
+	match kind:
+		Kind.CORGI:
+			# A big victory dance, followed by a sheepish double take on a miss.
+			body.rotation.z += jump * sin(elapsed * 16.) * .33
+			head.rotation.y += droop * .58 * sin(elapsed * 7.)
+			arms[1].rotation.z += beat * .7
+		Kind.BEAR:
+			head.rotation.x += .16 * beat
+			head.rotation.y += .32 * snappedf(sin(phase * 1.4), .5) * beat
+			head.rotation.z *= .4
+		Kind.CAT:
+			var sit = .5 + .5 * cos(phase * 1.35) if mood == Mood.IDLE else 0.
+			for foot in feet:
+				foot.position.z += .32 * sit
+				foot.position.y += .12 * sit
+			body.position.y -= .12 * sit
+			head.rotation.y += .53 * beat * sin(phase * 8.)
+		Kind.TIGER:
+			arms[1].rotation.z += .83 * beat
+			arms[1].rotation.x -= .98 * beat
+			body.rotation.z -= .18 * beat
+		Kind.HORSE:
+			head.rotation.x += .22 * beat
+			body.rotation.y *= .35
+			body.position.y -= jump * .17
+		Kind.KOALA:
+			head.rotation.z += .29 * beat
+			head.rotation.y += .52 * sin(phase * .94)
+			arms[0].rotation.z -= .5 * beat

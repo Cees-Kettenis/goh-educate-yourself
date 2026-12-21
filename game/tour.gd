@@ -1,5 +1,6 @@
 extends RefCounted
 ## The route and profile use country codes so reordering the picker keeps saves valid.
+const Race = preload("res://game/race.gd")
 const Clothes = preload("res://game/clothes.gd")
 const Places = preload("res://game/destinations.gd")
 const ROUTES = {
@@ -173,6 +174,22 @@ func _init(file := "user://world-tour.cfg"):
 			profile.entry = profile.checkpoint.tour.code
 		elif profile.origin and not profile.records:
 			profile.entry = profile.origin
+	if profile.avatar not in Race.CAST:
+		profile.avatar = Race.CAST[0]
+	if profile.checkpoint:
+		var players = profile.checkpoint.players
+		players[0].avatar = profile.avatar
+		for i in range(1, players.size()):
+			if (
+				players[i].avatar not in Race.CAST
+				or players.slice(0, i).any(func(p): return p.avatar == players[i].avatar)
+			):
+				players[i].avatar = (
+					Race
+					. CAST
+					. filter(func(k): return not players.any(func(p): return p.avatar == k))
+					. front()
+				)
 	if not can_wear(profile.look):
 		profile.look = Clothes.EMPTY.duplicate()
 
@@ -187,7 +204,7 @@ func can_wear(look):
 
 
 func save_traveller(look, avatar, nickname):
-	if not can_wear(look) or avatar < 0 or avatar >= 10:
+	if not can_wear(look) or avatar not in Race.CAST:
 		return false
 	if look[2] and profile.gear in [6, 7]:
 		profile.gear = 0
@@ -334,10 +351,10 @@ func length(code):
 
 
 func rival(code, offset = 0):
-	var avatar = {"MY": 6, "JP": 2, "AU": 4, "NL": 8, "EG": 2, "CA": 1}.get(
-		code, absi(code.hash()) % 10
+	var avatar = {"MY": 3, "JP": 2, "AU": 4, "NL": 9, "EG": 2, "CA": 1}.get(
+		code, Race.CAST[absi(code.hash()) % Race.CAST.size()]
 	)
-	var others = range(10)
+	var others = Race.CAST.duplicate()
 	others.erase(profile.avatar)
 	if avatar == profile.avatar:
 		avatar = others.front()
@@ -378,6 +395,7 @@ func start(race, code, cup = -1):
 	if cup >= 0 and cup < routes.size():
 		s.tour.legs = Cup.build(routes[cup], s.length)
 		s.tour.passports = {}
+		s.tour.journey = [0]
 	race.tour = self
 	race.add(1)
 	s.players[0].avatar = profile.avatar
@@ -466,6 +484,11 @@ func arrive(race):
 	var s = race.s
 	var p = s.players[0]
 	var country = Cup.country(s, p.pos)
+	if s.tour.has("journey"):
+		var stops = s.tour.journey
+		var target = Cup.leg(s, p.pos)
+		while stops.back() != target:
+			stops.append(stops.back() + signi(target - stops.back()))
 	if country == s.country:
 		return
 	var t = s.tour
@@ -578,7 +601,7 @@ func record(s):
 		if s.redemption:
 			p.points += 2
 	else:
-		t.missed.append([s.prompt, s.options[s.correct], s.fact])
+		t.missed.append([s.prompt, Race.solution(s), s.fact])
 		t.mistakes.append(
 			{"level": s.level, "card": question, "code": t.code, "due": profile.runs + 2}
 		)
@@ -599,6 +622,7 @@ func finish(s):
 	var name = Places.names[s.country]
 	var next = ""
 	var rewards = []
+	var opened_region = -1
 	if t.cup >= 0:
 		name = WORLD if t.cup == routes.size() else chapters[t.cup]
 	if not won:
@@ -639,7 +663,8 @@ func finish(s):
 		elif first_cup and cup_open(routes.size()):
 			next = "World Championship unlocked!"
 		elif first_cup:
-			next = chapters[active_region()] + " unlocked"
+			opened_region = active_region()
+			next = chapters[opened_region] + " unlocked"
 		else:
 			next = "Cup won!"
 	for topic in t.stats:
@@ -657,6 +682,7 @@ func finish(s):
 			new_gear.append(GEAR[i])
 	profile.checkpoint = {}
 	summary = {
+		"opened_region": opened_region,
 		"rewards": rewards,
 		"gear": new_gear,
 		"accuracy": accuracy,

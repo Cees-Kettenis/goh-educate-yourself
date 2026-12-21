@@ -11,8 +11,8 @@ func _initialize():
 func run():
 	var toys = Toys.new()
 	root.add_child(toys)
-	assert(Pet.GAITS.size() == Race.NAMES.size())
-	for k in Race.NAMES.size():
+	assert(Race.CAST.size() == 6 and Race.CAST.all(func(id): return id < Pet.GAITS.size()))
+	for k in Race.CAST:
 		var pet = toys.animal(toys, k)
 		pet.set_process(false)
 		pet.pose(Pet.Mood.IDLE, true)
@@ -49,5 +49,5 @@ func run():
 		assert(pet.legs.all(func(part): return not part.visible))
 		assert(pet.body.rotation.y < 0.3 and pet.core.scale == Vector3.ONE)
 		pet.free()
-	print("Verified all ten characters in motion and on return to the question pose.")
+	print("Verified all six characters in motion and on return to the question pose.")
 	quit()

@@ -451,18 +451,6 @@ def basics(pack):
             [names[k] for k in near[:15] if k not in w.border[c] and c not in w.border[k]],
             f"{names[c]} shares a land border with {w.article(b)}.",
         )
-    dish, desc = w.food[c]
-    if not words(dish) & words(desc) and c not in ("BB", "BS", "MH", "NR", "CB"):
-        pack.add(
-            0,
-            "Food",
-            "order",
-            f"You order {dish} in {home}. What arrives?",
-            desc,
-            [w.food[k][1] for k in near[:14] if not words(desc) & words(w.food[k][1])],
-            f"{dish}  •  {desc}",
-            dish,
-        )
     indep = w.field(w.books[c], "Government", "Independence")
     match = re.fullmatch(r"\d+ (\w+) (\d{4}) \(from (?:the )?([A-Za-z ]+)\)", indep)
     if match and match[3] in [
@@ -898,6 +886,29 @@ def culture(pack):
             seen[field] += 1
 
 
+TASTING = {code: row for group in groups("tasting.txt").values() for code, *row in group}
+assert set(TASTING) == set(codes) - {"MY"}
+
+
+def tasting(pack):
+    c = pack.code
+    dish, desc = w.food[c]
+    recipe, prompt, answer, *wrong = TASTING[c]
+    q = prompt.format(dish)
+    note = f"{dish}  •  {desc}"
+    image = "dish-" + recipe
+    assert len(wrong) == 3 and len(q) <= 88 and w.plain(answer) not in w.plain(q), c
+    if c in original:
+        # Keep the existing fact ID and replace its text clue, not a second card.
+        row = next(r for r in pack.rows if r[2] == dish)
+        row[1:7] = [q, answer, *wrong, note]
+        row[9].update(picture=image, format="picture")
+        return
+    assert pack.add(
+        0, "Food", "picture", q, answer, wrong, note, dish, image=image, fixed=True
+    ), (c, q, answer, wrong)
+
+
 def local_pack(c):
     pack = Pack(c)
     assert pack.authored(1, "Culture", "story", STORIES[c])
@@ -916,6 +927,67 @@ def local_pack(c):
         landmarks(pack)
     culture(pack)
     vocabulary(pack)
+    for topic, entries in groups("discoveries.txt").items():
+        for country, level, *row, source in entries:
+            if c == country:
+                image = "coast" if c == "BN" else ""
+                assert pack.authored(
+                    int(level), topic, "discovery", row, image=image, source=source
+                ), row
+    if c != "MY":
+        tasting(pack)
+    else:
+        for card in pack.rows:
+            if card[2] in ("Nasi lemak", "Satay"):
+                card[9]["picture"] = "rice" if card[2] == "Nasi lemak" else "skewers"
+                card[9]["format"] = "picture"
+            if card[2] == "Thank you":
+                card[1] = (
+                    "You hand back a lost purse and hear ‘terima kasih’. What did the owner say?"
+                )
+    # Use distinct, recognisable outlines and show all four as unlabelled maps.
+    for group in (
+        "MY JP NZ PH",
+        "IT GB GR NO",
+        "AU IN BR ZA",
+        "TH VN CL AR",
+        "EG MX FR KE",
+        "ID CU IS LK",
+        "ES DE PL UA",
+        "KR PT IE IL",
+        "CA DK MG TR",
+        "AT CN RU PA",
+        "US HR NP SA",
+        "CO VE EC PE",
+        "PK BO SE ET",
+        "FI SO NG MN",
+        "DO BD MM MA",
+        "YE TN UY NA",
+        "KZ BY GT PG",
+        "SI KH CY CZ",
+        "RO LA BG IR",
+        "TZ RS SN AE",
+        "PY UG EE NE",
+        "ZM AZ GE CR",
+        "BE IQ CD HU",
+        "KG OM CM LV",
+    ):
+        shapes = group.split()
+        if c in shapes:
+            options = ["outline-" + k for k in shapes if k != c]
+            assert pack.authored(
+                1,
+                "Geography",
+                "silhouette",
+                [
+                    "Which outline belongs to " + w.article(c) + "?",
+                    "outline-" + c,
+                    *options,
+                    "The highlighted outline is "
+                    + w.article(c)
+                    + ", with north at the top.",
+                ],
+            )
     return pack
 
 
@@ -1042,6 +1114,29 @@ def general_pack():
             if a in OVERLAP:
                 pack.rows[-1][9]["exclude"] = [names[k] for k in OVERLAP[a].split()]
     assert tuple(pack.count[i] for i in range(4)) == TARGETS
+    for card in pack.rows:
+        if card[2] in ("Cuckoo", "Woodpecker"):
+            card[9].update(picture="sound-" + card[2].lower(), format="sound")
+        if card[2] == "Suez Crisis":
+            card[1:7] = [
+                "Which event happened after World War II but before the Cuban Missile Crisis?",
+                "Suez Crisis",
+                "Great Depression",
+                "Fall of the Berlin Wall",
+                "Arab Spring",
+                "The Suez Crisis in 1956 came between the war’s end in 1945 and the missile crisis in 1962.",
+            ]
+            card[9]["format"] = "timeline"
+        if card[2] == "Penguin":
+            card[1:7] = [
+                "Three of these birds fly. Which one swims with its wings instead?",
+                "Penguin",
+                "Kingfisher",
+                "Albatross",
+                "Pelican",
+                "A penguin’s wings are stiff flippers that propel it through water.",
+            ]
+            card[9]["format"] = "odd one out"
     pack.rng.shuffle(pack.rows)
     return pack
 
