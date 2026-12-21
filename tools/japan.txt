@@ -1,0 +1,156 @@
+#Street food|000111011111
+Sushi|Vinegared rice|Nigiri and maki
+Ramen|Wheat noodles in broth|Tonkotsu and shoyu styles
+Takoyaki|Octopus batter balls|Moulds with round wells
+Okonomiyaki|Savoury cabbage pancake|Hiroshima and Osaka styles
+Tempura|Lightly battered seafood or veg|Crisp coating and tentsuyu
+Yakitori|Grilled chicken skewers|Charcoal and tare sauce
+Onigiri|Rice ball|Triangle with a nori band
+Soba|Buckwheat noodles|New Year's Eve noodles
+Udon|Thick white noodles|Sanuki style from Kagawa
+Tonkatsu|Breaded pork cutlet|Panko and shredded cabbage
+Gyoza|Filled dumplings|Pleated crescent wrappers
+Miso soup|Soybean paste soup|Dashi and tofu cubes
+#Café|011010122122
+Matcha|Powdered green tea|Whisked with bamboo
+Taiyaki|Fish-shaped cake|Sea bream mould
+Dorayaki|Sweet filled pancakes|Doraemon's favourite
+Mochi|Chewy rice cake|Pounded sticky rice
+Dango|Sweet dumpling skewer|Three spring colours
+Kakigori|Finely shaved frozen dessert|Summer ice with syrup
+Anpan|Sweet filled bread roll|Red bean paste in bread
+Melonpan|Cookie-crusted bun|Cross-hatched top
+Castella|Nagasaki sponge cake|Portuguese baking influence
+Hojicha|Roasted green tea|Brown tea with toasty aroma
+Genmaicha|Tea with toasted rice|Popped grains among leaves
+Ramune|Fizzy soft drink|Glass marble stopper
+#Traditions|011122221112
+Origami|Paper folding|Cranes from a square sheet
+Ikebana|Flower arranging|Asymmetric stems in a vase
+Kintsugi|Pottery repair|Gold-highlighted cracks
+Bonsai|Miniature tree cultivation|Pruning roots in shallow pots
+Sumi-e|Ink wash painting|Monochrome brush landscapes
+Shodo|Art of calligraphy|Writing characters in ink
+Kabuki|Dramatic stage theatre|Bold kumadori makeup
+Noh|Slow classical theatre|Carved masks on stage
+Bunraku|Puppet theatre|Three handlers per main figure
+Taiko|Large drums|Bachi striking sticks
+Shamisen|Three-stringed instrument|Large plectrum and long neck
+Shakuhachi|Bamboo flute|Blown from the end
+#Daily life|011111101111
+Kimono|Traditional wrapped garment|Wide obi sash
+Geta|Wooden sandals|Raised wooden teeth
+Tatami|Woven floor mat|Room sizes counted in mats
+Futon|Roll-up bedding|Mattress stored in a cupboard
+Kotatsu|Heated low table|Blanket over your knees
+Genkan|Entrance area|Space for removing shoes
+Shoji|Sliding paper screen|Translucent lattice panels
+Bento|Packed meal|Compartment lunch box
+Furoshiki|Reusable wrapping cloth|Knotted fabric parcels
+Onsen|Natural hot spring bath|Geothermal mineral water
+Ryokan|Traditional inn|Japanese-style guest rooms
+Konbini|Convenience store|Snacks and bill payments
+#Festivals|111121221221
+Hanami|Flower viewing|Picnics under blossoms
+Obon|Honouring ancestral spirits|Bon Odori dancing
+Tanabata|Star festival|Wishes on bamboo
+Hinamatsuri|Doll festival|Tiered imperial court display
+Children's Day|May holiday for children|Carp streamers
+Setsubun|Seasonal bean throwing|Driving out oni
+Shichi-Go-San|Childhood shrine visits|Ages seven, five and three
+Sapporo Snow Festival|Winter sculpture festival|Giant figures in Odori Park
+Gion Matsuri|Kyoto's July festival|Yasaka Shrine floats
+Nebuta Matsuri|Aomori summer parade|Illuminated warrior floats
+Tsukimi|Autumn moon viewing|Offerings of pampas grass
+Shogatsu|Japanese New Year|Osechi boxes
+#Wildlife|011212200211
+Japanese macaque|Snow monkey|Hot springs in Jigokudani
+Sika deer|Spotted deer|Bowing for crackers in Nara
+Red-crowned crane|White wetland bird with red crown|Winter dances in Hokkaido
+Japanese giant salamander|Large river amphibian|Flat head and wrinkled skin
+Koi|Ornamental carp|Colourful garden ponds
+Tanuki|Raccoon dog|Ceramic figures with straw hats
+Shiba Inu|Small native dog breed|Doge meme
+Akita Inu|Large spitz from northern Honshu|Hachiko at Shibuya
+Iriomote cat|Rare island wildcat|Small feline of the Yaeyamas
+Japanese serow|Mountain goat-antelope|Short backward-curving horns
+Firefly|Glowing insect|Summer flashes by streams
+Cicada|Noisy summer insect|Empty shells on trees
+#Cities|001101111222
+Tokyo|National capital|Shibuya Crossing
+Kyoto|Former imperial capital of Heian|Kinkaku-ji
+Osaka|Dotonbori canal district|Glico running man sign
+Hiroshima|Peace Memorial Park|Atomic Bomb Dome
+Sapporo|Hokkaido's capital|Odori Park
+Nara|Free-roaming temple deer|Great Buddha at Todai-ji
+Kobe|Port famed for marbled beef|Mount Rokko
+Yokohama|Port south of Tokyo|Minato Mirai
+Nagoya|Major city in Aichi|Castle with golden shachihoko
+Kanazawa|Capital of Ishikawa|Kenroku-en Garden
+Nagasaki|Historic trading port in Kyushu|Dejima trading post
+Fukuoka|City famous for Hakata ramen|Canal City Hakata
+#Nature|011101112222
+Mount Fuji|Tallest peak in Japan|Volcano by Lake Kawaguchi
+Lake Biwa|Largest lake in Japan|Freshwater lake in Shiga
+Shinano|Longest Japanese river|Flows to the sea at Niigata
+Hokkaido|Northernmost main island|Furano lavender fields
+Shikoku|Smallest of four main islands|88-temple pilgrimage
+Honshu|Largest Japanese island|Main island of the Alps of Japan
+Kyushu|Southwestern main island|Mount Aso
+Okinawa Island|Main island of the Ryukyus|Naha and Shuri Castle
+Yakushima|Island of ancient cedars|Jomon Sugi
+Miyajima|Island of the floating shrine gate|Itsukushima Shrine
+Tsugaru Strait|Water between Honshu and Hokkaido|Seikan Tunnel below
+Seto Inland Sea|Sea between three main islands|Naoshima art island
+#Sport|001121100011
+Sumo|Wrestling in a circle|Dohyo and salt throwing
+Judo|Throws and grappling|Kodokan founded by Kano
+Karate|Strikes and kicks|Okinawan empty hand
+Kendo|Armoured sword fighting|Bamboo shinai
+Kyudo|Traditional archery|Long asymmetric bow
+Aikido|Redirecting an attacker's force|Morihei Ueshiba
+Baseball|Bats and diamonds|Koshien high school tournament
+Football|Eleven players and two goals|Samurai Blue
+Figure skating|Ice jumps to music|Yuzuru Hanyu
+Tennis|Rackets on a divided court|Naomi Osaka
+Rugby union|Oval ball and scrums|Brave Blossoms
+Ski jumping|Flying off a snowy ramp|Noriaki Kasai
+#Stories|010000001111
+My Neighbor Totoro|Forest spirit and two sisters|Catbus
+Spirited Away|Girl trapped in a spirit bathhouse|Chihiro and No-Face
+One Piece|Pirates seeking treasure|Monkey D. Luffy
+Naruto|Young ninja's quest|Hidden Leaf Village
+Dragon Ball|Seven wish-granting orbs|Goku and Shenron
+Doraemon|Robot cat from the future|Nobita and a magic pocket
+Pokémon|Catching pocket monsters|Pikachu and Eevee
+Sailor Moon|Magical schoolgirl guardians|Usagi Tsukino
+Godzilla|Giant reptilian monster|Atomic breath
+Kiki's Delivery Service|Young witch with a delivery job|Jiji the black cat
+Princess Mononoke|Wolf girl and forest gods|Ashitaka and Iron Town
+Ponyo|Fish who wants to be human|Sosuke by the sea
+#Travel|001221111111
+Shinkansen|High-speed rail|Bullet train nickname
+Yamanote Line|Tokyo loop railway|Green-striped Tokyo trains
+Torii|Shrine gateway|Two posts and crossbeams
+Omamori|Protective charm|Small brocade amulet
+Ema|Wooden prayer plaque|Wishes hung on racks
+Omikuji|Paper fortune slip|Bad luck tied to a branch
+Maneki-neko|Beckoning lucky cat|Raised paw in shop windows
+Daruma|Round wish doll|Filling in one eye for a goal
+Kokeshi|Wooden doll|Cylindrical body without arms
+Koinobori|Fish-shaped windsock|Flying carp in May
+Yukata|Casual summer robe|Cotton festival wear
+Suica|Transit smart card|Penguin mascot on a rail card
+#History|110212221222
+Edo|Old name for Tokyo|Capital of Tokugawa shoguns
+Meiji Restoration|Return of imperial rule in 1868|End of the shogunate
+Samurai|Warrior class|Daisho sword pair
+Shogun|Military ruler|Head of a bakufu
+Daimyo|Feudal lord|Domain ruled from a castle
+Ronin|Masterless warrior|Legend of the forty-seven
+Himeji Castle|White Heron Castle|Fortress in Hyogo
+Hokusai|Ukiyo-e master of Mount Fuji views|Great Wave off Kanagawa
+Murasaki Shikibu|Heian court novelist|The Tale of Genji
+Matsuo Basho|Travelling haiku poet|Old pond and jumping frog
+Tokugawa Ieyasu|Founder of the Edo shogunate|Victory at Sekigahara
+Hiroshige|Printmaker of travel scenes|Fifty-three Stations of the Tokaido

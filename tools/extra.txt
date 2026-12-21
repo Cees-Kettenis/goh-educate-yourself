@@ -1,0 +1,215 @@
+#Flags
+FM|1|What do the four white stars on this flag represent?|The four states|Four seasons|Four languages|Four oceans|Each star represents one state in the federation.
+NR|2|What does the gold line above the white star represent?|The equator|A shipping lane|A beach|A mountain range|The star sits below the line because the island lies south of the equator.
+MH|2|The orange and white bands represent which pair of island chains?|Ralik and Ratak|Gilbert and Phoenix|Windward and Leeward|Society and Cook|Ralik means sunset and Ratak means sunrise.
+TV|1|Why are the nine stars arranged in this particular pattern?|They map the islands|They show a constellation|They follow a trade route|They mark wind directions|The flag shows the relative positions of Tuvalu's islands.
+PW|1|What does the yellow disc on this flag represent?|The full moon|A gold coin|The sun|A coconut|The full moon is associated with peace and tranquillity in Palauan tradition.
+LR|2|What do the eleven stripes on Liberia's flag commemorate?|Independence signatories|Historic ports|Mountain peaks|Founding ships|Eleven men signed Liberia's declaration of independence in 1847.
+VC|1|What do the green diamonds recall in the nickname for these islands?|Gems of the Antilles|Islands of fire|Spice islands|Windward sails|The three gems form a V for Vincent.
+SB|1|What does the diagonal yellow stripe represent?|Sunshine|A road|A volcano|An ocean current|The gold band lies between blue for sea and green for land.
+BB|1|Why does the trident on this flag have a broken shaft?|A break with colonial rule|A hurricane|A naval defeat|A coral reef|The broken trident was chosen for the independence flag in 1966.
+AG|1|What does the rising sun on the flag of Antigua and Barbuda symbolise?|A new era|Seven islands|A summer harvest|A royal crown|The design looks forward to a new chapter in the islands' history.
+DM|2|What do the ten stars around the parrot stand for?|Parishes|Rivers|Islands|Volcanoes|Dominica is divided into ten parishes.
+LS|1|What is the black object at the centre of this flag?|A traditional hat|A mountain|A shield|A musical instrument|The conical Basotho hat is called a mokorotlo.
+BS|1|What does the band of gold between two aquamarine stripes stand for?|Sandy beaches|Gold mines|Sunrise|Sugar fields|The turquoise bands represent the waters surrounding the islands.
+GY|2|What do the white edges of the Golden Arrowhead represent?|Rivers|Snow|Clouds|Cotton|The white lines recall Guyana's extensive waterways.
+WS|1|Which constellation appears on this flag?|Southern Cross|Orion|Cassiopeia|Leo|Five white stars depict the constellation also known as Crux.
+MV|1|What does the green rectangle on this flag symbolise?|Peace and prosperity|Rice fields|A naval fleet|The equator|The white crescent inside the rectangle represents Islam.
+BT|1|What is the dragon on Bhutan's flag holding in its claws?|Jewels|Flowers|Arrows|Scrolls|The jewels symbolise the wealth and security of the country.
+KI|2|What does the wavy area below the rising sun represent?|Pacific Ocean|Rain clouds|Ice sheets|Mountain ranges|The islands are spread over an immense area of the Pacific.
+GM|2|Which feature is represented by the central blue band?|A river|A mountain range|A railway|The night sky|The Gambia River runs through the country towards the Atlantic.
+GD|1|What do the six stars on the outer border originally represent?|Six parishes|Six mountains|Six spices|Six ships|A seventh star occupies the centre of the flag.
+TL|2|What does the white star represent on the flag of Timor-Leste?|A guiding light|A volcano|A single island|A royal family|The star is described as a light that guides the people.
+#History
+AG|3|Which crop was processed at Betty's Hope using two large windmills?|Sugar cane|Cocoa|Cotton|Coffee|The surviving mills recall the plantation's history of enslaved labour.
+AT|3|Which treaty formally restored Austrian sovereignty in 1955?|Austrian State Treaty|Treaty of Rome|Treaty of Paris of 1783|Treaty of Tordesillas|The agreement was signed at the Belvedere in Vienna.
+BS|3|Which settlement was the first capital of The Bahamas before Nassau?|Charles Town|Freeport|Alice Town|Dunmore Town|Charles Town was rebuilt and renamed Nassau in the 1690s.
+BB|3|Which Barbados uprising of 1816 takes its name from an enslaved ranger?|Bussa's Rebellion|Baptist War|Morant Bay Rebellion|Demerara Rebellion|Bussa helped organise resistance on the Bayley's plantation.
+BE|3|In which city did the Belgian Revolution begin after an opera performance in 1830?|Brussels|Bruges|Antwerp|Ghent|The performance took place at the Théâtre de la Monnaie.
+BT|3|Who became Bhutan's first hereditary king in 1907?|Ugyen Wangchuck|Jigme Dorji Wangchuck|Jigme Singye Wangchuck|Jigme Khesar Namgyel|The ceremony took place at Punakha Dzong.
+BW|3|What was the colonial capital of Bechuanaland, located outside today's Botswana?|Mafeking|Francistown|Gaborone|Kasane|The administration moved to Gaborone just before independence.
+KM|3|Which island remained under French administration when the other three became independent in 1975?|Mayotte|Anjouan|Mohéli|Grande Comore|The four islands had been administered together by France.
+CZ|3|What was the peaceful 1989 transition from communist rule in Czechoslovakia called?|Velvet Revolution|Carnation Revolution|Rose Revolution|Orange Revolution|Student protests and mass demonstrations helped bring about the transition.
+DJ|3|Which inland capital did the railway from Djibouti reach in 1917?|Addis Ababa|Nairobi|Kampala|Khartoum|The line gave Ethiopia a rail connection to the coast.
+DM|3|What name did the Kalinago give the island now known as Dominica?|Wai'tukubuli|Hispaniola|Borinquen|Lacatan|The name is often translated as tall is her body.
+GQ|3|What was the island of Bioko called under Spanish rule?|Fernando Pó|São Vicente|Príncipe|Gorée|The island was once named for a Portuguese navigator.
+SZ|3|Which king led Swaziland at independence in 1968?|Sobhuza II|Mswati III|Moshoeshoe I|Letsie III|Sobhuza II had been named king as an infant in 1899.
+FR|3|Which French king issued the Edict of Nantes in 1598?|Henry IV|Louis XIV|Francis I|Charles X|The edict granted limited religious rights to French Protestants.
+GM|3|What was Banjul called before its name changed in 1973?|Bathurst|Freetown|Victoria|Georgetown|The former name honoured a British colonial secretary.
+DE|3|Which city hosted the assembly that drafted Germany's 1919 republican constitution?|Weimar|Bonn|Frankfurt|Hamburg|The republic took its familiar name from this meeting place.
+GD|3|Which prime minister came to power in Grenada's 1979 revolution?|Maurice Bishop|Eric Gairy|Herbert Blaize|Keith Mitchell|The New Jewel Movement formed the People's Revolutionary Government.
+GW|3|Who co-founded the PAIGC and led the struggle for independence until his death in 1973?|Amílcar Cabral|Samora Machel|Agostinho Neto|Patrice Lumumba|The movement sought independence for Guinea-Bissau and Cabo Verde.
+HU|3|Which treaty set Hungary's new borders after the First World War?|Trianon|Brest-Litovsk|Lausanne|Utrecht|It was signed near Versailles in 1920.
+IT|3|Which city was the first capital of the unified Kingdom of Italy in 1861?|Turin|Florence|Rome|Milan|Florence and then Rome later served as capital.
+CI|3|Who became the first president of independent Côte d'Ivoire?|Félix Houphouët-Boigny|Léopold Senghor|Kwame Nkrumah|Sékou Touré|He led the country from independence in 1960 until 1993.
+KI|3|Which raised coral island was known as Ocean Island during the phosphate mining era?|Banaba|Tarawa|Kiritimati|Abaiang|Many Banabans were resettled on Rabi Island in Fiji.
+LA|3|Which kingdom founded by Fa Ngum is remembered as the Land of a Million Elephants?|Lan Xang|Ayutthaya|Majapahit|Pagan|Fa Ngum founded the kingdom in the fourteenth century.
+LR|3|Which settlement joined Liberia as a county after a brief period as a separate republic in 1857?|Maryland|Bong|Nimba|Grand Gedeh|The former Republic of Maryland was centred on Cape Palmas.
+MH|3|Which atoll gave its name to the two-piece swimsuit unveiled in 1946?|Bikini|Majuro|Kwajalein|Jaluit|The designer borrowed the name just after a nuclear test at the atoll.
+FM|3|Which dynasty ruled from Nan Madol before the rise of the Nahnmwarki system?|Saudeleur|Tuʻi Tonga|Kamehameha|Pomare|Oral tradition links the end of Saudeleur rule to Isokelekel.
+MM|3|What was the last royal capital of Burma before British annexation in 1885?|Mandalay|Yangon|Bagan|Naypyidaw|King Thibaw was sent into exile after the fall of the city.
+NR|3|Where were more than a thousand Nauruans deported during the Second World War?|Truk Lagoon|Guam|Fiji|Hawaii|Survivors returned from what is now called Chuuk in 1946.
+PW|3|Which island was the site of a major 1944 battle over an airfield in Palau?|Peleliu|Koror|Babeldaob|Kayangel|The battle lasted more than two months.
+PS|3|Which historic city contains the archaeological mound of Tell es-Sultan?|Jericho|Hebron|Bethlehem|Nablus|The mound preserves evidence of very early permanent settlement.
+PG|3|At which highland site did ancient farmers dig extensive drainage channels?|Kuk|Port Moresby|Rabaul|Lae|Evidence at Kuk records thousands of years of wetland cultivation.
+KN|3|Which US founding figure was born on Nevis?|Alexander Hamilton|Benjamin Franklin|John Adams|James Madison|His early years were spent in the Caribbean.
+LC|3|Which field brought Saint Lucian scholar Arthur Lewis his 1979 international prize?|Economics|Chemistry|Medicine|Physics|He shared the economics award for research on development.
+VC|3|Which Garifuna leader resisted British expansion on Saint Vincent in the 1790s?|Joseph Chatoyer|Tacky|Bussa|Cuffy|Chatoyer is commemorated on National Heroes Day.
+SC|3|Which remote Seychelles atoll is famous for its large wild population of giant tortoises?|Aldabra|Mahé|Praslin|La Digue|Aldabra shelters a large wild population of giant tortoises.
+SB|3|Which island was the focus of a six-month Allied campaign that began in August 1942?|Guadalcanal|Malaita|Choiseul|Makira|Control of Henderson Field was an important objective.
+SS|3|In which capital was Sudan's Comprehensive Peace Agreement signed in 2005?|Nairobi|Juba|Khartoum|Entebbe|The agreement led to the referendum on South Sudanese independence.
+ES|3|Which city was the last stronghold of the Nasrid dynasty, taken in 1492?|Granada|Toledo|Córdoba|Valencia|The Nasrid rulers built much of the Alhambra complex.
+SE|3|Which ship sank on its maiden voyage in Stockholm in 1628?|Vasa|Mary Rose|Victory|Endeavour|The warship was raised in 1961 and is now displayed in a museum.
+TL|3|What name did the armed resistance wing of Fretilin adopt in 1975?|FALINTIL|UNTAET|ASEAN|INTERFET|The name abbreviates the Portuguese title of the liberation forces.
+TG|3|Which European power established the Togoland protectorate in 1884?|Germany|Spain|Portugal|Belgium|After the First World War the territory was split into two mandates.
+TV|3|Which explorer gave the name Ellice to Funafuti after the owner of his ship in 1819?|Arent de Peyster|James Cook|Abel Tasman|Louis de Bougainville|The name was later extended to the island group.
+GB|3|Which king was defeated at the Battle of Bosworth Field in 1485?|Richard III|Henry V|John|Charles I|Henry Tudor's victory established a new royal dynasty.
+US|3|Which countries agreed to the 1803 Louisiana Purchase?|France and the United States|Spain and Mexico|Britain and Canada|France and Spain|The transfer doubled the approximate size of the United States.
+VU|3|What unusual arrangement governed the New Hebrides from 1906 to 1980?|Joint British and French rule|A Dutch colony|A Portuguese trading post|An Australian state|The joint administration was known as a condominium.
+VA|3|Which agreement created the independent Vatican City State in 1929?|Lateran Treaty|Treaty of Rome|Treaty of Vienna|Concordat of Worms|The agreement settled the Roman Question between Italy and the Holy See.
+#Island life
+FM|0|Why can the traditional money of Yap be almost impossible to carry?|It can be a huge stone disc|It melts when touched|It must stay underwater|It is tied to a bird|Ownership of a rai stone can change without moving the stone.
+FM|1|What draws wreck divers to Chuuk Lagoon?|Sunken ships|Dinosaur bones|Volcanic glaciers|Underground railways|Many Japanese ships sank in the lagoon during Operation Hailstone in 1944.
+FM|2|On which island would you hike to the waterfall of Kepirohi?|Pohnpei|Kosrae|Yap|Weno|The waterfall drops over broad rock ledges near the coast.
+FM|1|Who handles defence under Micronesia's Compact of Free Association?|United States|Japan|Australia|New Zealand|The compact came into force in 1986.
+FM|2|Which drink is traditionally prepared by pounding pepper plant roots on a basalt slab in Pohnpei?|Sakau|Mate|Kombucha|Lassi|The crushed roots are squeezed through hibiscus bark.
+FM|0|Which ocean surrounds the Federated States of Micronesia?|Pacific|Atlantic|Indian|Arctic|The islands stretch across the western part of the ocean.
+NR|1|Where would you go to see Nauru's parliament building?|Yaren|Anabar|Ewa|Baiti|Yaren hosts government offices even though Nauru has no official capital.
+NR|0|What body of water lies in a depression inland from Nauru's coast?|Buada Lagoon|Lake Victoria|Sydney Harbour|Bering Strait|Buada is an inland lagoon surrounded by vegetation.
+NR|2|What is celebrated on Angam Day in Nauru?|A population milestone|The start of fishing season|A naval battle|A royal wedding|Angam recalls the recovery of the Nauruan population to 1,500 people.
+NR|0|Which sport with four goalposts at each end is especially popular on Nauru?|Australian rules football|Ice hockey|Ski jumping|Bobsleigh|Teams play with an oval ball on a large oval field.
+TV|0|Which resource is collected from rooftops and kept in tanks on Tuvalu's low islands?|Rainwater|Natural gas|Geothermal steam|Volcanic ash|Rain is a crucial source of fresh water on the coral islands.
+TV|2|What is a traditional communal meeting house in Tuvalu called?|Maneapa|Yurt|Chalet|Igloo|A maneapa hosts village meetings and community festivities.
+TV|1|What is the fatele performed at celebrations in Tuvalu?|A group dance with singing|A canoe race|A wrestling contest|A shadow play|Seated singers and dancers build up the rhythm of a performance.
+TV|2|Which atoll is the northernmost in Tuvalu?|Nanumea|Funafuti|Nukufetau|Nukulaelae|Nanumea lies close to the southern Gilbert Islands.
+MH|0|What kind of feature is Kwajalein, a ring of reef and small islands around a lagoon?|An atoll|A fjord|A glacier|A delta|Kwajalein encloses one of the largest atoll lagoons on Earth.
+MH|1|What tree produces the flesh dried into copra on Marshallese farms?|Coconut palm|Mango tree|Date palm|Breadfruit tree|The dried flesh is pressed to make oil.
+MH|2|What did the United States test at Enewetak in 1952 under the name Ivy Mike?|A thermonuclear device|A space shuttle|A supersonic airliner|A deep-sea submarine|The explosion destroyed the island of Elugelab.
+MH|1|Where was John Marshall, the captain whose name the islands bear, from?|Britain|France|Germany|Spain|John Marshall was a British captain who sailed through the region in 1788.
+MH|0|What is a traditional outrigger on a Marshallese sailing canoe for?|Keeping the canoe stable|Catching rainwater|Measuring wind speed|Storing drinking water|A float attached to one side helps prevent capsizing.
+PW|0|What makes the small limestone islands of Palau's famous lagoon look like mushrooms?|Erosion at the waterline|Snow on the hilltops|Glacier movement|Cracks in desert clay|Wave action and marine organisms wear away the rock near sea level.
+PW|1|Which city served as the capital before the move to Ngerulmud in 2006?|Koror|Melekeok|Airai|Ngarchelong|Koror remains the country's main urban centre.
+PW|2|What is a traditional Palauan bai?|A meeting house|A sailing canoe|A woven sail|A type of fishing hook|Painted beams often tell stories about village history.
+PW|1|Which large marine mammal grazes the seagrass meadows of Palau?|Dugong|Humpback whale|Sea lion|Sperm whale|The dugong is a plant-eating relative of manatees.
+KI|0|Kiritimati is also known by the English name of which holiday?|Christmas|Easter|Thanksgiving|New Year's Day|The local spelling represents the sounds of the English name.
+KI|2|Which Kiribati island group contains the protected area around Kanton?|Phoenix Islands|Line Islands|Marquesas|Tuamotus|Kanton is the only permanently inhabited atoll in this protected area.
+KI|1|What is a Kiribati maneaba traditionally used for?|Community meetings|Salt mining|Horse racing|Gold refining|The communal gathering house is central to village decision-making.
+KI|0|Why did most early settlements on Kiribati's atolls develop close to the shore?|The land is very narrow|The interior has glaciers|The mountains are steep|The centre has thick jungle|Many islands are narrow strips between the ocean and a lagoon.
+#Culture
+GM|1|What kind of instrument is the Mandinka kora?|A string instrument|A bell|A wooden flute|A hand drum|A large gourd forms the resonating body of this bridge harp.
+GM|0|What do visitors look for in the trees at Abuko Nature Reserve?|Monkeys|Polar bears|Kangaroos|Llamas|Red colobus monkeys live in the reserve's woodland.
+GM|2|What does the Wassu archaeological site contain?|Stone circles|Pyramids|Rock churches|Roman baths|Wassu is part of the Stone Circles of Senegambia World Heritage site.
+GM|1|Which crop was long at the heart of The Gambia's export economy?|Groundnuts|Tea|Olives|Cranberries|Groundnuts are also called peanuts and are pressed for oil.
+LR|1|Who became Africa's first elected female head of state in 2006?|Ellen Johnson Sirleaf|Wangari Maathai|Joyce Banda|Graça Machel|She was elected in 2005 and took office the following January.
+LR|0|What did the Firestone plantation at Harbel grow for the tyre industry?|Rubber|Tea|Cocoa|Olives|Latex is tapped from the trees and processed into rubber.
+LR|2|Which forest national park in southeastern Liberia is known for pygmy hippos?|Sapo|Serengeti|Kruger|Etosha|Sapo protects a large area of Upper Guinean rainforest.
+LR|1|Which name did European traders use for this coast because of its melegueta pepper?|Grain Coast|Gold Coast|Ivory Coast|Skeleton Coast|The pepper seeds were traded as grains of paradise.
+BT|0|Which measure of national progress is especially associated with Bhutan?|Gross National Happiness|Consumer Price Index|Trade Balance|Population Density|The idea includes cultural and environmental wellbeing.
+BT|1|Which sport with a bow and distant targets is Bhutan's national sport?|Archery|Polo|Cricket|Badminton|Village competitions often feature singing and dancing.
+BT|2|What is a Bhutanese dzong?|A fortress complex|A woven belt|A prayer flag|A mountain goat|Many dzongs combine monastic and administrative functions.
+BT|1|What unusual animal with a goat-like face and heavy body is Bhutan's national animal?|Takin|Bison|Llama|Ibex|The takin lives in the eastern Himalayas.
+GY|2|What is the name of the vast savannah region of southwestern Guyana?|Rupununi|Serengeti|Pampas|Cerrado|The Kanuku Mountains divide the region into northern and southern savannahs.
+GY|0|Which language is used for official government business in Guyana?|English|Dutch|French|Portuguese|Guyana is the only independent South American state with English as its official language.
+AG|0|What attracts birdwatchers to Codrington Lagoon on Barbuda?|Frigatebirds|Emperor penguins|Ostriches|Kiwis|The lagoon shelters a large nesting colony.
+AG|2|Which game made Antiguan star Viv Richards famous?|Cricket|Basketball|Golf|Tennis|Richards captained the West Indies team.
+AG|1|What is unusual about the sand on some of Barbuda's beaches?|It has a pink tint|It sticks to magnets|It glows all day|It melts in sunlight|Tiny fragments of reddish shells give some beaches a rosy colour.
+BB|0|Which fish gives Barbados one of its best-known nicknames?|Flying fish|Clownfish|Swordfish|Pufferfish|It is often served alongside cou-cou.
+BB|2|What does the Crop Over festival traditionally mark?|End of the cane harvest|Start of the rainy season|First flight to the island|A naval victory|The festival grew out of plantation harvest celebrations.
+BS|0|What unexpected animals swim out to boats at Big Major Cay?|Pigs|Koalas|Penguins|Reindeer|The Exuma cay is widely known as Pig Beach.
+BS|2|What is Dean's Blue Hole off Long Island?|A submerged sinkhole|A volcanic cone|A river delta|A glacier|The deep flooded shaft is a well-known freediving site.
+BS|1|What is the main ingredient of a traditional Bahamian conch salad?|A sea snail|A root vegetable|A freshwater fish|A green mango|Chopped shellfish is mixed with citrus juice and vegetables.
+DM|1|Why is the water in Dominica's Boiling Lake so hot?|Geothermal activity|A factory discharge|A hot ocean current|Sunlight through glass|Volcanic heat reaches the flooded vent beneath the lake.
+DM|0|Which sea mammal is known for living off Dominica year-round?|Sperm whale|Walrus|Sea otter|Dugong|Deep water near the west coast provides feeding grounds.
+GD|0|What can divers see at the Molinere underwater park?|Sculptures|Pyramids|Ice caves|Dinosaur fossils|Artists installed figures on the seabed where marine life can grow on them.
+GD|2|Which island north of Grenada is known for its wooden boatbuilding tradition?|Carriacou|Aruba|Barbuda|Nevis|Shipwrights at Windward have passed down their skills for generations.
+KN|1|What stands on Brimstone Hill overlooking the coast of St Kitts?|A fortress|An observatory|A palace|A cathedral|Enslaved Africans built much of the fortress for the British military.
+KN|0|What is the Narrows between St Kitts and Nevis?|A sea channel|A mountain pass|A railway|A road tunnel|Swimmers cross the stretch of water in an annual race.
+KN|2|What kind of natural feature is Nevis Peak?|A volcano|A coral reef|A sandstone arch|A glacier|The peak dominates the centre of the island.
+LC|1|What can you see at the Sulphur Springs near Soufrière?|Bubbling mud pools|Ice geysers|Sand dunes|Petrified forests|Volcanic heat produces steaming pools and sulphurous gases.
+LC|0|Which colourful national bird is nicknamed Jacquot?|A parrot|A hummingbird|A pelican|An owl|The Saint Lucia parrot is found in the wild only on this island.
+LC|2|Which two flowers give their names to rival traditional societies on Saint Lucia?|Rose and marguerite|Lotus and tulip|Lily and iris|Orchid and poppy|La Rose and La Marguerite celebrate with music and elaborate ceremonies.
+LS|0|Which landscape covers most of Lesotho?|Mountain highlands|Coastal marshes|Sand dunes|Tropical jungle|The whole country lies more than a kilometre above sea level.
+LS|2|What is protected at Ha Kome near Teyateyaneng?|Cave dwellings|Royal ships|A walled port|Ancient canals|Homes built under a sandstone overhang have sheltered families for generations.
+LS|1|What is the Katse Dam designed to send to South Africa?|Water|Natural gas|Oil|Coal|It forms part of the Lesotho Highlands Water Project.
+MV|0|What type of craft is a traditional Maldivian dhoni?|A boat|A woven basket|A drum|A kite|Fishers have long used dhonis to travel between islands.
+MV|2|What is the main building material of the historic Friday Mosque in Malé?|Coral stone|Granite|Bamboo|Marble|The mosque's carved coral blocks date to the seventeenth century.
+MV|1|What provides the rhythm in a bodu beru performance?|Large drums|Glass bells|Flutes|Stringed lutes|The name literally means big drum in Dhivehi.
+WS|0|What is a Samoan umu used for?|Cooking on hot stones|Weaving cloth|Catching fish|Steering a canoe|Food is covered with leaves while it cooks.
+WS|2|Which author lived at Vailima and is buried on Mount Vaea?|Robert Louis Stevenson|Mark Twain|Charles Dickens|Herman Melville|The author of Treasure Island spent his final years in Samoa.
+WS|1|What did Samoa skip in December 2011 to align its week with major trading partners?|An entire calendar day|A national election|A census|A whole month|Thursday 29 December was followed by Saturday 31 December.
+SB|1|Which island contains the vast freshwater Lake Tegano?|Rennell|Guadalcanal|Malaita|Makira|The lake occupies a former lagoon on a raised coral atoll.
+SB|0|What do traditional Solomon Islands panpipe ensembles blow across?|Bamboo tubes|Stone bowls|Metal strings|Animal hides|Different tube lengths produce different pitches.
+PG|0|What are the elaborate gatherings known as sing-sings famous for?|Costumes and dancing|Camel races|Snow sculptures|Ice skating|Communities gather to share music, dress and performances.
+PG|1|Which widely spoken language developed as a contact language in Papua New Guinea?|Tok Pisin|Swahili|Bislama|Tagalog|It is used in broadcasting, parliament and daily conversation.
+VC|0|What erupted on Saint Vincent in April 2021, covering communities in ash?|A volcano|An offshore oil well|A glacier|A tornado|La Soufrière's eruption forced thousands of people to evacuate.
+VC|2|Which marine park in the Grenadines is known for its sea turtles?|Tobago Cays|Cayman Islands|Turks Islands|Exuma Cays|The marine park includes five small uninhabited islands.
+SS|0|What was the result of South Sudan's 2011 referendum?|Independence|Joining Kenya|Restoring a monarchy|Moving the capital|Voters overwhelmingly chose separation from Sudan.
+SS|1|Which animal holds particular cultural importance among Dinka pastoralists?|Cattle|Reindeer|Alpacas|Camels|Herds play a role in livelihoods, marriage customs and personal names.
+SL|1|What is the main purpose of the Tacugama sanctuary near Freetown?|Protecting chimpanzees|Raising horses|Breeding penguins|Growing orchids|The sanctuary cares for rescued western chimpanzees.
+SL|2|What kind of relic is the famous Sapi-Portuguese saltcellar made from?|Carved ivory|Fired clay|Woven reeds|Blown glass|Sapi artists made elaborate objects for European patrons around 1500.
+#World cities
+US|0|Which city has five boroughs including Brooklyn and Queens?|New York|Chicago|Los Angeles|Boston|The five boroughs united in 1898.
+AE|0|Where would you find the Burj Khalifa?|Dubai|Abu Dhabi|Sharjah|Ajman|The skyscraper opened in 2010.
+BR|1|Which city has the beaches of Copacabana and Ipanema?|Rio de Janeiro|Salvador|Recife|Fortaleza|Both beaches face the Atlantic.
+ZA|1|Which city sits beneath Table Mountain?|Cape Town|Durban|Pretoria|Johannesburg|A cableway carries visitors to the flat summit.
+MA|2|In which Moroccan city is the square called Jemaa el-Fnaa?|Marrakesh|Rabat|Fez|Casablanca|Storytellers and musicians perform in the square.
+MA|3|Which Moroccan city is home to the historic al-Qarawiyyin centre of learning?|Fez|Rabat|Tangier|Agadir|Its origins date to the ninth century.
+PL|3|Which Baltic port was the birthplace of the Solidarity trade union in 1980?|Gdańsk|Gdynia|Szczecin|Kołobrzeg|A shipyard strike led to a landmark agreement.
+#Language
+ES|2|Which language of the western Pyrenees has no known living linguistic relatives?|Basque|Spanish|Greek|Italian|Its name in the language itself is Euskara.
+GB|2|In which Celtic language does “cwtch” mean a cuddle or cosy space?|Welsh|Irish|Breton|Scottish Gaelic|The word is also used in local English.
+PE|3|Which Andean language family gave English the words llama and condor?|Quechua|Aymara|Guaraní|Mapudungun|Its varieties are spoken across several South American countries.
+#Rivers
+GB|0|Which river passes under Tower Bridge?|Thames|Severn|Tyne|Trent|Its lower reaches are tidal.
+FR|0|Which river divides Paris into the Left Bank and the Right Bank?|Seine|Loire|Rhône|Garonne|Notre-Dame stands on an island in the river.
+US|0|Which great river flows past New Orleans?|Mississippi|Colorado|Hudson|Missouri|Its delta extends into the Gulf of Mexico.
+CN|0|What is the longest river in Asia?|Yangtze|Yellow River|Mekong|Ganges|It flows from the Tibetan Plateau towards Shanghai.
+IT|0|Which river flows through Rome?|Tiber|Po|Arno|Adige|According to legend Romulus and Remus were found beside it.
+HU|1|Which river flows through both Vienna and Budapest?|Danube|Rhine|Elbe|Vistula|It reaches the Black Sea through a large delta.
+DE|1|Which river flows past Cologne Cathedral on its way towards the North Sea?|Rhine|Danube|Elbe|Main|It carries freight between inland Europe and coastal ports.
+RU|1|What is the longest river in Europe?|Volga|Danube|Ural|Don|It empties into the Caspian Sea.
+US|1|Which river carved the Grand Canyon in Arizona?|Colorado|Mississippi|Missouri|Columbia|It also flows through the Hoover Dam.
+PK|2|Which river flows past Hyderabad in Pakistan on its way to the Arabian Sea?|Indus|Chenab|Ravi|Jhelum|Its basin supports extensive irrigation.
+VE|2|Which river forms part of the border between Colombia and Venezuela before reaching the Atlantic?|Orinoco|Amazon|Paraná|Magdalena|Its delta spreads across eastern Venezuela.
+CN|2|Which Chinese river takes its English name from the colour of its silt?|Yellow River|Yangtze|Pearl River|Mekong|It picks up fine sediment on the Loess Plateau.
+RU|3|Which Siberian river flows past Yakutsk into the Laptev Sea?|Lena|Ob|Yenisei|Amur|It forms an enormous Arctic delta.
+#Food
+IT|0|What dish from Naples starts with a flat round of dough baked with toppings?|Pizza|Sushi|Borscht|Hummus|A classic Margherita uses tomato, mozzarella and basil.
+MX|0|Which Mexican dish folds a tortilla around a filling and is often served with salsa?|Tacos|Ceviche|Sushi|Pho|Corn tortillas are a traditional base.
+FR|0|What crescent-shaped French pastry gets its layers from folding butter into dough?|Croissant|Paella|Pizza|Kimchi|Steam separates the layers in the oven.
+ES|0|What Spanish rice dish takes its name from the shallow pan it cooks in?|Paella|Pierogi|Pizza|Ramen|It originated in the Valencia region.
+MX|0|Which Mexican dip is made by mashing ripe avocados?|Guacamole|Chimichurri|Hummus|Romesco|Lime juice adds acidity to the mixture.
+KR|1|Which Korean side dish is made by fermenting vegetables such as cabbage or radish?|Kimchi|Tajine|Sauerkraut|Falafel|Lactic acid fermentation gives it a sour tang.
+VN|1|Which Vietnamese soup combines rice noodles with aromatic broth and fresh herbs?|Pho|Ramen|Sushi|Falafel|Common versions use beef or chicken.
+IT|1|Which Italian rice dish becomes creamy as stock is gradually stirred in?|Risotto|Paella|Tacos|Borscht|Starch from the rice thickens the liquid.
+DE|1|What is the German name for shredded cabbage fermented with salt?|Sauerkraut|Kimchi|Paella|Borscht|The name literally means sour cabbage.
+PE|2|Which coastal dish cures raw fish in citrus juice and is closely associated with Peru?|Ceviche|Sashimi|Sushi|Gravlax|The acid changes the structure of proteins in the fish.
+MA|3|Which North African slow-cooked dish shares its name with a pot with a conical lid?|Tajine|Ceviche|Pho|Croissant|Steam condenses inside the lid and returns to the pot.
+#Ancient worlds
+GR|0|Which Greek warriors did Leonidas lead at Thermopylae?|Spartans|Romans|Moche|Egyptians|They fought alongside other Greek forces in 480 BCE.
+LB|1|Which ancient maritime traders were famous for purple dye made from sea snails?|Phoenicians|Minoans|Maya|Egyptians|Tyre was an important centre of dye production.
+GR|1|Which Bronze Age civilisation built the palace complex at Knossos on Crete?|Minoans|Achaemenids|Etruscans|Spartans|Its artworks include scenes of bull-leaping.
+TR|2|Which ancient Anatolian people signed a peace treaty with Ramesses II?|Hittites|Phoenicians|Egyptians|Aztecs|A copy of the treaty survives on clay tablets.
+MX|2|Which early Mesoamerican culture carved colossal stone heads along the Gulf of Mexico?|Olmec|Sumerians|Phoenicians|Aztecs|The heads were carved from large basalt boulders.
+IT|2|Which ancient people gave Tuscany its name and influenced early Rome?|Etruscans|Spartans|Phoenicians|Nabataeans|Their painted tombs show scenes of banquets and music.
+IR|3|Which Persian dynasty founded by Cyrus the Great built Persepolis?|Achaemenids|Minoans|Mongols|Inca|Darius I began the ceremonial complex.
+PE|3|Which ancient people of coastal Peru built the Huaca de la Luna?|Moche|Maya|Hittites|Inca|Their ceramics include lifelike portrait vessels.
+#World events
+CN|2|Which uprising in China led to the siege of foreign legations in Beijing in 1900?|Boxer Rebellion|Taiping Rebellion|Xinhai Revolution|Red Turban Rebellion|An international force broke the siege.
+GB|2|Which English political change brought William and Mary to the throne in 1689?|Glorious Revolution|English Civil War|Wars of the Roses|Restoration|James II fled England in 1688.
+CZ|2|What was the 1968 reform movement led by Alexander Dubček called?|Prague Spring|Suez Crisis|World War I|Glorious Revolution|A Warsaw Pact invasion brought the reforms to an end.
+CN|3|Which huge uprising made Nanjing the capital of a Heavenly Kingdom in the 1850s?|Taiping Rebellion|Boxer Rebellion|Xinhai Revolution|Red Turban Rebellion|The Qing recaptured the city in 1864.
+GB|3|What event returned Charles II to the English throne after the Commonwealth?|Restoration of 1660|Glorious Revolution|English Reformation|Union of 1707|The monarchy returned after years of republican government.
+#Landscapes
+CL|1|Which coastal desert in northern Chile is among the driest places on Earth?|Atacama|Gobi|Namib|Mojave|Some regions receive almost no rainfall for years.
+TZ|1|Which Tanzanian grassland gives its name to a national park famous for migrating herds?|Serengeti|Pampas|Prairie|Steppe|Its name is associated with vast open plains.
+RU|1|Which range traditionally marks part of the boundary between Europe and Asia in Russia?|Ural Mountains|Alps|Pyrenees|Carpathians|It stretches south from near the Arctic Ocean.
+US|2|Which US national park contains Badwater Basin?|Death Valley|Yosemite|Yellowstone|Joshua Tree|The basin lies below sea level in California.
+ZA|3|Which mountain range includes the Amphitheatre cliff in KwaZulu-Natal?|Drakensberg|Pyrenees|Himalayas|Ural Mountains|Its Afrikaans name means dragon mountains.
+CN|3|Which large desert lies inside China's Tarim Basin?|Taklamakan|Gobi|Karakum|Thar|Ancient trade routes skirted its northern and southern edges.
+#On the water
+TR|3|Which small sea lies between the Bosporus and the Dardanelles?|Sea of Marmara|Black Sea|Aegean Sea|Adriatic Sea|It lies entirely within Türkiye.
+#Music
+IN|1|Which Indian plucked instrument has sympathetic strings beneath its playing strings?|Sitar|Mbira|Ukulele|Drum kit|Those extra strings vibrate in response to the melody.
+ZW|3|Which Zimbabwean instrument has metal keys plucked with the thumbs on a wooden board?|Mbira|Trumpet|Theremin|Sitar|A gourd can amplify its sound.
+AR|3|Which concertina-like instrument gives Argentine tango its distinctive sustained sound?|Bandoneon|Accordion|Harmonica|Melodica|It developed in nineteenth-century Germany.

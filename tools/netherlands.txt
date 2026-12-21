@@ -1,0 +1,156 @@
+#Snack bar|001101111122
+Bitterballen|Round fried ragout snacks|Mustard at a borrel
+Kroket|Cylindrical ragout snack|Bread roll with a crunchy log
+Frikandel|Skinless fried sausage|Speciaal with chopped onions
+Kibbeling|Battered pieces of fish|Fried white fish chunks
+Haring|Cured herring|Held by the tail to eat
+Patatje oorlog|Fries with several sauces|Peanut sauce and mayonnaise
+Kaassoufflé|Fried cheese pastry|Melted cheese in a crumbed pocket
+Kapsalon|Layered Rotterdam takeaway|Fries and shawarma under cheese
+Loempia|Fried filled roll|Vegetables in a thin crisp wrapper
+Saté|Grilled meat skewers|Indonesian roots and peanut sauce
+Bami schijf|Breaded noodle disc|Fried snack with noodles inside
+Eierbal|Groningen egg snack|Whole boiled egg inside ragout
+#Sweet treats|000101111112
+Stroopwafel|Syrup between thin waffles|Gouda treat warmed over a cup
+Poffertjes|Tiny fluffy pancakes|Round hollows in a special pan
+Oliebollen|Deep-fried dough balls|New Year's Eve with icing sugar
+Tompouce|Iced custard slice|Pink top turning orange on King's Day
+Hagelslag|Chocolate sprinkles|Scattered on buttered bread
+Drop|Liquorice sweets|Double-salted black candy
+Speculaas|Spiced biscuit|Embossed windmill shapes
+Kruidnoten|Small spiced cookie buttons|Crunchy handfuls at Sinterklaas
+Vla|Pourable custard|Carton of dairy dessert
+Appeltaart|Deep apple pie|Cinnamon apples under a lattice
+Bossche bol|Giant chocolate cream puff|Bakery favourite from Den Bosch
+Beschuit met muisjes|Rusks with anise sweets|Birth celebration snack
+#Home cooking|001100112121
+Stamppot|Mashed potatoes with vegetables|Winter mash with a gravy well
+Hutspot|Carrot and onion mash|Leiden's October celebrations
+Erwtensoep|Thick split pea soup|Also known as snert
+Rookworst|Smoked sausage|Horseshoe-shaped meat
+Uitsmijter|Fried eggs on bread|Open sandwich with ham and eggs
+Pannenkoek|Large thin pancake|Bacon or apple baked in batter
+Gouda|Yellow cheese from a famous market town|Round wheels traded near a town hall
+Edam|Small ball-shaped cheese|Red wax coating for export
+Leidse kaas|Spiced cheese from Leiden|Cumin seeds in curd
+Ontbijtkoek|Spiced breakfast loaf|Slice of dark cake with butter
+Rijsttafel|Many small Indonesian dishes|Name meaning rice table
+Zuurkool|Sour fermented vegetable|Shredded white cabbage
+#Cities|000011111112
+Amsterdam|National capital|Canal belt and Dam Square
+Rotterdam|Major port on the Maas|Erasmus Bridge
+The Hague|Seat of government|Peace Palace
+Utrecht|City of the Dom Tower|Wharf cellars on the Oudegracht
+Eindhoven|Philips industrial city|Strijp-S design district
+Delft|Blue pottery city|Royal tombs in the Nieuwe Kerk
+Maastricht|Southern city on the Meuse|EU treaty signed in 1992
+Leiden|Oldest Dutch university city|Rembrandt's birthplace
+Groningen|Northern student city|Martini Tower
+Alkmaar|Cheese market in North Holland|Cheese porters on Waagplein
+Breda|Brabant city with a historic castle|Royal Military Academy
+Haarlem|Capital of North Holland|Frans Hals Museum
+#Around the country|112221111111
+Zeeland|Southwestern delta province|Middelburg
+Friesland|Province of the eleven-city skating tour|Leeuwarden
+Groningen province|Northeastern province by Germany|Groningen gas field
+Drenthe|Province famed for hunebedden|Assen
+Overijssel|Province containing Giethoorn|Zwolle
+Gelderland|Province of the Veluwe|Arnhem
+Flevoland|Youngest province|Lelystad
+Utrecht province|Smallest province by area|Amersfoort and the Dom city
+North Holland|Province containing Amsterdam|Haarlem and Texel
+South Holland|Province containing Rotterdam|The Hague and Leiden
+North Brabant|Province containing Eindhoven|Den Bosch
+Limburg|Hilly province in the southeast|Maastricht and Valkenburg
+#Water|000111211111
+Polder|Land with controlled water level|Fields enclosed by dikes
+Dike|Raised flood barrier|Earth bank against high water
+Windmill|Traditional wind-powered machine|Sails turning a drainage pump
+Afsluitdijk|Dam closing off the Zuiderzee|Road from Friesland to North Holland
+IJsselmeer|Freshwater lake behind a great dam|Former southern sea turned lake
+Delta Works|Flood defence construction programme|Response to the 1953 disaster
+Maeslantkering|Movable barrier near Rotterdam|Two enormous swinging gates
+Oosterscheldekering|Storm surge barrier in Zeeland|Gates allowing normal tidal flow
+Wadden Sea|Shallow sea with tidal flats|Mudflat walking at low tide
+North Sea|Open sea west of the Netherlands|Water between Holland and England
+Rhine|Major river arriving from Germany|Splits near Pannerden
+Meuse|River through Maastricht|Known locally as the Maas
+#Landmarks|001101011121
+Kinderdijk|Historic group of drainage mills|Nineteen windmills near Alblasserdam
+Keukenhof|Spring flower garden|Tulip displays in Lisse
+Zaanse Schans|Heritage village near Zaandam|Green houses and working mills
+Giethoorn|Canal village in Overijssel|Thatched houses and little footbridges
+Efteling|Theme park in Kaatsheuvel|Fairytale Forest
+Madurodam|Miniature park in The Hague|Dutch buildings at 1 to 25 scale
+Euromast|Rotterdam observation tower|Rotating Euroscoop
+Schiphol|Main international airport|Runways in Haarlemmermeer
+Binnenhof|Historic parliamentary complex|Ridderzaal beside the Hofvijver
+Vaalserberg|High point of the European Netherlands|Meeting point with Belgium and Germany
+Texel|Largest Dutch Wadden island|Ferry from Den Helder
+Hoge Veluwe|National park with white bicycles|Kröller-Müller Museum
+#Celebrations|000011111222
+King's Day|Royal birthday celebration|Orange clothes and street markets
+Sinterklaas|December gift tradition|Steamboat and shoes by the fire
+Liberation Day|Celebration of freedom in May|Festivals on 5 May
+Remembrance Day|National commemoration on 4 May|Two minutes of silence at eight
+Prinsjesdag|Opening of the parliamentary year|Speech from the Throne
+Carnival|Pre-Lent festivities|Costume parades in the south
+Elfstedentocht|Long-distance ice tour|Skating through eleven Frisian cities
+New Year's Dive|Cold swim on 1 January|Orange hats at Scheveningen
+Sint Maarten|Children singing at doors|Lanterns on 11 November
+Amsterdam Pride|Celebration of LGBTQ+ communities|Canal Parade
+Four Days Marches|Walking event in Nijmegen|Gladioli at the finish
+Flower parade|Procession of floral floats|Bloemencorso in the bulb region
+#Art|000122211001
+Rembrandt|Painter of The Night Watch|The Anatomy Lesson of Dr Tulp
+Vincent van Gogh|Painter of Sunflowers|The Potato Eaters
+Johannes Vermeer|Painter of Girl with a Pearl Earring|The Milkmaid
+Piet Mondrian|Grids of primary colours|Broadway Boogie Woogie
+M. C. Escher|Impossible staircases|Reptiles escaping a drawing
+Frans Hals|Loose-brush portrait painter|The Laughing Cavalier
+Hieronymus Bosch|Painter of fantastical creatures|The Garden of Earthly Delights
+Gerrit Rietveld|Designer of the Red Blue Chair|Schröder House
+Dick Bruna|Creator of Miffy|Little rabbit called Nijntje
+Rijksmuseum|Museum housing The Night Watch|Passage for bicycles below galleries
+Mauritshuis|Art museum by the Hofvijver|Home of The Goldfinch
+Anne Frank House|Wartime hiding place museum|Secret Annex on Prinsengracht
+#Sports|001211122111
+Max Verstappen|Formula One champion|Red Bull racing driver
+Johan Cruyff|Total Football icon|Famous number fourteen
+Sven Kramer|Men’s long-distance speed skater|Three Olympic 5000 m titles
+Femke Bol|Track hurdler|One lap over ten barriers
+Sifan Hassan|Distance runner|Paris Olympic marathon champion
+Mathieu van der Poel|Cyclist across several disciplines|Cyclocross and Paris-Roubaix
+Rico Verhoeven|Heavyweight kickboxer|GLORY title fights
+Michael van Gerwen|Professional darts champion|Mighty Mike
+Esther Vergeer|Wheelchair tennis champion|Long unbeaten singles streak
+Ireen Wüst|Women’s speed skating star|Individual gold at five Winter Games
+Pieter van den Hoogenband|Freestyle swimming champion|Olympic 100 m pool titles
+Sarina Wiegman|Women's football coach|Coached Dutch and English Euro winners
+#On the street|000001101111
+Bakfiets|Cargo bicycle|Front box for children
+Fietspad|Cycle path|Red asphalt for bikes
+OV-chipkaart|Public transport smart card|Tap in and out of transit
+NS|National passenger railway company|Yellow and blue trains
+Tram|Street-running rail vehicle|Rails and overhead wires
+Pont|Ferry|Crossing the IJ by boat
+Woonboot|Houseboat|Floating canal home
+Klompen|Wooden shoes|Carved clogs
+Gezellig|Cosy and sociable|Warm atmosphere among friends
+Vrijmarkt|Street flea market|Selling old toys on King's Day
+Borrel|Social drinks gathering|Drinks and snacks after work
+Verjaardag|Birthday|Celebration of another year of life
+#History|112122222110
+William of Orange|Leader of the Dutch Revolt|William the Silent
+Eighty Years' War|Revolt against Spanish rule|Conflict ending in 1648
+Peace of Münster|Treaty recognising Dutch independence|Agreement with Spain in 1648
+VOC|Dutch East India Company|Trading company founded in 1602
+Tulip mania|Speculation in flower bulbs|Market crash in 1637
+New Amsterdam|Dutch settlement on Manhattan|Predecessor of New York City
+Cornelis Lely|Engineer of Zuiderzee plans|Namesake of Lelystad
+Johannes Thorbecke|Architect of constitutional reform|Constitutional revision of 1848
+Aletta Jacobs|Pioneer of women's rights|First female Dutch physician
+Wilhelmina|Queen during World War II|Wartime radio broadcasts from London
+Beatrix|Queen who abdicated in 2013|Mother of Willem-Alexander
+Guilder|Former Dutch currency|Florin symbol on old prices

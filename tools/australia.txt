@@ -1,0 +1,156 @@
+#Bakery|000010111111
+Lamington|Chocolate-coated sponge|Coconut-covered cubes
+Pavlova|Meringue dessert|Fruit and cream on a crisp shell
+Anzac biscuit|Rolled oat biscuit|Golden syrup and oats
+Meat pie|Savoury pastry with gravy|Minced beef under a crust
+Sausage roll|Meat wrapped in puff pastry|Cylindrical bakery snack
+Damper|Bush bread|Camp oven loaf
+Fairy bread|Sprinkles on buttered bread|Hundreds and thousands at parties
+Vanilla slice|Custard pastry|Yellow filling between flaky sheets
+Hot cross bun|Spiced Easter bread|Cross baked on top
+Pikelet|Small fluffy pancake|Little griddle cakes with jam
+Banana bread|Sweet fruit loaf|Mashed yellow fruit in the batter
+Caramel slice|Layered chocolate bar dessert|Biscuit base and caramel middle
+#Pantry|000011112121
+Vegemite|Salty dark toast spread|Brewer's yeast extract
+Tim Tam|Chocolate sandwich biscuit|Bite both corners to sip a drink
+Milo|Malt drink powder|Green tin of chocolate malt
+Flat white|Espresso with silky milk|Thin layer of microfoam
+Long black|Black coffee with hot water|Espresso poured over water
+Chiko Roll|Deep-fried savoury roll|Cabbage in a thick wrapper
+Weet-Bix|Wheat breakfast biscuits|Rectangular cereal blocks
+Golden Gaytime|Toffee and vanilla ice cream|Biscuit crumbs on a stick
+Macadamia|Native round nut|Very hard smooth shell
+Finger lime|Native elongated citrus|Pearls of tart juice
+Barramundi|Popular table fish|Asian sea bass
+Witchetty grub|Edible insect larva|Traditional food from roots
+#Marsupials|000001121212
+Koala|Tree-dwelling leaf eater|Eucalyptus diet
+Red kangaroo|Largest living marsupial|Powerful hops in the outback
+Wombat|Stocky burrower|Cube-shaped droppings
+Quokka|Small smiling island marsupial|Rottnest Island selfies
+Tasmanian devil|Black carnivorous marsupial|Loud growls and powerful jaws
+Sugar glider|Small gliding possum|Skin membrane between limbs
+Bilby|Long-eared desert digger|Native Easter bunny alternative
+Numbat|Striped termite specialist|Long tongue and daytime feeding
+Thylacine|Extinct striped predator|Tasmanian tiger nickname
+Tree-kangaroo|Climbing relative of wallabies|Rainforest canopy in Queensland
+Quoll|Spotted marsupial predator|White spots on brown fur
+Brushtail possum|Common nocturnal urban climber|Bushy tail and noisy roofs
+#Birds|000001112112
+Emu|Tall flightless runner|Coat of arms beside a kangaroo
+Kookaburra|Laughing kingfisher|Call like human chuckling
+Cassowary|Rainforest bird with a helmet|Blue neck and red wattles
+Galah|Pink and grey cockatoo|Rose-coloured chest
+Sulphur-crested cockatoo|White parrot with yellow crest|Bright yellow head feathers
+Superb lyrebird|Ground bird that mimics sounds|Tail like a stringed instrument
+Black swan|Dark waterbird with red bill|Western Australia's bird emblem
+Little penguin|Tiny blue seabird|Phillip Island evening parade
+Budgerigar|Small wild green parakeet|Pet often called a budgie
+Australian pelican|Waterbird with enormous bill|Expandable throat pouch
+Rainbow lorikeet|Multicoloured nectar parrot|Blue head and orange chest
+Wedge-tailed eagle|Large soaring raptor|Diamond-like tail in flight
+#Nature|000111110111
+Platypus|Duck-billed egg-laying mammal|Venomous spurs on males
+Echidna|Spiny egg-laying mammal|Sticky tongue for ants
+Dingo|Wild canid|Sandy dog of the outback
+Saltwater crocodile|Giant estuarine reptile|Top End ambush predator
+Frilled lizard|Reptile with neck fan|Unfolds a collar when alarmed
+Thorny devil|Spiky desert lizard|Water travels along skin grooves
+Blue-tongued skink|Lizard with colourful tongue|Flashes blue to scare predators
+Dugong|Seagrass-eating marine mammal|Sea cow nickname
+Whale shark|Largest fish|Spotted filter feeder at Ningaloo
+Great white shark|Large predatory fish|Serrated teeth and pale belly
+Humpback whale|Singing marine mammal|Long flippers and spectacular breaches
+Leafy seadragon|Fish disguised as seaweed|Leaf-like appendages
+#City breaks|000001111111
+Sydney|New South Wales capital|Harbour Bridge and Opera House
+Melbourne|Victoria's capital|Trams and Federation Square
+Canberra|National capital|Lake Burley Griffin
+Perth|Western Australia's capital|Swan River and Kings Park
+Adelaide|South Australia's capital|Festival Centre on the Torrens
+Hobart|Tasmania's capital|Salamanca Market
+Darwin|Northern Territory capital|Mindil Beach Sunset Market
+Brisbane|Queensland's capital|Story Bridge and South Bank
+Cairns|Tropical Queensland reef gateway|Esplanade Lagoon
+Alice Springs|Town in the Red Centre|Todd River and the MacDonnells
+Gold Coast|Queensland surf city|Surfers Paradise skyline
+Broome|Pearling town in the Kimberley|Cable Beach camel rides
+#Wild places|001111122112
+Uluru|Huge red sandstone monolith|Sacred place of the Anangu
+Great Barrier Reef|Vast coral reef system|Coral Sea off Queensland
+Daintree|Ancient tropical rainforest|Cape Tribulation
+Kakadu|Top End national park|Ubirr rock art
+Blue Mountains|Hazy range west of Sydney|Three Sisters at Katoomba
+Great Ocean Road|Victoria's scenic coastal drive|Twelve Apostles rock stacks
+Kangaroo Island|Wildlife island off South Australia|Remarkable Rocks
+K'gari|World's largest sand island|Formerly called Fraser Island
+Mount Kosciuszko|Highest peak on mainland Australia|Snowy Mountains summit
+Ningaloo Reef|Western Australian fringing reef|Whale sharks near Exmouth
+Nullarbor Plain|Vast treeless limestone plain|Eyre Highway's long straight road
+Kata Tjuta|Cluster of red rock domes|Valley of the Winds
+#Sports|000101100011
+Cricket|Bat, wickets and overs|The Ashes
+Australian rules football|Oval field with four posts per end|AFL Grand Final
+Rugby union|Fifteen players per side|Wallabies
+Rugby league|Thirteen players per side|State of Origin series
+Soccer|Round ball and eleven per side|Matildas and Socceroos
+Tennis|Racket and net on a court|Australian Open at Melbourne Park
+Horse racing|Jockeys and saddles|Melbourne Cup
+Swimming|Pool lanes and strokes|Ian Thorpe
+Surfing|Riding ocean waves|Bells Beach competition
+Netball|Shooting through a ring without a backboard|Australian Diamonds
+Field hockey|Curved sticks on turf|Hockeyroos
+Sailing|Racing yachts|Sydney to Hobart
+#Screen time|000110011111
+Bluey|Family of blue and red heelers|Bingo and Bandit
+Crocodile Dundee|Outback adventurer in New York|Paul Hogan as Mick
+Finding Nemo|Clownfish rescue adventure|Marlin searches for his son in Sydney
+Babe|Pig that herds sheep|Farmer Hoggett
+Mad Max|Post-apocalyptic road action|Fury Road
+The Castle|Family fighting for its home|Kerrigan family near the airport
+Happy Feet|Dancing penguin film|Mumble tap dances
+Neighbours|Soap set in Erinsborough|Ramsay Street
+Home and Away|Soap in a seaside town|Summer Bay
+The Wiggles|Children's group in bright shirts|Big Red Car
+Round the Twist|Family living in a lighthouse|Have you ever felt like this
+Skippy|Classic TV bush kangaroo|Sonny at Waratah National Park
+#Arts|001111122222
+AC/DC|Rock band with a lightning bolt logo|Back in Black
+Men at Work|Band fronted by Colin Hay|Down Under
+Kylie Minogue|Pop star who played Charlene|Can't Get You Out of My Head
+INXS|Rock group with Michael Hutchence|Need You Tonight
+Midnight Oil|Band fronted by Peter Garrett|Beds Are Burning
+Sia|Singer known for a face-covering wig|Chandelier
+Tame Impala|Kevin Parker's psychedelic project|The Less I Know the Better
+Banjo Paterson|Bush poet of the Snowy River|Waltzing Matilda
+Dorothea Mackellar|Poet of a sunburnt country|My Country
+May Gibbs|Creator of the Gumnut Babies|Snugglepot and Cuddlepie
+Sidney Nolan|Painter of an armoured outlaw|Ned Kelly series
+Brett Whiteley|Artist of vivid Sydney interiors|The Balcony 2
+#National life|101010001111
+Federation|Union of six colonies|Creation of the Commonwealth in 1901
+Parliament House|Home of federal lawmakers|Grass-covered roof on Capital Hill
+Australian dollar|National currency|Hundred cents
+Southern Cross|Constellation on the flag|Five stars on the fly
+Commonwealth Star|Large star below the Union Jack|Seven points for states and territories
+Golden wattle|National floral emblem|Fluffy yellow flower clusters
+Opal|National gemstone|Play of colour at Coober Pedy
+Anzac Day|Commemoration on 25 April|Dawn service for those who served
+Australia Day|National day in January|Date of First Fleet landing at Sydney Cove
+Royal Flying Doctor Service|Airborne medical care|Doctors reaching remote stations
+School of the Air|Distance schooling in the bush|Lessons once taught over radio
+Great Artesian Basin|Vast underground water reserve|Bore water in inland Australia
+#Travel|122001121121
+The Ghan|Train from Adelaide to Darwin|Rail journey through Alice Springs
+Indian Pacific|Train from Sydney to Perth|Crossing the Nullarbor by rail
+Spirit of Tasmania|Ferry across Bass Strait|Sailing to Devonport
+Sydney Harbour Bridge|Steel arch across the harbour|Coathanger nickname
+Sydney Opera House|Sail-shaped performing arts venue|Design by Jørn Utzon
+Bondi Beach|Famous Sydney surf beach|Icebergs ocean pool
+Bourke Street|Melbourne shopping street|Pedestrian mall with trams
+Fremantle|Port near Perth|Historic prison and fishing harbour
+Byron Bay|NSW coastal holiday town|Lighthouse near mainland's eastern tip
+Ballarat|Victorian gold rush city|Sovereign Hill and Eureka Stockade
+Coober Pedy|Underground mining town|Dugout homes in South Australia
+Taronga Zoo|Harbourside wildlife attraction|Animal exhibits in Mosman

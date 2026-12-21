@@ -1,0 +1,2509 @@
+#AD
+Food|Trinxat is a local choice in Andorra. Expect mashed potato and cabbage.
+Capital|Andorra la Vella is the capital of Andorra.
+Region|Andorra is in Southern Europe in the Natural Earth atlas.
+Language|Catalan is one of the languages used in Andorra.
+Border|Andorra and Spain meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.ad is the country domain for Andorra.
+Phone|For Andorra, start with +376 when calling from abroad.
+Code|The ISO country codes for Andorra are AD and AND.
+Summit|The Factbook lists Pic de Coma Pedrosa as the highest point in Andorra.
+Holiday|Our Lady of Meritxell Day falls on 8 September in Andorra.
+Music|An anthem of Andorra is “El Gran Carlemany”.
+#AE
+Food|Luqaimat is a local choice in the United Arab Emirates. Expect sweet fried dough balls.
+Capital|Abu Dhabi is the capital of the United Arab Emirates.
+Region|United Arab Emirates is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in the United Arab Emirates.
+Border|United Arab Emirates and Saudi Arabia meet along a land border.
+Currency|AED is the code for the United Arab Emirates Dirham.
+Internet|.ae is the country domain for the United Arab Emirates.
+Phone|For the United Arab Emirates, start with +971 when calling from abroad.
+Code|The ISO country codes for the United Arab Emirates are AE and ARE.
+Summit|The Factbook lists Jabal Bil 'Ays as the highest point in the United Arab Emirates.
+Holiday|Independence Day (National Day) falls on 2 December in the United Arab Emirates.
+Music|An anthem of the United Arab Emirates is “Nashid al-watani al-imarati”.
+#AF
+Food|Kabuli palaw is a local choice in Afghanistan. Expect rice with carrots and raisins.
+Capital|Kabul is the capital of Afghanistan.
+Region|Afghanistan is in Southern Asia in the Natural Earth atlas.
+Language|Pashto is one of the languages used in Afghanistan.
+Border|Afghanistan and Turkmenistan meet along a land border.
+Currency|AFN is the code for the Afghan Afghani.
+Internet|.af is the country domain for Afghanistan.
+Farms|The Factbook lists wheat among the top 10 farm products of Afghanistan by weight in 2023.
+Phone|For Afghanistan, start with +93 when calling from abroad.
+Code|The ISO country codes for Afghanistan are AF and AFG.
+Summit|The Factbook lists Noshak as the highest point in Afghanistan.
+Music|An anthem of Afghanistan is “Milli Surood”.
+#AG
+Food|Fungee is a local choice in Antigua and Barbuda. Expect cornmeal cooked with okra.
+Capital|Saint John's is the capital of Antigua and Barbuda.
+Region|Antigua and Barbuda is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Antigua and Barbuda.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.ag is the country domain for Antigua and Barbuda.
+Farms|The Factbook lists milk among the top 10 farm products of Antigua and Barbuda by weight in 2023.
+Phone|For Antigua and Barbuda, start with +1268 when calling from abroad.
+Code|The ISO country codes for Antigua and Barbuda are AG and ATG.
+Summit|The Factbook lists Mount Obama as the highest point in Antigua and Barbuda.
+Holiday|Independence Day falls on 1 November in Antigua and Barbuda.
+Music|An anthem of Antigua and Barbuda is “God Save the King”.
+#AL
+Food|Tavë kosi is a local choice in Albania. Expect lamb baked with yogurt.
+Capital|Tirana is the capital of Albania.
+Region|Albania is in Southern Europe in the Natural Earth atlas.
+Language|Albanian is one of the languages used in Albania.
+Border|Albania and North Macedonia meet along a land border.
+Currency|ALL is the code for the Albanian Lek.
+Internet|.al is the country domain for Albania.
+Phone|For Albania, start with +355 when calling from abroad.
+Code|The ISO country codes for Albania are AL and ALB.
+Summit|The Factbook lists Maja e Korabit as the highest point in Albania.
+Holiday|Independence Day falls on 28 November in Albania.
+Music|An anthem of Albania is “Hymni i Flamurit”.
+#AM
+Food|Lavash is a local choice in Armenia. Expect a thin flatbread.
+Capital|Yerevan is the capital of Armenia.
+Region|Armenia is in Western Asia in the Natural Earth atlas.
+Language|Armenian is one of the languages used in Armenia.
+Border|Armenia and Georgia meet along a land border.
+Currency|AMD is the code for the Armenian Dram.
+Internet|.am is the country domain for Armenia.
+Phone|For Armenia, start with +374 when calling from abroad.
+Code|The ISO country codes for Armenia are AM and ARM.
+Summit|The Factbook lists Aragats Lerrnagagat' as the highest point in Armenia.
+Holiday|Independence Day falls on 21 September in Armenia.
+Music|An anthem of Armenia is “Mer Hayrenik”.
+#AO
+Food|Muamba de galinha is a local choice in Angola. Expect chicken with palm oil.
+Capital|Luanda is the capital of Angola.
+Region|Angola is in Middle Africa in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Angola.
+Border|Angola and DR Congo meet along a land border.
+Currency|AOA is the code for the Angolan Kwanza.
+Internet|.ao is the country domain for Angola.
+Phone|For Angola, start with +244 when calling from abroad.
+Code|The ISO country codes for Angola are AO and AGO.
+Summit|The Factbook lists Moco as the highest point in Angola.
+Holiday|Independence Day falls on 11 November in Angola.
+Music|An anthem of Angola is “Angola Avante”.
+#AR
+Food|Choripán is a local choice in Argentina. Expect grilled sausage in bread.
+Capital|Buenos Aires is the capital of Argentina.
+Region|Argentina is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Argentina.
+Border|Argentina and Chile meet along a land border.
+Currency|ARS is the code for the Argentine Peso.
+Internet|.ar is the country domain for Argentina.
+Phone|For Argentina, start with +54 when calling from abroad.
+Code|The ISO country codes for Argentina are AR and ARG.
+Summit|The Factbook lists Cerro Aconcagua as the highest point in Argentina.
+Heritage|UNESCO added Cueva de las Manos, Río Pinturas in Argentina to the World Heritage List in 1999.
+Music|An anthem of Argentina is “Himno Nacional Argentino”.
+#AT
+Food|Sachertorte is a local choice in Austria. Expect chocolate cake with apricot jam.
+Capital|Vienna is the capital of Austria.
+Region|Austria is in Western Europe in the Natural Earth atlas.
+Language|German is one of the languages used in Austria.
+Border|Austria and Switzerland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.at is the country domain for Austria.
+Phone|For Austria, start with +43 when calling from abroad.
+Code|The ISO country codes for Austria are AT and AUT.
+Summit|The Factbook lists Grossglockner as the highest point in Austria.
+Heritage|UNESCO added Historic Centre of Vienna in Austria to the World Heritage List in 2001.
+Music|An anthem of Austria is “Bundeshymne”.
+#AZ
+Food|Qutab is a local choice in Azerbaijan. Expect a folded stuffed flatbread.
+Capital|Baku is the capital of Azerbaijan.
+Region|Azerbaijan is in Western Asia in the Natural Earth atlas.
+Language|Azerbaijani is one of the languages used in Azerbaijan.
+Border|Azerbaijan and Georgia meet along a land border.
+Currency|AZN is the code for the Azerbaijani Manat.
+Internet|.az is the country domain for Azerbaijan.
+Farms|The Factbook lists milk among the top 10 farm products of Azerbaijan by weight in 2023.
+Phone|For Azerbaijan, start with +994 when calling from abroad.
+Code|The ISO country codes for Azerbaijan are AZ and AZE.
+Summit|The Factbook lists Bazarduzu Dagi as the highest point in Azerbaijan.
+Music|An anthem of Azerbaijan is “Azerbaijan Marsi”.
+#BA
+Food|Ćevapi is a local choice in Bosnia and Herzegovina. Expect small grilled minced meat rolls.
+Capital|Sarajevo is the capital of Bosnia and Herzegovina.
+Region|Bosnia and Herzegovina is in Southern Europe in the Natural Earth atlas.
+Language|Bosnian is one of the languages used in Bosnia and Herzegovina.
+Border|Bosnia and Herzegovina and Croatia meet along a land border.
+Currency|BAM is the code for the Bosnia-Herzegovina Convertible Mark.
+Internet|.ba is the country domain for Bosnia and Herzegovina.
+Phone|For Bosnia and Herzegovina, start with +387 when calling from abroad.
+Code|The ISO country codes for Bosnia and Herzegovina are BA and BIH.
+Summit|The Factbook lists Maglic as the highest point in Bosnia and Herzegovina.
+Holiday|Independence Day falls on 1 March in Bosnia and Herzegovina.
+Music|An anthem of Bosnia and Herzegovina is “Drzavna himna Bosne i Hercegovine”.
+#BB
+Food|Cou-cou is a local choice in Barbados. Expect cornmeal cooked with okra.
+Capital|Bridgetown is the capital of Barbados.
+Region|Barbados is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Barbados.
+Currency|BBD is the code for the Barbadian Dollar.
+Internet|.bb is the country domain for Barbados.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Barbados by weight in 2023.
+Phone|For Barbados, start with +1246 when calling from abroad.
+Code|The ISO country codes for Barbados are BB and BRB.
+Summit|The Factbook lists Mount Hillaby as the highest point in Barbados.
+Holiday|Independence Day falls on 30 November in Barbados.
+Music|An anthem of Barbados is “The National Anthem of Barbados”.
+#BD
+Food|Bhapa pitha is a local choice in Bangladesh. Expect steamed rice cakes.
+Capital|Dhaka is the capital of Bangladesh.
+Region|Bangladesh is in Southern Asia in the Natural Earth atlas.
+Language|Bengali is one of the languages used in Bangladesh.
+Border|Bangladesh and Myanmar meet along a land border.
+Currency|BDT is the code for the Bangladeshi Taka.
+Internet|.bd is the country domain for Bangladesh.
+Phone|For Bangladesh, start with +880 when calling from abroad.
+Code|The ISO country codes for Bangladesh are BD and BGD.
+Summit|The Factbook lists Mowdok Taung as the highest point in Bangladesh.
+Holiday|Independence Day falls on 26 March in Bangladesh.
+Music|An anthem of Bangladesh is “Amar Shonar Bangla”.
+#BE
+Food|Speculoos is a local choice in Belgium. Expect spiced biscuits.
+Capital|Brussels is the capital of Belgium.
+Region|Belgium is in Western Europe in the Natural Earth atlas.
+Language|Dutch is one of the languages used in Belgium.
+Border|Belgium and Germany meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.be is the country domain for Belgium.
+Phone|For Belgium, start with +32 when calling from abroad.
+Code|The ISO country codes for Belgium are BE and BEL.
+Summit|The Factbook lists Botrange as the highest point in Belgium.
+Heritage|UNESCO added Flemish Béguinages in Belgium to the World Heritage List in 1998.
+Music|An anthem of Belgium is “La Brabançonne”.
+#BF
+Food|Riz gras is a local choice in Burkina Faso. Expect rice cooked in tomato broth.
+Capital|Ouagadougou is the capital of Burkina Faso.
+Region|Burkina Faso is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Burkina Faso.
+Border|Burkina Faso and Niger meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.bf is the country domain for Burkina Faso.
+Phone|For Burkina Faso, start with +226 when calling from abroad.
+Code|The ISO country codes for Burkina Faso are BF and BFA.
+Summit|The Factbook lists Tena Kourou as the highest point in Burkina Faso.
+Holiday|Republic Day falls on 11 December in Burkina Faso.
+Music|An anthem of Burkina Faso is “Le Ditanye”.
+#BG
+Food|Banitsa is a local choice in Bulgaria. Expect a layered pastry with cheese.
+Capital|Sofia is the capital of Bulgaria.
+Region|Bulgaria is in Eastern Europe in the Natural Earth atlas.
+Language|Bulgarian is one of the languages used in Bulgaria.
+Border|Bulgaria and North Macedonia meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.bg is the country domain for Bulgaria.
+Phone|For Bulgaria, start with +359 when calling from abroad.
+Code|The ISO country codes for Bulgaria are BG and BGR.
+Summit|The Factbook lists Musala as the highest point in Bulgaria.
+Holiday|Liberation Day falls on 3 March in Bulgaria.
+Heritage|UNESCO added Ancient City of Nessebar in Bulgaria to the World Heritage List in 1983.
+#BH
+Food|Balaleet is a local choice in Bahrain. Expect sweet vermicelli with egg.
+Capital|Manama is the capital of Bahrain.
+Region|Bahrain is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Bahrain.
+Currency|BHD is the code for the Bahraini Dinar.
+Internet|.bh is the country domain for Bahrain.
+Phone|For Bahrain, start with +973 when calling from abroad.
+Code|The ISO country codes for Bahrain are BH and BHR.
+Summit|The Factbook lists Jabal ad Dukhan as the highest point in Bahrain.
+Holiday|National Day falls on 16 December in Bahrain.
+Heritage|UNESCO added Dilmun Burial Mounds in Bahrain to the World Heritage List in 2019.
+Music|An anthem of Bahrain is “Bahrainona”.
+#BI
+Food|Ibitoke is a local choice in Burundi. Expect cooking bananas.
+Capital|Gitega is the capital of Burundi.
+Region|Burundi is in Eastern Africa in the Natural Earth atlas.
+Border|Burundi and Tanzania meet along a land border.
+Currency|BIF is the code for the Burundian Franc.
+Internet|.bi is the country domain for Burundi.
+Farms|The Factbook lists cassava among the top 10 farm products of Burundi by weight in 2023.
+Exports|The Factbook lists gold among the top 5 exports of Burundi by value in 2023.
+Phone|For Burundi, start with +257 when calling from abroad.
+Code|The ISO country codes for Burundi are BI and BDI.
+Holiday|Independence Day falls on 1 July in Burundi.
+Music|An anthem of Burundi is “Burundi Bwacu”.
+#BJ
+Food|Amiwo is a local choice in Benin. Expect cornmeal cooked with tomato.
+Capital|Porto-Novo is the capital of Benin.
+Region|Benin is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Benin.
+Border|Benin and Niger meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.bj is the country domain for Benin.
+Phone|For Benin, start with +229 when calling from abroad.
+Code|The ISO country codes for Benin are BJ and BEN.
+Holiday|Independence Day falls on 1 August in Benin.
+Heritage|UNESCO added Royal Palaces of Abomey in Benin to the World Heritage List in 1985.
+Music|An anthem of Benin is “L'Aube Nouvelle”.
+#BN
+Food|Ambuyat is a local choice in Brunei. Expect sticky sago starch.
+Capital|Bandar Seri Begawan is the capital of Brunei.
+Region|Brunei is in South-Eastern Asia in the Natural Earth atlas.
+Language|Malay is one of the languages used in Brunei.
+Border|Brunei and Malaysia meet along a land border.
+Currency|BND is the code for the Brunei Dollar.
+Internet|.bn is the country domain for Brunei.
+Phone|For Brunei, start with +673 when calling from abroad.
+Code|The ISO country codes for Brunei are BN and BRN.
+Summit|The Factbook lists Bukit Pagon as the highest point in Brunei.
+Holiday|National Day falls on 23 February in Brunei.
+Music|An anthem of Brunei is “Allah Peliharakan Sultan”.
+#BO
+Food|Salteña is a local choice in Bolivia. Expect a juicy baked pastry.
+Region|Bolivia is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Bolivia.
+Border|Bolivia and Peru meet along a land border.
+Currency|BOB is the code for the Bolivian Boliviano.
+Internet|.bo is the country domain for Bolivia.
+Phone|For Bolivia, start with +591 when calling from abroad.
+Code|The ISO country codes for Bolivia are BO and BOL.
+Summit|The Factbook lists Nevado Sajama as the highest point in Bolivia.
+Holiday|Independence Day falls on 6 August in Bolivia.
+Heritage|UNESCO added City of Potosí in Bolivia to the World Heritage List in 1987.
+Music|An anthem of Bolivia is “Cancion Patriotica”.
+#BR
+Food|Pão de queijo is a local choice in Brazil. Expect cheese bread made with tapioca.
+Capital|Brasília is the capital of Brazil.
+Region|Brazil is in South America in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Brazil.
+Border|Brazil and Suriname meet along a land border.
+Currency|BRL is the code for the Brazilian Real.
+Internet|.br is the country domain for Brazil.
+Phone|For Brazil, start with +55 when calling from abroad.
+Code|The ISO country codes for Brazil are BR and BRA.
+Summit|The Factbook lists Pico da Neblina as the highest point in Brazil.
+Holiday|Independence Day falls on 7 September in Brazil.
+Music|An anthem of Brazil is “Hino Nacional Brasileiro”.
+#BS
+Food|Conch fritters is a local choice in the Bahamas. Expect fried bites of shellfish.
+Capital|Nassau is the capital of the Bahamas.
+Region|Bahamas is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in the Bahamas.
+Currency|BSD is the code for the Bahamian Dollar.
+Internet|.bs is the country domain for the Bahamas.
+Farms|The Factbook lists sugarcane among the top 10 farm products of the Bahamas by weight in 2023.
+Exports|The Factbook lists refined petroleum among the top 5 exports of the Bahamas by value in 2023.
+Phone|For the Bahamas, start with +1242 when calling from abroad.
+Code|The ISO country codes for the Bahamas are BS and BHS.
+Holiday|Independence Day falls on 10 July in the Bahamas.
+Music|An anthem of the Bahamas is “God Save the King”.
+#BT
+Food|Ema datshi is a local choice in Bhutan. Expect chillies with cheese.
+Capital|Thimphu is the capital of Bhutan.
+Region|Bhutan is in Southern Asia in the Natural Earth atlas.
+Language|Dzongkha is one of the languages used in Bhutan.
+Border|Bhutan and China meet along a land border.
+Currency|BTN is the code for the Bhutanese Ngultrum.
+Internet|.bt is the country domain for Bhutan.
+Farms|The Factbook lists rice among the top 10 farm products of Bhutan by weight in 2023.
+Phone|For Bhutan, start with +975 when calling from abroad.
+Code|The ISO country codes for Bhutan are BT and BTN.
+Summit|The Factbook lists Gangkar Puensum as the highest point in Bhutan.
+Music|An anthem of Bhutan is “Druk tsendhen”.
+#BW
+Food|Seswaa is a local choice in Botswana. Expect slow-cooked pounded meat.
+Capital|Gaborone is the capital of Botswana.
+Region|Botswana is in Southern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Botswana.
+Border|Botswana and Zimbabwe meet along a land border.
+Currency|BWP is the code for the Botswanan Pula.
+Internet|.bw is the country domain for Botswana.
+Phone|For Botswana, start with +267 when calling from abroad.
+Code|The ISO country codes for Botswana are BW and BWA.
+Summit|The Factbook lists Manyelanong Hill as the highest point in Botswana.
+Holiday|Independence Day (Botswana Day) falls on 30 September in Botswana.
+Music|An anthem of Botswana is “Fatshe leno la rona”.
+#BY
+Food|Draniki is a local choice in Belarus. Expect grated potato pancakes.
+Capital|Minsk is the capital of Belarus.
+Region|Belarus is in Eastern Europe in the Natural Earth atlas.
+Language|Belarusian is one of the languages used in Belarus.
+Border|Belarus and Poland meet along a land border.
+Currency|BYN is the code for the Belarusian Ruble.
+Internet|.by is the country domain for Belarus.
+Phone|For Belarus, start with +375 when calling from abroad.
+Code|The ISO country codes for Belarus are BY and BLR.
+Summit|The Factbook lists Dzyarzhynskaya Hara as the highest point in Belarus.
+Holiday|Independence Day falls on 3 July in Belarus.
+Music|An anthem of Belarus is “My, Bielarusy”.
+#BZ
+Food|Fry jacks is a local choice in Belize. Expect puffy fried dough.
+Capital|Belmopan is the capital of Belize.
+Region|Belize is in Central America in the Natural Earth atlas.
+Language|English is one of the languages used in Belize.
+Border|Belize and Guatemala meet along a land border.
+Currency|BZD is the code for the Belize Dollar.
+Internet|.bz is the country domain for Belize.
+Phone|For Belize, start with +501 when calling from abroad.
+Code|The ISO country codes for Belize are BZ and BLZ.
+Summit|The Factbook lists Doyle's Delight as the highest point in Belize.
+Heritage|UNESCO added Belize Barrier Reef Reserve System in Belize to the World Heritage List in 1996.
+Music|An anthem of Belize is “God Save the King”.
+#CA
+Food|Poutine is a local choice in Canada. Expect fries with gravy and cheese curds.
+Capital|Ottawa is the capital of Canada.
+Region|Canada is in Northern America in the Natural Earth atlas.
+Language|English is one of the languages used in Canada.
+Border|Canada and United States meet along a land border.
+Currency|CAD is the code for the Canadian Dollar.
+Internet|.ca is the country domain for Canada.
+Phone|For Canada, start with +1 when calling from abroad.
+Code|The ISO country codes for Canada are CA and CAN.
+Summit|The Factbook lists Mount Logan as the highest point in Canada.
+Holiday|Canada Day falls on 1 July in Canada.
+Music|An anthem of Canada is “God Save the King”.
+#CD
+Food|Pondu is a local choice in DR Congo. Expect a stew of cassava leaves.
+Capital|Kinshasa is the capital of DR Congo.
+Region|DR Congo is in Middle Africa in the Natural Earth atlas.
+Language|French is one of the languages used in DR Congo.
+Border|DR Congo and Tanzania meet along a land border.
+Currency|CDF is the code for the Congolese Franc.
+Internet|.cd is the country domain for DR Congo.
+Phone|For DR Congo, start with +243 when calling from abroad.
+Code|The ISO country codes for DR Congo are CD and COD.
+Summit|The Factbook lists Pic Marguerite on Mont Ngaliema as the highest point in DR Congo.
+Holiday|Independence Day falls on 30 June in DR Congo.
+Music|An anthem of DR Congo is “Debout Congolaise”.
+#CF
+Food|Kanda is a local choice in the Central African Republic. Expect meatballs with pumpkin seeds.
+Capital|Bangui is the capital of the Central African Republic.
+Region|Central African Republic is in Middle Africa in the Natural Earth atlas.
+Language|French is one of the languages used in the Central African Republic.
+Border|Central African Republic and Chad meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.cf is the country domain for the Central African Republic.
+Phone|For the Central African Republic, start with +236 when calling from abroad.
+Code|The ISO country codes for the Central African Republic are CF and CAF.
+Summit|The Factbook lists Mont Ngaoui as the highest point in the Central African Republic.
+Holiday|Republic Day falls on 1 December in the Central African Republic.
+Music|An anthem of the Central African Republic is “La Renaissance”.
+#CG
+Food|Saka-saka is a local choice in the Republic of the Congo. Expect cassava leaves cooked as greens.
+Capital|Brazzaville is the capital of the Republic of the Congo.
+Region|Republic of the Congo is in Middle Africa in the Natural Earth atlas.
+Language|French is one of the languages used in the Republic of the Congo.
+Border|Republic of the Congo and Central African Republic meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.cg is the country domain for the Republic of the Congo.
+Phone|For the Republic of the Congo, start with +242 when calling from abroad.
+Code|The ISO country codes for the Republic of the Congo are CG and COG.
+Summit|The Factbook lists Mont Nabeba as the highest point in the Republic of the Congo.
+Holiday|Independence Day falls on 15 August in the Republic of the Congo.
+Music|An anthem of the Republic of the Congo is “La Congolaise”.
+#CH
+Food|Raclette is a local choice in Switzerland. Expect melted cheese often with potatoes.
+Region|Switzerland is in Western Europe in the Natural Earth atlas.
+Language|German is one of the languages used in Switzerland.
+Border|Switzerland and Germany meet along a land border.
+Currency|CHF is the code for the Swiss Franc.
+Internet|.ch is the country domain for Switzerland.
+Farms|The Factbook lists milk among the top 10 farm products of Switzerland by weight in 2023.
+Phone|For Switzerland, start with +41 when calling from abroad.
+Code|The ISO country codes for Switzerland are CH and CHE.
+Summit|The Factbook lists Dufourspitze on Monte Rosa as the highest point in Switzerland.
+Heritage|UNESCO added Abbey of St Gall in Switzerland to the World Heritage List in 1983.
+Music|An anthem of Switzerland is “Schweizerpsalm”.
+#CI
+Food|Attiéké is a local choice in Ivory Coast. Expect fermented cassava granules.
+Capital|Yamoussoukro is the capital of Ivory Coast.
+Region|Ivory Coast is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Ivory Coast.
+Border|Ivory Coast and Liberia meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.ci is the country domain for Ivory Coast.
+Phone|For Ivory Coast, start with +225 when calling from abroad.
+Code|The ISO country codes for Ivory Coast are CI and CIV.
+Summit|The Factbook lists Monts Nimba as the highest point in Ivory Coast.
+Holiday|Independence Day falls on 7 August in Ivory Coast.
+Music|An anthem of Ivory Coast is “L'Abidjanaise”.
+#CL
+Food|Pastel de choclo is a local choice in Chile. Expect a savoury pie topped with corn.
+Capital|Santiago is the capital of Chile.
+Region|Chile is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Chile.
+Border|Chile and Peru meet along a land border.
+Currency|CLP is the code for the Chilean Peso.
+Internet|.cl is the country domain for Chile.
+Phone|For Chile, start with +56 when calling from abroad.
+Code|The ISO country codes for Chile are CL and CHL.
+Summit|The Factbook lists Nevado Ojos del Salado as the highest point in Chile.
+Holiday|Independence Day falls on 18 September in Chile.
+Music|An anthem of Chile is “Himno Nacional de Chile”.
+#CM
+Food|Ndolé is a local choice in Cameroon. Expect bitter leaves cooked with peanuts.
+Capital|Yaoundé is the capital of Cameroon.
+Region|Cameroon is in Middle Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Cameroon.
+Border|Cameroon and Chad meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.cm is the country domain for Cameroon.
+Farms|The Factbook lists cassava among the top 10 farm products of Cameroon by weight in 2023.
+Phone|For Cameroon, start with +237 when calling from abroad.
+Code|The ISO country codes for Cameroon are CM and CMR.
+Summit|The Factbook lists Fako on Mont Cameroun as the highest point in Cameroon.
+Heritage|UNESCO added Dja Faunal Reserve in Cameroon to the World Heritage List in 1987.
+#CN
+Food|Xiaolongbao is a local choice in China. Expect steamed soup dumplings.
+Capital|Beijing is the capital of China.
+Region|China is in Eastern Asia in the Natural Earth atlas.
+Language|Chinese is one of the languages used in China.
+Border|China and Laos meet along a land border.
+Currency|CNY is the code for the Chinese Yuan.
+Internet|.cn is the country domain for China.
+Phone|For China, start with +86 when calling from abroad.
+Code|The ISO country codes for China are CN and CHN.
+Summit|The Factbook lists Mount Everest as the highest point in China.
+Heritage|UNESCO added Ancient City of Ping Yao in China to the World Heritage List in 1997.
+Music|An anthem of China is “Yiyongjun Jinxingqu”.
+#CO
+Food|Bandeja paisa is a local choice in Colombia. Expect a platter with beans and rice.
+Capital|Bogotá is the capital of Colombia.
+Region|Colombia is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Colombia.
+Border|Colombia and Ecuador meet along a land border.
+Currency|COP is the code for the Colombian Peso.
+Internet|.co is the country domain for Colombia.
+Phone|For Colombia, start with +57 when calling from abroad.
+Code|The ISO country codes for Colombia are CO and COL.
+Summit|The Factbook lists Pico Cristobal Colon as the highest point in Colombia.
+Holiday|Independence Day falls on 20 July in Colombia.
+Heritage|UNESCO added Los Katíos National Park in Colombia to the World Heritage List in 1994.
+#CR
+Food|Gallo pinto is a local choice in Costa Rica. Expect rice mixed with beans.
+Capital|San José is the capital of Costa Rica.
+Region|Costa Rica is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Costa Rica.
+Border|Costa Rica and Panama meet along a land border.
+Currency|CRC is the code for the Costa Rican Colón.
+Internet|.cr is the country domain for Costa Rica.
+Phone|For Costa Rica, start with +506 when calling from abroad.
+Code|The ISO country codes for Costa Rica are CR and CRI.
+Summit|The Factbook lists Cerro Chirripo as the highest point in Costa Rica.
+Holiday|Independence Day falls on 15 September in Costa Rica.
+Music|An anthem of Costa Rica is “Himno Nacional de Costa Rica”.
+#CU
+Food|Ropa vieja is a local choice in Cuba. Expect shredded beef in tomato sauce.
+Capital|Havana is the capital of Cuba.
+Region|Cuba is in Caribbean in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Cuba.
+Currency|CUP is the code for the Cuban Peso.
+Internet|.cu is the country domain for Cuba.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Cuba by weight in 2023.
+Phone|For Cuba, start with +53 when calling from abroad.
+Code|The ISO country codes for Cuba are CU and CUB.
+Summit|The Factbook lists Pico Turquino as the highest point in Cuba.
+Heritage|UNESCO added Historic Centre of Camagüey in Cuba to the World Heritage List in 2008.
+Music|An anthem of Cuba is “La Bayamesa”.
+#CV
+Food|Cachupa is a local choice in Cabo Verde. Expect a slow-cooked corn and bean stew.
+Capital|Praia is the capital of Cabo Verde.
+Region|Cabo Verde is in Western Africa in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Cabo Verde.
+Currency|CVE is the code for the Cape Verdean Escudo.
+Internet|.cv is the country domain for Cabo Verde.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Cabo Verde by weight in 2023.
+Phone|For Cabo Verde, start with +238 when calling from abroad.
+Code|The ISO country codes for Cabo Verde are CV and CPV.
+Summit|The Factbook lists Mt. Fogo as the highest point in Cabo Verde.
+Holiday|Independence Day falls on 5 July in Cabo Verde.
+Music|An anthem of Cabo Verde is “Cantico da Liberdade”.
+#CY
+Food|Halloumi is a local choice in Cyprus. Expect a firm cheese that grills well.
+Capital|Nicosia is the capital of Cyprus.
+Region|Cyprus is in Western Asia in the Natural Earth atlas.
+Language|Greek is one of the languages used in Cyprus.
+Currency|EUR is the code for the Euro.
+Internet|.cy is the country domain for Cyprus.
+Phone|For Cyprus, start with +357 when calling from abroad.
+Code|The ISO country codes for Cyprus are CY and CYP.
+Summit|The Factbook lists Mount Olympus as the highest point in Cyprus.
+Holiday|Independence Day falls on 1 October in Cyprus.
+Heritage|UNESCO added Choirokoitia in Cyprus to the World Heritage List in 1998.
+Music|An anthem of Cyprus is “Ymnos eis tin Eleftherian”.
+#CZ
+Food|Bramboráky is a local choice in Czechia. Expect garlicky potato pancakes.
+Capital|Prague is the capital of Czechia.
+Region|Czechia is in Eastern Europe in the Natural Earth atlas.
+Language|Czech is one of the languages used in Czechia.
+Border|Czechia and Poland meet along a land border.
+Currency|CZK is the code for the Czech Koruna.
+Internet|.cz is the country domain for Czechia.
+Phone|For Czechia, start with +420 when calling from abroad.
+Code|The ISO country codes for Czechia are CZ and CZE.
+Summit|The Factbook lists Snezka as the highest point in Czechia.
+Holiday|Czechoslovak Founding Day falls on 28 October in Czechia.
+Heritage|UNESCO added Gardens and Castle at Kroměříž in Czechia to the World Heritage List in 1998.
+#DE
+Food|Currywurst is a local choice in Germany. Expect sausage with spiced tomato sauce.
+Capital|Berlin is the capital of Germany.
+Region|Germany is in Western Europe in the Natural Earth atlas.
+Language|German is one of the languages used in Germany.
+Border|Germany and Switzerland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.de is the country domain for Germany.
+Phone|For Germany, start with +49 when calling from abroad.
+Code|The ISO country codes for Germany are DE and DEU.
+Summit|The Factbook lists Zugspitze as the highest point in Germany.
+Holiday|German Unity Day falls on 3 October in Germany.
+Heritage|UNESCO added Aachen Cathedral in Germany to the World Heritage List in 1978.
+#DJ
+Food|Skoudehkaris is a local choice in Djibouti. Expect spiced rice with meat.
+Region|Djibouti is in Eastern Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Djibouti.
+Border|Djibouti and Eritrea meet along a land border.
+Currency|DJF is the code for the Djiboutian Franc.
+Internet|.dj is the country domain for Djibouti.
+Farms|The Factbook lists vegetables among the top 10 farm products of Djibouti by weight in 2023.
+Phone|For Djibouti, start with +253 when calling from abroad.
+Code|The ISO country codes for Djibouti are DJ and DJI.
+Summit|The Factbook lists Moussa Ali as the highest point in Djibouti.
+Holiday|Independence Day falls on 27 June in Djibouti.
+Music|An anthem of Djibouti is “Jabuuti”.
+#DK
+Food|Smørrebrød is a local choice in Denmark. Expect an open-faced sandwich.
+Capital|Copenhagen is the capital of Denmark.
+Region|Denmark is in Northern Europe in the Natural Earth atlas.
+Language|Danish is one of the languages used in Denmark.
+Border|Denmark and Germany meet along a land border.
+Currency|DKK is the code for the Danish Krone.
+Internet|.dk is the country domain for Denmark.
+Phone|For Denmark, start with +45 when calling from abroad.
+Code|The ISO country codes for Denmark are DK and DNK.
+Summit|The Factbook lists Store Mollehoj as the highest point in Denmark.
+Holiday|Constitution Day falls on 5 June in Denmark.
+Heritage|UNESCO added Ilulissat Icefjord in Denmark to the World Heritage List in 2004.
+#DM
+Food|Callaloo soup is a local choice in Dominica. Expect a soup of leafy greens.
+Capital|Roseau is the capital of Dominica.
+Region|Dominica is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Dominica.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.dm is the country domain for Dominica.
+Phone|For Dominica, start with +1767 when calling from abroad.
+Code|The ISO country codes for Dominica are DM and DMA.
+Summit|The Factbook lists Morne Diablotins as the highest point in Dominica.
+Holiday|Independence Day falls on 3 November in Dominica.
+Heritage|UNESCO added Morne Trois Pitons National Park in Dominica to the World Heritage List in 1997.
+Music|An anthem of Dominica is “Isle of Beauty”.
+#DO
+Food|Mangú is a local choice in the Dominican Republic. Expect mashed green plantains.
+Capital|Santo Domingo is the capital of the Dominican Republic.
+Region|Dominican Republic is in Caribbean in the Natural Earth atlas.
+Language|Spanish is one of the languages used in the Dominican Republic.
+Border|Dominican Republic and Haiti meet along a land border.
+Currency|DOP is the code for the Dominican Peso.
+Internet|.do is the country domain for the Dominican Republic.
+Phone|For the Dominican Republic, start with +1809 when calling from abroad.
+Code|The ISO country codes for the Dominican Republic are DO and DOM.
+Summit|The Factbook lists Pico Duarte as the highest point in the Dominican Republic.
+Holiday|Independence Day falls on 27 February in the Dominican Republic.
+Music|An anthem of the Dominican Republic is “Himno Nacional”.
+#DZ
+Food|Chakhchoukha is a local choice in Algeria. Expect torn flatbread with stew.
+Capital|Algiers is the capital of Algeria.
+Region|Algeria is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Algeria.
+Border|Algeria and Niger meet along a land border.
+Currency|DZD is the code for the Algerian Dinar.
+Internet|.dz is the country domain for Algeria.
+Phone|For Algeria, start with +213 when calling from abroad.
+Code|The ISO country codes for Algeria are DZ and DZA.
+Summit|The Factbook lists Tahat as the highest point in Algeria.
+Holiday|Independence Day falls on 5 July in Algeria.
+Music|An anthem of Algeria is “Kassaman”.
+#EC
+Food|Llapingachos is a local choice in Ecuador. Expect stuffed potato patties.
+Capital|Quito is the capital of Ecuador.
+Region|Ecuador is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Ecuador.
+Border|Ecuador and Peru meet along a land border.
+Currency|USD is the code for the US Dollar.
+Internet|.ec is the country domain for Ecuador.
+Farms|The Factbook lists bananas among the top 10 farm products of Ecuador by weight in 2023.
+Phone|For Ecuador, start with +593 when calling from abroad.
+Code|The ISO country codes for Ecuador are EC and ECU.
+Summit|The Factbook lists Chimborazo as the highest point in Ecuador.
+Heritage|UNESCO added City of Quito in Ecuador to the World Heritage List in 1978.
+#EE
+Food|Verivorst is a local choice in Estonia. Expect blood sausage.
+Capital|Tallinn is the capital of Estonia.
+Region|Estonia is in Northern Europe in the Natural Earth atlas.
+Language|Estonian is one of the languages used in Estonia.
+Border|Estonia and Russia meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.ee is the country domain for Estonia.
+Phone|For Estonia, start with +372 when calling from abroad.
+Code|The ISO country codes for Estonia are EE and EST.
+Summit|The Factbook lists Suur Munamagi as the highest point in Estonia.
+Holiday|Independence Day falls on 24 February in Estonia.
+Music|An anthem of Estonia is “Mu isamaa, mu onn ja room”.
+#EG
+Food|Koshari is a local choice in Egypt. Expect rice, lentils and pasta.
+Capital|Cairo is the capital of Egypt.
+Region|Egypt is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Egypt.
+Border|Egypt and Libya meet along a land border.
+Currency|EGP is the code for the Egyptian Pound.
+Internet|.eg is the country domain for Egypt.
+Phone|For Egypt, start with +20 when calling from abroad.
+Code|The ISO country codes for Egypt are EG and EGY.
+Summit|The Factbook lists Mount Catherine as the highest point in Egypt.
+Holiday|Revolution Day falls on 23 July in Egypt.
+Music|An anthem of Egypt is “Bilady, Bilady, Bilady”.
+#ER
+Food|Zigni is a local choice in Eritrea. Expect a spicy meat stew.
+Capital|Asmara is the capital of Eritrea.
+Region|Eritrea is in Eastern Africa in the Natural Earth atlas.
+Language|Tigrinya is one of the languages used in Eritrea.
+Border|Eritrea and Ethiopia meet along a land border.
+Currency|ERN is the code for the Eritrean Nakfa.
+Internet|.er is the country domain for Eritrea.
+Phone|For Eritrea, start with +291 when calling from abroad.
+Code|The ISO country codes for Eritrea are ER and ERI.
+Summit|The Factbook lists Soira as the highest point in Eritrea.
+Holiday|Independence Day falls on 24 May in Eritrea.
+Music|An anthem of Eritrea is “Ertra, Ertra, Ertra”.
+#ES
+Food|Gazpacho is a local choice in Spain. Expect a chilled vegetable soup.
+Capital|Madrid is the capital of Spain.
+Region|Spain is in Southern Europe in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Spain.
+Border|Spain and Andorra meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.es is the country domain for Spain.
+Phone|For Spain, start with +34 when calling from abroad.
+Code|The ISO country codes for Spain are ES and ESP.
+Summit|The Factbook lists Pico de Teide as the highest point in Spain.
+Holiday|National Day (Hispanic Day) falls on 12 October in Spain.
+Music|An anthem of Spain is “Himno Nacional Espanol”.
+#ET
+Food|Injera is a local choice in Ethiopia. Expect a spongy sour flatbread.
+Capital|Addis Ababa is the capital of Ethiopia.
+Region|Ethiopia is in Eastern Africa in the Natural Earth atlas.
+Language|Amharic is one of the languages used in Ethiopia.
+Border|Ethiopia and Eritrea meet along a land border.
+Currency|ETB is the code for the Ethiopian Birr.
+Internet|.et is the country domain for Ethiopia.
+Farms|The Factbook lists maize among the top 10 farm products of Ethiopia by weight in 2023.
+Phone|For Ethiopia, start with +251 when calling from abroad.
+Code|The ISO country codes for Ethiopia are ET and ETH.
+Summit|The Factbook lists Ras Dejen as the highest point in Ethiopia.
+Heritage|UNESCO added Aksum in Ethiopia to the World Heritage List in 1980.
+#FI
+Food|Karjalanpiirakka is a local choice in Finland. Expect a rye pastry often filled with rice.
+Capital|Helsinki is the capital of Finland.
+Region|Finland is in Northern Europe in the Natural Earth atlas.
+Language|Finnish is one of the languages used in Finland.
+Border|Finland and Norway meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.fi is the country domain for Finland.
+Phone|For Finland, start with +358 when calling from abroad.
+Code|The ISO country codes for Finland are FI and FIN.
+Summit|The Factbook lists Halti as the highest point in Finland.
+Holiday|Independence Day falls on 6 December in Finland.
+Music|An anthem of Finland is “Maamme”.
+#FJ
+Food|Kokoda is a local choice in Fiji. Expect fish cured in citrus with coconut.
+Capital|Suva is the capital of Fiji.
+Region|Fiji is in Melanesia in the Natural Earth atlas.
+Language|English is one of the languages used in Fiji.
+Currency|FJD is the code for the Fijian Dollar.
+Internet|.fj is the country domain for Fiji.
+Phone|For Fiji, start with +679 when calling from abroad.
+Code|The ISO country codes for Fiji are FJ and FJI.
+Summit|The Factbook lists Tomanivi as the highest point in Fiji.
+Holiday|Fiji (Independence) Day falls on 10 October in Fiji.
+Heritage|UNESCO added Levuka Historical Port Town in Fiji to the World Heritage List in 2013.
+Music|An anthem of Fiji is “God Bless Fiji”.
+#FM
+Food|Breadfruit chips is a local choice in Micronesia. Expect thin slices of a starchy fruit.
+Capital|Palikir is the capital of Micronesia.
+Language|English is one of the languages used in Micronesia.
+Currency|USD is the code for the US Dollar.
+Internet|.fm is the country domain for Micronesia.
+Farms|The Factbook lists coconuts among the top 10 farm products of Micronesia by weight in 2023.
+Imports|The Factbook lists poultry among the top 5 imports of Micronesia by value in 2023.
+Phone|For Micronesia, start with +691 when calling from abroad.
+Code|The ISO country codes for Micronesia are FM and FSM.
+Summit|The Factbook lists Nanlaud on Pohnpei as the highest point in Micronesia.
+Holiday|Constitution Day falls on 10 May in Micronesia.
+Music|An anthem of Micronesia is “Patriots of Micronesia”.
+#FR
+Food|Ratatouille is a local choice in France. Expect stewed summer vegetables.
+Capital|Paris is the capital of France.
+Region|France is in Western Europe in the Natural Earth atlas.
+Language|French is one of the languages used in France.
+Border|France and Switzerland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.fr is the country domain for France.
+Phone|For France, start with +33 when calling from abroad.
+Code|The ISO country codes for France are FR and FRA.
+Summit|The Factbook lists Mont Blanc as the highest point in France.
+Holiday|Fête de la Fédération falls on 14 July in France.
+Music|An anthem of France is “La Marseillaise”.
+#GA
+Food|Poulet nyembwe is a local choice in Gabon. Expect chicken in palm nut sauce.
+Capital|Libreville is the capital of Gabon.
+Region|Gabon is in Middle Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Gabon.
+Border|Gabon and Cameroon meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.ga is the country domain for Gabon.
+Phone|For Gabon, start with +241 when calling from abroad.
+Code|The ISO country codes for Gabon are GA and GAB.
+Summit|The Factbook lists Mont Bengoue as the highest point in Gabon.
+Holiday|Independence Day falls on 17 August in Gabon.
+Music|An anthem of Gabon is “La Concorde”.
+#GB
+Food|Yorkshire pudding is a local choice in the United Kingdom. Expect a puffed baked batter.
+Capital|London is the capital of the United Kingdom.
+Region|United Kingdom is in Northern Europe in the Natural Earth atlas.
+Language|English is one of the languages used in the United Kingdom.
+Border|United Kingdom and Ireland meet along a land border.
+Currency|GBP is the code for the British Pound.
+Internet|.uk is the country domain for the United Kingdom.
+Phone|For the United Kingdom, start with +44 when calling from abroad.
+Code|The ISO country codes for the United Kingdom are GB and GBR.
+Summit|The Factbook lists Ben Nevis as the highest point in the United Kingdom.
+Heritage|UNESCO added Blaenavon Industrial Landscape in the United Kingdom to the World Heritage List in 2000.
+Music|An anthem of the United Kingdom is “God Save the King”.
+#GD
+Food|Oil down is a local choice in Grenada. Expect breadfruit cooked in coconut milk.
+Capital|St. George's is the capital of Grenada.
+Region|Grenada is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Grenada.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.gd is the country domain for Grenada.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Grenada by weight in 2023.
+Phone|For Grenada, start with +1473 when calling from abroad.
+Code|The ISO country codes for Grenada are GD and GRD.
+Summit|The Factbook lists Mount Saint Catherine as the highest point in Grenada.
+Holiday|Independence Day falls on 7 February in Grenada.
+Music|An anthem of Grenada is “God Save the King”.
+#GE
+Food|Khachapuri is a local choice in Georgia. Expect cheese-filled bread.
+Capital|Tbilisi is the capital of Georgia.
+Region|Georgia is in Western Asia in the Natural Earth atlas.
+Language|Georgian is one of the languages used in Georgia.
+Border|Georgia and Armenia meet along a land border.
+Currency|GEL is the code for the Georgian Lari.
+Internet|.ge is the country domain for Georgia.
+Phone|For Georgia, start with +995 when calling from abroad.
+Code|The ISO country codes for Georgia are GE and GEO.
+Summit|The Factbook lists Mt'a Shkhara as the highest point in Georgia.
+Holiday|Independence Day falls on 26 May in Georgia.
+Music|An anthem of Georgia is “Tavisupleba”.
+#GH
+Food|Kelewele is a local choice in Ghana. Expect fried spiced plantain.
+Capital|Accra is the capital of Ghana.
+Region|Ghana is in Western Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Ghana.
+Border|Ghana and Ivory Coast meet along a land border.
+Currency|GHS is the code for the Ghanaian Cedi.
+Internet|.gh is the country domain for Ghana.
+Phone|For Ghana, start with +233 when calling from abroad.
+Code|The ISO country codes for Ghana are GH and GHA.
+Summit|The Factbook lists Mount Afadjato as the highest point in Ghana.
+Holiday|Independence Day falls on 6 March in Ghana.
+Music|An anthem of Ghana is “God Bless Our Homeland Ghana”.
+#GM
+Food|Domoda is a local choice in the Gambia. Expect a peanut stew.
+Capital|Banjul is the capital of the Gambia.
+Region|Gambia is in Western Africa in the Natural Earth atlas.
+Language|English is one of the languages used in the Gambia.
+Border|Gambia and Senegal meet along a land border.
+Currency|GMD is the code for the Gambian Dalasi.
+Internet|.gm is the country domain for the Gambia.
+Farms|The Factbook lists rice among the top 10 farm products of the Gambia by weight in 2023.
+Phone|For the Gambia, start with +220 when calling from abroad.
+Code|The ISO country codes for the Gambia are GM and GMB.
+Holiday|Independence Day falls on 18 February in the Gambia.
+Music|An anthem of the Gambia is “For The Gambia, Our Homeland”.
+#GN
+Food|Mafé is a local choice in Guinea. Expect a groundnut sauce.
+Capital|Conakry is the capital of Guinea.
+Region|Guinea is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Guinea.
+Border|Guinea and Liberia meet along a land border.
+Currency|GNF is the code for the Guinean Franc.
+Internet|.gn is the country domain for Guinea.
+Phone|For Guinea, start with +224 when calling from abroad.
+Code|The ISO country codes for Guinea are GN and GIN.
+Summit|The Factbook lists Mont Nimba as the highest point in Guinea.
+Holiday|Independence Day falls on 2 October in Guinea.
+Music|An anthem of Guinea is “Liberté”.
+#GQ
+Food|Pepesup is a local choice in Equatorial Guinea. Expect a spicy soup.
+Region|Equatorial Guinea is in Middle Africa in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Equatorial Guinea.
+Border|Equatorial Guinea and Gabon meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.gq is the country domain for Equatorial Guinea.
+Farms|The Factbook lists cassava among the top 10 farm products of Equatorial Guinea by weight in 2023.
+Phone|For Equatorial Guinea, start with +240 when calling from abroad.
+Code|The ISO country codes for Equatorial Guinea are GQ and GNQ.
+Summit|The Factbook lists Pico Basile as the highest point in Equatorial Guinea.
+Holiday|Independence Day falls on 12 October in Equatorial Guinea.
+Music|An anthem of Equatorial Guinea is “Caminemos pisando la senda”.
+#GR
+Food|Spanakopita is a local choice in Greece. Expect spinach pie in filo pastry.
+Capital|Athens is the capital of Greece.
+Region|Greece is in Southern Europe in the Natural Earth atlas.
+Language|Greek is one of the languages used in Greece.
+Border|Greece and Albania meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.gr is the country domain for Greece.
+Phone|For Greece, start with +30 when calling from abroad.
+Code|The ISO country codes for Greece are GR and GRC.
+Summit|The Factbook lists Mount Olympus as the highest point in Greece.
+Holiday|Independence Day falls on 25 March in Greece.
+Music|An anthem of Greece is “Ymnos eis tin Eleftherian”.
+#GT
+Food|Pepián is a local choice in Guatemala. Expect a stew thickened with ground seeds.
+Capital|Guatemala City is the capital of Guatemala.
+Region|Guatemala is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Guatemala.
+Border|Guatemala and Mexico meet along a land border.
+Currency|GTQ is the code for the Guatemalan Quetzal.
+Internet|.gt is the country domain for Guatemala.
+Phone|For Guatemala, start with +502 when calling from abroad.
+Code|The ISO country codes for Guatemala are GT and GTM.
+Summit|The Factbook lists Volcan Tajumulco as the highest point in Guatemala.
+Holiday|Independence Day falls on 15 September in Guatemala.
+Music|An anthem of Guatemala is “Himno Nacional de Guatemala”.
+#GW
+Food|Caldo de mancarra is a local choice in Guinea-Bissau. Expect a stew with peanuts.
+Region|Guinea-Bissau is in Western Africa in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Guinea-Bissau.
+Border|Guinea-Bissau and Senegal meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.gw is the country domain for Guinea-Bissau.
+Farms|The Factbook lists rice among the top 10 farm products of Guinea-Bissau by weight in 2023.
+Phone|For Guinea-Bissau, start with +245 when calling from abroad.
+Code|The ISO country codes for Guinea-Bissau are GW and GNB.
+Summit|The Factbook lists Dongol Ronde as the highest point in Guinea-Bissau.
+Holiday|Independence Day falls on 24 September in Guinea-Bissau.
+Music|An anthem of Guinea-Bissau is “Esta e a Nossa Patria Bem Amada”.
+#GY
+Food|Pepperpot is a local choice in Guyana. Expect a meat stew with cassareep.
+Capital|Georgetown is the capital of Guyana.
+Region|Guyana is in South America in the Natural Earth atlas.
+Language|English is one of the languages used in Guyana.
+Border|Guyana and Suriname meet along a land border.
+Currency|GYD is the code for the Guyanese Dollar.
+Internet|.gy is the country domain for Guyana.
+Farms|The Factbook lists rice among the top 10 farm products of Guyana by weight in 2023.
+Exports|The Factbook lists crude petroleum among the top 5 exports of Guyana by value in 2023.
+Phone|For Guyana, start with +592 when calling from abroad.
+Code|The ISO country codes for Guyana are GY and GUY.
+Holiday|Republic Day falls on 23 February in Guyana.
+#HN
+Food|Baleada is a local choice in Honduras. Expect a flour tortilla with beans.
+Capital|Tegucigalpa is the capital of Honduras.
+Region|Honduras is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Honduras.
+Border|Honduras and Guatemala meet along a land border.
+Currency|HNL is the code for the Honduran Lempira.
+Internet|.hn is the country domain for Honduras.
+Phone|For Honduras, start with +504 when calling from abroad.
+Code|The ISO country codes for Honduras are HN and HND.
+Summit|The Factbook lists Cerro Las Minas as the highest point in Honduras.
+Holiday|Independence Day falls on 15 September in Honduras.
+Music|An anthem of Honduras is “Himno Nacional de Honduras”.
+#HR
+Food|Peka is a local choice in Croatia. Expect food cooked under a covered bell.
+Capital|Zagreb is the capital of Croatia.
+Region|Croatia is in Southern Europe in the Natural Earth atlas.
+Language|Croatian is one of the languages used in Croatia.
+Border|Croatia and Hungary meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.hr is the country domain for Croatia.
+Phone|For Croatia, start with +385 when calling from abroad.
+Code|The ISO country codes for Croatia are HR and HRV.
+Summit|The Factbook lists Dinara as the highest point in Croatia.
+Holiday|Statehood Day (National Day) falls on 30 May in Croatia.
+Music|An anthem of Croatia is “Lijepa nasa domovino”.
+#HT
+Food|Soup joumou is a local choice in Haiti. Expect a squash soup.
+Capital|Port-au-Prince is the capital of Haiti.
+Region|Haiti is in Caribbean in the Natural Earth atlas.
+Language|French is one of the languages used in Haiti.
+Border|Haiti and Dominican Republic meet along a land border.
+Currency|HTG is the code for the Haitian Gourde.
+Internet|.ht is the country domain for Haiti.
+Phone|For Haiti, start with +509 when calling from abroad.
+Code|The ISO country codes for Haiti are HT and HTI.
+Summit|The Factbook lists Pic la Selle as the highest point in Haiti.
+Holiday|Independence Day falls on 1 January in Haiti.
+Music|An anthem of Haiti is “La Dessalinienne”.
+#HU
+Food|Lángos is a local choice in Hungary. Expect fried flatbread.
+Capital|Budapest is the capital of Hungary.
+Region|Hungary is in Eastern Europe in the Natural Earth atlas.
+Language|Hungarian is one of the languages used in Hungary.
+Border|Hungary and Slovakia meet along a land border.
+Currency|HUF is the code for the Hungarian Forint.
+Internet|.hu is the country domain for Hungary.
+Phone|For Hungary, start with +36 when calling from abroad.
+Code|The ISO country codes for Hungary are HU and HUN.
+Summit|The Factbook lists Kekes as the highest point in Hungary.
+Holiday|Saint Stephen's Day falls on 20 August in Hungary.
+Music|An anthem of Hungary is “Himnusz”.
+#ID
+Food|Gado-gado is a local choice in Indonesia. Expect vegetables with peanut sauce.
+Region|Indonesia is in South-Eastern Asia in the Natural Earth atlas.
+Language|Indonesian is one of the languages used in Indonesia.
+Border|Indonesia and Papua New Guinea meet along a land border.
+Currency|IDR is the code for the Indonesian Rupiah.
+Internet|.id is the country domain for Indonesia.
+Phone|For Indonesia, start with +62 when calling from abroad.
+Code|The ISO country codes for Indonesia are ID and IDN.
+Summit|The Factbook lists Puncak Jaya as the highest point in Indonesia.
+Holiday|Independence Day falls on 17 August in Indonesia.
+Heritage|UNESCO added Borobudur Temple Compounds in Indonesia to the World Heritage List in 1991.
+Music|An anthem of Indonesia is “Indonesia Raya”.
+#IE
+Food|Boxty is a local choice in Ireland. Expect a potato pancake.
+Capital|Dublin is the capital of Ireland.
+Region|Ireland is in Northern Europe in the Natural Earth atlas.
+Border|Ireland and United Kingdom meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.ie is the country domain for Ireland.
+Phone|For Ireland, start with +353 when calling from abroad.
+Code|The ISO country codes for Ireland are IE and IRL.
+Summit|The Factbook lists Carrauntoohil as the highest point in Ireland.
+Holiday|Saint Patrick's Day falls on 17 March in Ireland.
+Heritage|UNESCO added Sceilg Mhichíl in Ireland to the World Heritage List in 1996.
+Music|An anthem of Ireland is “Amhran na bhFiann”.
+#IL
+Food|Sabich is a local choice in Israel. Expect pita with aubergine and egg.
+Region|Israel is in Western Asia in the Natural Earth atlas.
+Language|Hebrew is one of the languages used in Israel.
+Currency|ILS is the code for the Israeli New Shekel.
+Internet|.il is the country domain for Israel.
+Farms|The Factbook lists milk among the top 10 farm products of Israel by weight in 2023.
+Phone|For Israel, start with +972 when calling from abroad.
+Code|The ISO country codes for Israel are IL and ISR.
+Summit|The Factbook lists Mitspe Shlagim as the highest point in Israel.
+Holiday|Independence Day falls on 14 May in Israel.
+Heritage|UNESCO added Masada in Israel to the World Heritage List in 2001.
+Music|An anthem of Israel is “Hatikvah”.
+#IN
+Food|Masala dosa is a local choice in India. Expect a crisp crepe with spiced potatoes.
+Capital|New Delhi is the capital of India.
+Region|India is in Southern Asia in the Natural Earth atlas.
+Language|Hindi is one of the languages used in India.
+Currency|INR is the code for the Indian Rupee.
+Internet|.in is the country domain for India.
+Phone|For India, start with +91 when calling from abroad.
+Code|The ISO country codes for India are IN and IND.
+Summit|The Factbook lists Kanchenjunga as the highest point in India.
+Holiday|Republic Day falls on 26 January in India.
+Heritage|UNESCO added Agra Fort in India to the World Heritage List in 1983.
+Music|An anthem of India is “Jana-Gana-Mana”.
+#IQ
+Food|Masgouf is a local choice in Iraq. Expect fish grilled beside a fire.
+Capital|Baghdad is the capital of Iraq.
+Region|Iraq is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Iraq.
+Border|Iraq and Syria meet along a land border.
+Currency|IQD is the code for the Iraqi Dinar.
+Internet|.iq is the country domain for Iraq.
+Phone|For Iraq, start with +964 when calling from abroad.
+Code|The ISO country codes for Iraq are IQ and IRQ.
+Summit|The Factbook lists Cheekha Dar as the highest point in Iraq.
+Holiday|Independence Day falls on 3 October in Iraq.
+Music|An anthem of Iraq is “Mawtini”.
+#IR
+Food|Tahdig is a local choice in Iran. Expect the crisp bottom layer of rice.
+Capital|Tehran is the capital of Iran.
+Region|Iran is in Southern Asia in the Natural Earth atlas.
+Language|Persian is one of the languages used in Iran.
+Border|Iran and Turkmenistan meet along a land border.
+Currency|IRR is the code for the Iranian Rial.
+Internet|.ir is the country domain for Iran.
+Phone|For Iran, start with +98 when calling from abroad.
+Code|The ISO country codes for Iran are IR and IRN.
+Summit|The Factbook lists Kuh-e Damavand as the highest point in Iran.
+Holiday|Republic Day falls on 1 April in Iran.
+Heritage|UNESCO added Bam and its Cultural Landscape in Iran to the World Heritage List in 2004.
+#IS
+Food|Skyr is a local choice in Iceland. Expect a thick cultured dairy food.
+Capital|Reykjavik is the capital of Iceland.
+Region|Iceland is in Northern Europe in the Natural Earth atlas.
+Language|Icelandic is one of the languages used in Iceland.
+Currency|ISK is the code for the Icelandic Króna.
+Internet|.is is the country domain for Iceland.
+Phone|For Iceland, start with +354 when calling from abroad.
+Code|The ISO country codes for Iceland are IS and ISL.
+Summit|The Factbook lists Hvannadalshnukur as the highest point in Iceland.
+Holiday|Independence Day falls on 17 June in Iceland.
+Heritage|UNESCO added Surtsey in Iceland to the World Heritage List in 2008.
+Music|An anthem of Iceland is “Lofsongur”.
+#IT
+Food|Arancini is a local choice in Italy. Expect fried stuffed rice balls.
+Capital|Rome is the capital of Italy.
+Region|Italy is in Southern Europe in the Natural Earth atlas.
+Language|Italian is one of the languages used in Italy.
+Border|Italy and Switzerland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.it is the country domain for Italy.
+Phone|For Italy, start with +39 when calling from abroad.
+Code|The ISO country codes for Italy are IT and ITA.
+Summit|The Factbook lists Mont Blanc as the highest point in Italy.
+Holiday|Republic Day falls on 2 June in Italy.
+Music|An anthem of Italy is “Il Canto degli Italiani”.
+#JM
+Food|Ackee and saltfish is a local choice in Jamaica. Expect fruit cooked with salted cod.
+Capital|Kingston is the capital of Jamaica.
+Region|Jamaica is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Jamaica.
+Currency|JMD is the code for the Jamaican Dollar.
+Internet|.jm is the country domain for Jamaica.
+Phone|For Jamaica, start with +1876 when calling from abroad.
+Code|The ISO country codes for Jamaica are JM and JAM.
+Summit|The Factbook lists Blue Mountain Peak as the highest point in Jamaica.
+Holiday|Independence Day falls on 6 August in Jamaica.
+Heritage|UNESCO added Blue and John Crow Mountains in Jamaica to the World Heritage List in 2015.
+Music|An anthem of Jamaica is “Jamaica, Land We Love”.
+#JO
+Food|Mansaf is a local choice in Jordan. Expect lamb in a dried yogurt sauce.
+Capital|Amman is the capital of Jordan.
+Region|Jordan is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Jordan.
+Border|Jordan and Syria meet along a land border.
+Currency|JOD is the code for the Jordanian Dinar.
+Internet|.jo is the country domain for Jordan.
+Phone|For Jordan, start with +962 when calling from abroad.
+Code|The ISO country codes for Jordan are JO and JOR.
+Summit|The Factbook lists Jabal Umm ad Dami as the highest point in Jordan.
+Holiday|Independence Day falls on 25 May in Jordan.
+Music|An anthem of Jordan is “As-salam al-malaki al-urdoni”.
+#KE
+Food|Ugali is a local choice in Kenya. Expect stiff maize porridge.
+Capital|Nairobi is the capital of Kenya.
+Region|Kenya is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Kenya.
+Border|Kenya and Ethiopia meet along a land border.
+Currency|KES is the code for the Kenyan Shilling.
+Internet|.ke is the country domain for Kenya.
+Phone|For Kenya, start with +254 when calling from abroad.
+Code|The ISO country codes for Kenya are KE and KEN.
+Summit|The Factbook lists Mount Kenya as the highest point in Kenya.
+Holiday|Jamhuri Day (Independence Day) falls on 12 December in Kenya.
+Music|An anthem of Kenya is “Ee Mungu Nguvu Yetu”.
+#KG
+Food|Boorsok is a local choice in Kyrgyzstan. Expect small pieces of fried dough.
+Capital|Bishkek is the capital of Kyrgyzstan.
+Region|Kyrgyzstan is in Central Asia in the Natural Earth atlas.
+Language|Kyrgyz is one of the languages used in Kyrgyzstan.
+Border|Kyrgyzstan and China meet along a land border.
+Currency|KGS is the code for the Kyrgyz Som.
+Internet|.kg is the country domain for Kyrgyzstan.
+Phone|For Kyrgyzstan, start with +996 when calling from abroad.
+Code|The ISO country codes for Kyrgyzstan are KG and KGZ.
+Summit|The Factbook lists Jengish Chokusu as the highest point in Kyrgyzstan.
+Holiday|Independence Day falls on 31 August in Kyrgyzstan.
+Heritage|UNESCO added Sulaiman-Too Sacred Mountain in Kyrgyzstan to the World Heritage List in 2009.
+#KH
+Food|Fish amok is a local choice in Cambodia. Expect fish steamed in coconut curry.
+Capital|Phnom Penh is the capital of Cambodia.
+Region|Cambodia is in South-Eastern Asia in the Natural Earth atlas.
+Language|Cambodian is one of the languages used in Cambodia.
+Border|Cambodia and Laos meet along a land border.
+Currency|KHR is the code for the Cambodian Riel.
+Internet|.kh is the country domain for Cambodia.
+Phone|For Cambodia, start with +855 when calling from abroad.
+Code|The ISO country codes for Cambodia are KH and KHM.
+Summit|The Factbook lists Phnum Aoral as the highest point in Cambodia.
+Holiday|Independence Day falls on 9 November in Cambodia.
+Music|An anthem of Cambodia is “Nokoreach”.
+#KI
+Food|Palusami is a local choice in Kiribati. Expect taro leaves with coconut cream.
+Capital|South Tarawa is the capital of Kiribati.
+Region|Kiribati is in Micronesia in the Natural Earth atlas.
+Language|English is one of the languages used in Kiribati.
+Currency|AUD is the code for the Australian Dollar.
+Internet|.ki is the country domain for Kiribati.
+Farms|The Factbook lists coconuts among the top 10 farm products of Kiribati by weight in 2023.
+Phone|For Kiribati, start with +686 when calling from abroad.
+Code|The ISO country codes for Kiribati are KI and KIR.
+Holiday|Independence Day falls on 12 July in Kiribati.
+Heritage|UNESCO added Phoenix Islands Protected Area in Kiribati to the World Heritage List in 2010.
+Music|An anthem of Kiribati is “Teirake kaini Kiribati”.
+#KM
+Food|Langouste à la vanille is a local choice in Comoros. Expect lobster with vanilla.
+Capital|Moroni is the capital of Comoros.
+Region|Comoros is in Eastern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Comoros.
+Currency|KMF is the code for the Comorian Franc.
+Internet|.km is the country domain for Comoros.
+Farms|The Factbook lists bananas among the top 10 farm products of Comoros by weight in 2023.
+Phone|For Comoros, start with +269 when calling from abroad.
+Code|The ISO country codes for Comoros are KM and COM.
+Summit|The Factbook lists Karthala as the highest point in Comoros.
+Holiday|Independence Day falls on 6 July in Comoros.
+Music|An anthem of Comoros is “Udzima wa ya Masiwa”.
+#KN
+Food|Goat water is a local choice in Saint Kitts and Nevis. Expect a rich meat stew.
+Capital|Basseterre is the capital of Saint Kitts and Nevis.
+Region|Saint Kitts and Nevis is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Saint Kitts and Nevis.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.kn is the country domain for Saint Kitts and Nevis.
+Farms|The Factbook lists coconuts among the top 10 farm products of Saint Kitts and Nevis by weight in 2023.
+Phone|For Saint Kitts and Nevis, start with +1869 when calling from abroad.
+Code|The ISO country codes for Saint Kitts and Nevis are KN and KNA.
+Summit|The Factbook lists Mount Liamuiga as the highest point in Saint Kitts and Nevis.
+Holiday|Independence Day falls on 19 September in Saint Kitts and Nevis.
+Music|An anthem of Saint Kitts and Nevis is “God Save the King”.
+#KP
+Food|Pyongyang naengmyeon is a local choice in North Korea. Expect cold noodles in broth.
+Capital|Pyongyang is the capital of North Korea.
+Region|North Korea is in Eastern Asia in the Natural Earth atlas.
+Language|Korean is one of the languages used in North Korea.
+Border|North Korea and China meet along a land border.
+Currency|KPW is the code for the North Korean Won.
+Internet|.kp is the country domain for North Korea.
+Phone|For North Korea, start with +850 when calling from abroad.
+Code|The ISO country codes for North Korea are KP and PRK.
+Summit|The Factbook lists Paektu-san as the highest point in North Korea.
+Heritage|UNESCO added Complex of Koguryo Tombs in North Korea to the World Heritage List in 2004.
+Music|An anthem of North Korea is “Aegukka”.
+#KR
+Food|Bibimbap is a local choice in South Korea. Expect rice mixed with assorted toppings.
+Capital|Seoul is the capital of South Korea.
+Region|South Korea is in Eastern Asia in the Natural Earth atlas.
+Language|Korean is one of the languages used in South Korea.
+Border|South Korea and North Korea meet along a land border.
+Currency|KRW is the code for the South Korean Won.
+Internet|.kr is the country domain for South Korea.
+Phone|For South Korea, start with +82 when calling from abroad.
+Code|The ISO country codes for South Korea are KR and KOR.
+Summit|The Factbook lists Halla-san as the highest point in South Korea.
+Holiday|Liberation Day falls on 15 August in South Korea.
+Music|An anthem of South Korea is “Aegukga”.
+#KW
+Food|Machboos is a local choice in Kuwait. Expect spiced rice with meat or fish.
+Capital|Kuwait City is the capital of Kuwait.
+Region|Kuwait is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Kuwait.
+Border|Kuwait and Saudi Arabia meet along a land border.
+Currency|KWD is the code for the Kuwaiti Dinar.
+Internet|.kw is the country domain for Kuwait.
+Farms|The Factbook lists dates among the top 10 farm products of Kuwait by weight in 2023.
+Phone|For Kuwait, start with +965 when calling from abroad.
+Code|The ISO country codes for Kuwait are KW and KWT.
+Holiday|National Day falls on 25 February in Kuwait.
+Music|An anthem of Kuwait is “Al-Nasheed Al-Watani”.
+#KZ
+Food|Beshbarmak is a local choice in Kazakhstan. Expect boiled meat over flat noodles.
+Capital|Astana is the capital of Kazakhstan.
+Region|Kazakhstan is in Central Asia in the Natural Earth atlas.
+Language|Kazakh is one of the languages used in Kazakhstan.
+Border|Kazakhstan and Turkmenistan meet along a land border.
+Currency|KZT is the code for the Kazakhstani Tenge.
+Internet|.kz is the country domain for Kazakhstan.
+Phone|For Kazakhstan, start with +7 when calling from abroad.
+Code|The ISO country codes for Kazakhstan are KZ and KAZ.
+Summit|The Factbook lists Pik Khan-Tengri as the highest point in Kazakhstan.
+Holiday|Independence Day falls on 16 December in Kazakhstan.
+Music|An anthem of Kazakhstan is “Menin Qazaqstanim”.
+#LA
+Food|Larb is a local choice in Laos. Expect a minced meat salad with herbs.
+Capital|Vientiane is the capital of Laos.
+Region|Laos is in South-Eastern Asia in the Natural Earth atlas.
+Language|Laotian is one of the languages used in Laos.
+Border|Laos and China meet along a land border.
+Currency|LAK is the code for the Laotian Kip.
+Internet|.la is the country domain for Laos.
+Phone|For Laos, start with +856 when calling from abroad.
+Code|The ISO country codes for Laos are LA and LAO.
+Summit|The Factbook lists Phu Bia as the highest point in Laos.
+Holiday|Republic Day (National Day) falls on 2 December in Laos.
+Music|An anthem of Laos is “Pheng Xat Lao”.
+#LB
+Food|Tabbouleh is a local choice in Lebanon. Expect a parsley salad with bulgur.
+Capital|Beirut is the capital of Lebanon.
+Region|Lebanon is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Lebanon.
+Border|Lebanon and Syria meet along a land border.
+Currency|LBP is the code for the Lebanese Pound.
+Internet|.lb is the country domain for Lebanon.
+Phone|For Lebanon, start with +961 when calling from abroad.
+Code|The ISO country codes for Lebanon are LB and LBN.
+Summit|The Factbook lists Qornet es Saouda as the highest point in Lebanon.
+Holiday|Independence Day falls on 22 November in Lebanon.
+Music|An anthem of Lebanon is “Kulluna lil-watan”.
+#LC
+Food|Green fig and saltfish is a local choice in Saint Lucia. Expect green bananas and salted fish.
+Capital|Castries is the capital of Saint Lucia.
+Region|Saint Lucia is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Saint Lucia.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.lc is the country domain for Saint Lucia.
+Phone|For Saint Lucia, start with +1758 when calling from abroad.
+Code|The ISO country codes for Saint Lucia are LC and LCA.
+Summit|The Factbook lists Mount Gimie as the highest point in Saint Lucia.
+Holiday|Independence Day falls on 22 February in Saint Lucia.
+Heritage|UNESCO added Pitons Management Area in Saint Lucia to the World Heritage List in 2004.
+Music|An anthem of Saint Lucia is “God Save the King”.
+#LI
+Food|Käsknöpfle is a local choice in Liechtenstein. Expect small dumplings with cheese.
+Capital|Vaduz is the capital of Liechtenstein.
+Region|Liechtenstein is in Western Europe in the Natural Earth atlas.
+Language|German is one of the languages used in Liechtenstein.
+Border|Liechtenstein and Switzerland meet along a land border.
+Currency|CHF is the code for the Swiss Franc.
+Internet|.li is the country domain for Liechtenstein.
+Phone|For Liechtenstein, start with +423 when calling from abroad.
+Code|The ISO country codes for Liechtenstein are LI and LIE.
+Summit|The Factbook lists Vorder-Grauspitz as the highest point in Liechtenstein.
+Holiday|National Day falls on 15 August in Liechtenstein.
+Music|An anthem of Liechtenstein is “Oben am jungen Rhein”.
+#LK
+Food|Kottu roti is a local choice in Sri Lanka. Expect chopped flatbread stir-fried.
+Region|Sri Lanka is in Southern Asia in the Natural Earth atlas.
+Language|Sinhalese is one of the languages used in Sri Lanka.
+Currency|LKR is the code for the Sri Lankan Rupee.
+Internet|.lk is the country domain for Sri Lanka.
+Farms|The Factbook lists rice among the top 10 farm products of Sri Lanka by weight in 2023.
+Phone|For Sri Lanka, start with +94 when calling from abroad.
+Code|The ISO country codes for Sri Lanka are LK and LKA.
+Summit|The Factbook lists Pidurutalagala as the highest point in Sri Lanka.
+Holiday|Independence Day (National Day) falls on 4 February in Sri Lanka.
+Heritage|UNESCO added Ancient City of Polonnaruwa in Sri Lanka to the World Heritage List in 1982.
+Music|An anthem of Sri Lanka is “Sri Lanka Matha”.
+#LR
+Food|Palm butter soup is a local choice in Liberia. Expect a soup made from palm fruit.
+Capital|Monrovia is the capital of Liberia.
+Region|Liberia is in Western Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Liberia.
+Border|Liberia and Sierra Leone meet along a land border.
+Currency|LRD is the code for the Liberian Dollar.
+Internet|.lr is the country domain for Liberia.
+Farms|The Factbook lists cassava among the top 10 farm products of Liberia by weight in 2023.
+Phone|For Liberia, start with +231 when calling from abroad.
+Code|The ISO country codes for Liberia are LR and LBR.
+Summit|The Factbook lists Mount Wuteve as the highest point in Liberia.
+Holiday|Independence Day falls on 26 July in Liberia.
+#LS
+Food|Papa is a local choice in Lesotho. Expect thick maize porridge.
+Capital|Maseru is the capital of Lesotho.
+Region|Lesotho is in Southern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Lesotho.
+Border|Lesotho and South Africa meet along a land border.
+Currency|LSL is the code for the Lesotho Loti.
+Internet|.ls is the country domain for Lesotho.
+Phone|For Lesotho, start with +266 when calling from abroad.
+Code|The ISO country codes for Lesotho are LS and LSO.
+Summit|The Factbook lists Thabana Ntlenyana as the highest point in Lesotho.
+Holiday|Independence Day falls on 4 October in Lesotho.
+Music|An anthem of Lesotho is “Lesotho fatse la bo ntat'a rona”.
+#LT
+Food|Cepelinai is a local choice in Lithuania. Expect stuffed potato dumplings.
+Capital|Vilnius is the capital of Lithuania.
+Region|Lithuania is in Northern Europe in the Natural Earth atlas.
+Language|Lithuanian is one of the languages used in Lithuania.
+Border|Lithuania and Poland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.lt is the country domain for Lithuania.
+Phone|For Lithuania, start with +370 when calling from abroad.
+Code|The ISO country codes for Lithuania are LT and LTU.
+Summit|The Factbook lists Aukstojas as the highest point in Lithuania.
+Holiday|Independence Day (or National Day) falls on 16 February in Lithuania.
+Music|An anthem of Lithuania is “Tautiska giesme”.
+#LU
+Food|Gromperekichelcher is a local choice in Luxembourg. Expect crisp potato fritters.
+Region|Luxembourg is in Western Europe in the Natural Earth atlas.
+Border|Luxembourg and Germany meet along a land border.
+City|Esch-sur-Alzette is in Luxembourg.
+Currency|EUR is the code for the Euro.
+Internet|.lu is the country domain for Luxembourg.
+Farms|The Factbook lists milk among the top 10 farm products of Luxembourg by weight in 2023.
+Exports|The Factbook lists iron blocks among the top 5 exports of Luxembourg by value in 2023.
+Imports|The Factbook lists cars among the top 5 imports of Luxembourg by value in 2023.
+Phone|For Luxembourg, start with +352 when calling from abroad.
+Code|The ISO country codes for Luxembourg are LU and LUX.
+Summit|The Factbook lists Buurgplaatz as the highest point in Luxembourg.
+#LV
+Food|Sklandrausis is a local choice in Latvia. Expect a carrot and potato tart.
+Capital|Riga is the capital of Latvia.
+Region|Latvia is in Northern Europe in the Natural Earth atlas.
+Language|Latvian is one of the languages used in Latvia.
+Border|Latvia and Lithuania meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.lv is the country domain for Latvia.
+Farms|The Factbook lists wheat among the top 10 farm products of Latvia by weight in 2023.
+Phone|For Latvia, start with +371 when calling from abroad.
+Code|The ISO country codes for Latvia are LV and LVA.
+Summit|The Factbook lists Gaizina Kalns as the highest point in Latvia.
+Heritage|UNESCO added Historic Centre of Riga in Latvia to the World Heritage List in 1997.
+#LY
+Food|Bazin is a local choice in Libya. Expect a dome of cooked barley dough.
+Capital|Tripoli is the capital of Libya.
+Region|Libya is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Libya.
+Border|Libya and Chad meet along a land border.
+Currency|LYD is the code for the Libyan Dinar.
+Internet|.ly is the country domain for Libya.
+Phone|For Libya, start with +218 when calling from abroad.
+Code|The ISO country codes for Libya are LY and LBY.
+Summit|The Factbook lists Bikku Bitti as the highest point in Libya.
+Holiday|Liberation Day falls on 23 October in Libya.
+Music|An anthem of Libya is “Libya, Libya, Libya”.
+#MA
+Food|Harira is a local choice in Morocco. Expect tomato soup with pulses.
+Capital|Rabat is the capital of Morocco.
+Region|Morocco is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Morocco.
+Currency|MAD is the code for the Moroccan Dirham.
+Internet|.ma is the country domain for Morocco.
+Farms|The Factbook lists wheat among the top 10 farm products of Morocco by weight in 2023.
+Phone|For Morocco, start with +212 when calling from abroad.
+Code|The ISO country codes for Morocco are MA and MAR.
+Summit|The Factbook lists Jebel Toubkal as the highest point in Morocco.
+Heritage|UNESCO added Archaeological Site of Volubilis in Morocco to the World Heritage List in 1997.
+Music|An anthem of Morocco is “Hymne Cherifien”.
+#MC
+Food|Barbagiuan is a local choice in Monaco. Expect a fried pastry with greens.
+Region|Monaco is in Western Europe in the Natural Earth atlas.
+Language|French is one of the languages used in Monaco.
+Border|Monaco and France meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.mc is the country domain for Monaco.
+Exports|The Factbook lists jewelry among the top 5 exports of Monaco by value in 2021.
+Phone|For Monaco, start with +377 when calling from abroad.
+Code|The ISO country codes for Monaco are MC and MCO.
+Summit|The Factbook lists Chemin des Revoires on Mont Agel as the highest point in Monaco.
+Holiday|National Day (Saint Rainier's Day) falls on 19 November in Monaco.
+Music|An anthem of Monaco is “A Marcia de Muneghu”.
+#MD
+Food|Mămăligă is a local choice in Moldova. Expect a yellow cornmeal porridge.
+Capital|Chișinău is the capital of Moldova.
+Region|Moldova is in Eastern Europe in the Natural Earth atlas.
+Language|Romanian is one of the languages used in Moldova.
+Border|Moldova and Romania meet along a land border.
+Currency|MDL is the code for the Moldovan Leu.
+Internet|.md is the country domain for Moldova.
+Phone|For Moldova, start with +373 when calling from abroad.
+Code|The ISO country codes for Moldova are MD and MDA.
+Summit|The Factbook lists Dealul Balanesti as the highest point in Moldova.
+Holiday|Independence Day falls on 27 August in Moldova.
+Music|An anthem of Moldova is “Limba noastra”.
+#ME
+Food|Kačamak is a local choice in Montenegro. Expect a thick porridge often with potato.
+Capital|Podgorica is the capital of Montenegro.
+Region|Montenegro is in Southern Europe in the Natural Earth atlas.
+Language|Serbian is one of the languages used in Montenegro.
+Border|Montenegro and Albania meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.me is the country domain for Montenegro.
+Phone|For Montenegro, start with +382 when calling from abroad.
+Code|The ISO country codes for Montenegro are ME and MNE.
+Summit|The Factbook lists Zia Kolata as the highest point in Montenegro.
+Holiday|Statehood Day falls on 13 July in Montenegro.
+Music|An anthem of Montenegro is “Oj, svijetla majska zoro”.
+#MG
+Food|Romazava is a local choice in Madagascar. Expect a stew with leafy greens.
+Capital|Antananarivo is the capital of Madagascar.
+Region|Madagascar is in Eastern Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Madagascar.
+Currency|MGA is the code for the Malagasy Ariary.
+Internet|.mg is the country domain for Madagascar.
+Phone|For Madagascar, start with +261 when calling from abroad.
+Code|The ISO country codes for Madagascar are MG and MDG.
+Summit|The Factbook lists Maromokotro as the highest point in Madagascar.
+Holiday|Independence Day falls on 26 June in Madagascar.
+Heritage|UNESCO added Andrefana Dry Forests in Madagascar to the World Heritage List in 1990.
+Music|An anthem of Madagascar is “Ry Tanindraza nay malala o”.
+#MH
+Food|Chukuchuk is a local choice in the Marshall Islands. Expect rice balls rolled in coconut.
+Capital|Majuro is the capital of the Marshall Islands.
+Region|Marshall Islands is in Micronesia in the Natural Earth atlas.
+Language|English is one of the languages used in the Marshall Islands.
+Currency|USD is the code for the US Dollar.
+Internet|.mh is the country domain for the Marshall Islands.
+Exports|The Factbook lists ships among the top 5 exports of the Marshall Islands by value in 2023.
+Phone|For the Marshall Islands, start with +692 when calling from abroad.
+Code|The ISO country codes for the Marshall Islands are MH and MHL.
+Summit|The Factbook lists East-central Airik Island as the highest point in the Marshall Islands.
+Holiday|Constitution Day falls on 1 May in the Marshall Islands.
+Music|An anthem of the Marshall Islands is “Forever Marshall Islands”.
+#MK
+Food|Tavče gravče is a local choice in North Macedonia. Expect baked beans in a clay dish.
+Capital|Skopje is the capital of North Macedonia.
+Region|North Macedonia is in Southern Europe in the Natural Earth atlas.
+Language|Macedonian is one of the languages used in North Macedonia.
+Border|North Macedonia and Albania meet along a land border.
+Currency|MKD is the code for the Macedonian Denar.
+Internet|.mk is the country domain for North Macedonia.
+Phone|For North Macedonia, start with +389 when calling from abroad.
+Code|The ISO country codes for North Macedonia are MK and MKD.
+Summit|The Factbook lists Golem Korab as the highest point in North Macedonia.
+Holiday|Independence Day falls on 8 September in North Macedonia.
+Music|An anthem of North Macedonia is “Denes nad Makedonija”.
+#ML
+Food|Tigadèguèna is a local choice in Mali. Expect a peanut sauce.
+Capital|Bamako is the capital of Mali.
+Region|Mali is in Western Africa in the Natural Earth atlas.
+Border|Mali and Senegal meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.ml is the country domain for Mali.
+Phone|For Mali, start with +223 when calling from abroad.
+Code|The ISO country codes for Mali are ML and MLI.
+Summit|The Factbook lists Hombori Tondo as the highest point in Mali.
+Holiday|Independence Day falls on 22 September in Mali.
+Heritage|UNESCO added Old Towns of Djenné in Mali to the World Heritage List in 1988.
+Music|An anthem of Mali is “Le Mali”.
+#MM
+Food|Mohinga is a local choice in Myanmar. Expect rice noodles in fish broth.
+Capital|Naypyidaw is the capital of Myanmar.
+Region|Myanmar is in South-Eastern Asia in the Natural Earth atlas.
+Language|Burmese is one of the languages used in Myanmar.
+Border|Myanmar and China meet along a land border.
+Currency|MMK is the code for the Myanmar Kyat.
+Internet|.mm is the country domain for Myanmar.
+Phone|For Myanmar, start with +95 when calling from abroad.
+Code|The ISO country codes for Myanmar are MM and MMR.
+Summit|The Factbook lists Gamlang Razi as the highest point in Myanmar.
+Holiday|Independence Day falls on 4 January in Myanmar.
+Music|An anthem of Myanmar is “Kaba Ma Kyei”.
+#MN
+Food|Buuz is a local choice in Mongolia. Expect steamed meat dumplings.
+Capital|Ulan Bator is the capital of Mongolia.
+Region|Mongolia is in Eastern Asia in the Natural Earth atlas.
+Language|Mongolian is one of the languages used in Mongolia.
+Border|Mongolia and China meet along a land border.
+Currency|MNT is the code for the Mongolian Tugrik.
+Internet|.mn is the country domain for Mongolia.
+Phone|For Mongolia, start with +976 when calling from abroad.
+Code|The ISO country codes for Mongolia are MN and MNG.
+Summit|The Factbook lists Nayramadlin Orgil as the highest point in Mongolia.
+Heritage|UNESCO added Orkhon Valley Cultural Landscape in Mongolia to the World Heritage List in 2004.
+Music|An anthem of Mongolia is “Mongol ulsyn toriin duulal”.
+#MR
+Food|Thieboudienne is a local choice in Mauritania. Expect fish with rice and vegetables.
+Capital|Nouakchott is the capital of Mauritania.
+Region|Mauritania is in Western Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Mauritania.
+Border|Mauritania and Senegal meet along a land border.
+Currency|MRU is the code for the Mauritanian Ouguiya.
+Internet|.mr is the country domain for Mauritania.
+Phone|For Mauritania, start with +222 when calling from abroad.
+Code|The ISO country codes for Mauritania are MR and MRT.
+Summit|The Factbook lists Kediet Ijill as the highest point in Mauritania.
+Holiday|Independence Day falls on 28 November in Mauritania.
+Music|An anthem of Mauritania is “National Anthem of Mauritania”.
+#MT
+Food|Pastizzi is a local choice in Malta. Expect flaky savoury pastries.
+Capital|Valletta is the capital of Malta.
+Region|Malta is in Southern Europe in the Natural Earth atlas.
+Currency|EUR is the code for the Euro.
+Internet|.mt is the country domain for Malta.
+Farms|The Factbook lists milk among the top 10 farm products of Malta by weight in 2023.
+Phone|For Malta, start with +356 when calling from abroad.
+Code|The ISO country codes for Malta are MT and MLT.
+Summit|The Factbook lists Ta'Dmejrek on Dingli Cliffs as the highest point in Malta.
+Holiday|Independence Day falls on 21 September in Malta.
+Heritage|UNESCO added City of Valletta in Malta to the World Heritage List in 1980.
+Music|An anthem of Malta is “L-Innu Malti”.
+#MU
+Food|Dholl puri is a local choice in Mauritius. Expect flatbread filled with split peas.
+Capital|Port Louis is the capital of Mauritius.
+Region|Mauritius is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Mauritius.
+Currency|MUR is the code for the Mauritian Rupee.
+Internet|.mu is the country domain for Mauritius.
+Phone|For Mauritius, start with +230 when calling from abroad.
+Code|The ISO country codes for Mauritius are MU and MUS.
+Summit|The Factbook lists Mont Piton as the highest point in Mauritius.
+Holiday|Independence and Republic Day falls on 12 March in Mauritius.
+Heritage|UNESCO added Aapravasi Ghat in Mauritius to the World Heritage List in 2006.
+Music|An anthem of Mauritius is “Motherland”.
+#MV
+Food|Mas huni is a local choice in the Maldives. Expect tuna mixed with coconut.
+Capital|Malé is the capital of the Maldives.
+Region|Maldives is in Southern Asia in the Natural Earth atlas.
+Language|Divehi is one of the languages used in the Maldives.
+Currency|MVR is the code for the Maldivian Rufiyaa.
+Internet|.mv is the country domain for the Maldives.
+Farms|The Factbook lists fruits among the top 10 farm products of the Maldives by weight in 2023.
+Exports|The Factbook lists fish among the top 5 exports of the Maldives by value in 2023.
+Phone|For the Maldives, start with +960 when calling from abroad.
+Code|The ISO country codes for the Maldives are MV and MDV.
+Holiday|Independence Day falls on 26 July in the Maldives.
+Music|An anthem of the Maldives is “Gaumee Salaam”.
+#MW
+Food|Nsima is a local choice in Malawi. Expect stiff maize porridge.
+Capital|Lilongwe is the capital of Malawi.
+Region|Malawi is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Malawi.
+Border|Malawi and Tanzania meet along a land border.
+Currency|MWK is the code for the Malawian Kwacha.
+Internet|.mw is the country domain for Malawi.
+Phone|For Malawi, start with +265 when calling from abroad.
+Code|The ISO country codes for Malawi are MW and MWI.
+Summit|The Factbook lists Sapitwa as the highest point in Malawi.
+Holiday|Independence Day falls on 6 July in Malawi.
+Music|An anthem of Malawi is “Mulungu dalitsa Malawi”.
+#MX
+Food|Chilaquiles is a local choice in Mexico. Expect tortilla pieces in salsa.
+Capital|Mexico City is the capital of Mexico.
+Region|Mexico is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Mexico.
+Border|Mexico and Guatemala meet along a land border.
+Currency|MXN is the code for the Mexican Peso.
+Internet|.mx is the country domain for Mexico.
+Phone|For Mexico, start with +52 when calling from abroad.
+Code|The ISO country codes for Mexico are MX and MEX.
+Summit|The Factbook lists Volcan Pico de Orizaba as the highest point in Mexico.
+Holiday|Independence Day falls on 16 September in Mexico.
+Music|An anthem of Mexico is “Himno Nacional Mexicano”.
+#MZ
+Food|Matapa is a local choice in Mozambique. Expect cassava leaves with peanuts.
+Capital|Maputo is the capital of Mozambique.
+Region|Mozambique is in Eastern Africa in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Mozambique.
+Border|Mozambique and Zimbabwe meet along a land border.
+Currency|MZN is the code for the Mozambican Metical.
+Internet|.mz is the country domain for Mozambique.
+Phone|For Mozambique, start with +258 when calling from abroad.
+Code|The ISO country codes for Mozambique are MZ and MOZ.
+Summit|The Factbook lists Monte Binga as the highest point in Mozambique.
+Holiday|Independence Day falls on 25 June in Mozambique.
+Heritage|UNESCO added Island of Mozambique in Mozambique to the World Heritage List in 1991.
+#NA
+Food|Kapana is a local choice in Namibia. Expect grilled strips of meat.
+Capital|Windhoek is the capital of Namibia.
+Region|Namibia is in Southern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Namibia.
+Border|Namibia and South Africa meet along a land border.
+Currency|NAD is the code for the Namibian Dollar.
+Internet|.na is the country domain for Namibia.
+Phone|For Namibia, start with +264 when calling from abroad.
+Code|The ISO country codes for Namibia are NA and NAM.
+Summit|The Factbook lists Konigstein on Brandberg as the highest point in Namibia.
+Holiday|Independence Day falls on 21 March in Namibia.
+Music|An anthem of Namibia is “Namibia, Land of the Brave”.
+#NE
+Food|Dambou is a local choice in Niger. Expect steamed grain with leafy greens.
+Capital|Niamey is the capital of Niger.
+Region|Niger is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Niger.
+Border|Niger and Chad meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.ne is the country domain for Niger.
+Phone|For Niger, start with +227 when calling from abroad.
+Code|The ISO country codes for Niger are NE and NER.
+Summit|The Factbook lists Idoukal-n-Taghes as the highest point in Niger.
+Holiday|Republic Day falls on 18 December in Niger.
+Music|An anthem of Niger is “L'Honneur de la Patrie”.
+#NG
+Food|Akara is a local choice in Nigeria. Expect fried bean fritters.
+Capital|Abuja is the capital of Nigeria.
+Region|Nigeria is in Western Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Nigeria.
+Border|Nigeria and Chad meet along a land border.
+Currency|NGN is the code for the Nigerian Naira.
+Internet|.ng is the country domain for Nigeria.
+Phone|For Nigeria, start with +234 when calling from abroad.
+Code|The ISO country codes for Nigeria are NG and NGA.
+Summit|The Factbook lists Chappal Waddi as the highest point in Nigeria.
+Holiday|Independence Day (National Day) falls on 1 October in Nigeria.
+Music|An anthem of Nigeria is “Nigeria, We Hail Thee”.
+#NI
+Food|Nacatamal is a local choice in Nicaragua. Expect corn dough cooked in a leaf.
+Capital|Managua is the capital of Nicaragua.
+Region|Nicaragua is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Nicaragua.
+Border|Nicaragua and Costa Rica meet along a land border.
+Currency|NIO is the code for the Nicaraguan Córdoba.
+Internet|.ni is the country domain for Nicaragua.
+Phone|For Nicaragua, start with +505 when calling from abroad.
+Code|The ISO country codes for Nicaragua are NI and NIC.
+Summit|The Factbook lists Mogoton as the highest point in Nicaragua.
+Holiday|Independence Day falls on 15 September in Nicaragua.
+Music|An anthem of Nicaragua is “Salve a ti, Nicaragua”.
+#NO
+Food|Fårikål is a local choice in Norway. Expect mutton and cabbage stew.
+Capital|Oslo is the capital of Norway.
+Region|Norway is in Northern Europe in the Natural Earth atlas.
+Language|Norwegian is one of the languages used in Norway.
+Border|Norway and Finland meet along a land border.
+Currency|NOK is the code for the Norwegian Krone.
+Internet|.no is the country domain for Norway.
+Phone|For Norway, start with +47 when calling from abroad.
+Code|The ISO country codes for Norway are NO and NOR.
+Summit|The Factbook lists Galdhopiggen as the highest point in Norway.
+Holiday|Constitution Day falls on 17 May in Norway.
+Music|An anthem of Norway is “Kongesangen”.
+#NP
+Food|Momo is a local choice in Nepal. Expect filled dumplings.
+Capital|Kathmandu is the capital of Nepal.
+Region|Nepal is in Southern Asia in the Natural Earth atlas.
+Language|Nepali is one of the languages used in Nepal.
+Border|Nepal and China meet along a land border.
+Currency|NPR is the code for the Nepalese Rupee.
+Internet|.np is the country domain for Nepal.
+Phone|For Nepal, start with +977 when calling from abroad.
+Code|The ISO country codes for Nepal are NP and NPL.
+Summit|The Factbook lists Mount Everest as the highest point in Nepal.
+Holiday|Constitution Day falls on 20 September in Nepal.
+Music|An anthem of Nepal is “Sayaun Thunga Phool Ka”.
+#NR
+Food|Coconut fish is a local choice in Nauru. Expect fish coated in coconut.
+Region|Nauru is in Micronesia in the Natural Earth atlas.
+Language|English is one of the languages used in Nauru.
+Currency|AUD is the code for the Australian Dollar.
+Internet|.nr is the country domain for Nauru.
+Farms|The Factbook lists coconuts among the top 10 farm products of Nauru by weight in 2023.
+Imports|The Factbook lists ships among the top 5 imports of Nauru by value in 2023.
+Phone|For Nauru, start with +674 when calling from abroad.
+Code|The ISO country codes for Nauru are NR and NRU.
+Summit|The Factbook lists Command Ridge as the highest point in Nauru.
+Holiday|Independence Day falls on 31 January in Nauru.
+Music|An anthem of Nauru is “Nauru Bwiema”.
+#NZ
+Food|Hāngī is a local choice in New Zealand. Expect food cooked in an earth oven.
+Capital|Wellington is the capital of New Zealand.
+Region|New Zealand is in Australia and New Zealand in the Natural Earth atlas.
+Language|English is one of the languages used in New Zealand.
+Currency|NZD is the code for the New Zealand Dollar.
+Internet|.nz is the country domain for New Zealand.
+Phone|For New Zealand, start with +64 when calling from abroad.
+Code|The ISO country codes for New Zealand are NZ and NZL.
+Summit|The Factbook lists Aoraki/Mount Cook as the highest point in New Zealand.
+Holiday|Waitangi Day falls on 6 February in New Zealand.
+Heritage|UNESCO added New Zealand Sub-Antarctic Islands in New Zealand to the World Heritage List in 1998.
+Music|An anthem of New Zealand is “God Save the King”.
+#OM
+Food|Shuwa is a local choice in Oman. Expect slow-roasted spiced meat.
+Capital|Muscat is the capital of Oman.
+Region|Oman is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Oman.
+Border|Oman and Saudi Arabia meet along a land border.
+Currency|OMR is the code for the Omani Rial.
+Internet|.om is the country domain for Oman.
+Phone|For Oman, start with +968 when calling from abroad.
+Code|The ISO country codes for Oman are OM and OMN.
+Summit|The Factbook lists Jabal Shams as the highest point in Oman.
+Holiday|National Day falls on 18 November in Oman.
+Music|An anthem of Oman is “Nashid as-Salaam as-Sultani”.
+#PA
+Food|Sancocho de gallina is a local choice in Panama. Expect chicken soup with root vegetables.
+Capital|Panama City is the capital of Panama.
+Region|Panama is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Panama.
+Border|Panama and Costa Rica meet along a land border.
+Currency|PAB is the code for the Panamanian Balboa.
+Internet|.pa is the country domain for Panama.
+Phone|For Panama, start with +507 when calling from abroad.
+Code|The ISO country codes for Panama are PA and PAN.
+Summit|The Factbook lists Volcan Baru as the highest point in Panama.
+Holiday|Independence Day (Separation Day) falls on 3 November in Panama.
+Music|An anthem of Panama is “Himno Istmeno”.
+#PE
+Food|Causa limeña is a local choice in Peru. Expect layers of seasoned mashed potato.
+Capital|Lima is the capital of Peru.
+Region|Peru is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Peru.
+Border|Peru and Ecuador meet along a land border.
+Currency|PEN is the code for the Peruvian Sol.
+Internet|.pe is the country domain for Peru.
+Phone|For Peru, start with +51 when calling from abroad.
+Code|The ISO country codes for Peru are PE and PER.
+Summit|The Factbook lists Nevado Huascaran as the highest point in Peru.
+Heritage|UNESCO added Chan Chan Archaeological Zone in Peru to the World Heritage List in 1986.
+Music|An anthem of Peru is “Himno Nacional del Peru”.
+#PG
+Food|Mumu is a local choice in Papua New Guinea. Expect food cooked with hot stones.
+Capital|Port Moresby is the capital of Papua New Guinea.
+Region|Papua New Guinea is in Melanesia in the Natural Earth atlas.
+Language|English is one of the languages used in Papua New Guinea.
+Border|Papua New Guinea and Indonesia meet along a land border.
+Currency|PGK is the code for the Papua New Guinean Kina.
+Internet|.pg is the country domain for Papua New Guinea.
+Phone|For Papua New Guinea, start with +675 when calling from abroad.
+Code|The ISO country codes for Papua New Guinea are PG and PNG.
+Summit|The Factbook lists Mount Wilhelm as the highest point in Papua New Guinea.
+Holiday|Independence Day falls on 16 September in Papua New Guinea.
+Music|An anthem of Papua New Guinea is “O Arise, All You Sons”.
+#PH
+Food|Halo-halo is a local choice in the Philippines. Expect shaved ice with sweet toppings.
+Capital|Manila is the capital of the Philippines.
+Region|Philippines is in South-Eastern Asia in the Natural Earth atlas.
+Language|English is one of the languages used in the Philippines.
+Currency|PHP is the code for the Philippine Peso.
+Internet|.ph is the country domain for the Philippines.
+Phone|For the Philippines, start with +63 when calling from abroad.
+Code|The ISO country codes for the Philippines are PH and PHL.
+Summit|The Factbook lists Mount Apo as the highest point in the Philippines.
+Holiday|Independence Day falls on 12 June in the Philippines.
+Heritage|UNESCO added Historic City of Vigan in the Philippines to the World Heritage List in 1999.
+Music|An anthem of the Philippines is “Lupang Hinirang”.
+#PK
+Food|Nihari is a local choice in Pakistan. Expect slow-cooked meat stew.
+Capital|Islamabad is the capital of Pakistan.
+Region|Pakistan is in Southern Asia in the Natural Earth atlas.
+Language|English is one of the languages used in Pakistan.
+Currency|PKR is the code for the Pakistani Rupee.
+Internet|.pk is the country domain for Pakistan.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Pakistan by weight in 2023.
+Phone|For Pakistan, start with +92 when calling from abroad.
+Code|The ISO country codes for Pakistan are PK and PAK.
+Holiday|Pakistan Day falls on 23 March in Pakistan.
+Heritage|UNESCO added Archaeological Ruins at Moenjodaro in Pakistan to the World Heritage List in 1980.
+Music|An anthem of Pakistan is “Qaumi Tarana”.
+#PL
+Food|Pierogi is a local choice in Poland. Expect filled dumplings.
+Capital|Warsaw is the capital of Poland.
+Region|Poland is in Eastern Europe in the Natural Earth atlas.
+Language|Polish is one of the languages used in Poland.
+Border|Poland and Germany meet along a land border.
+Currency|PLN is the code for the Polish Zloty.
+Internet|.pl is the country domain for Poland.
+Phone|For Poland, start with +48 when calling from abroad.
+Code|The ISO country codes for Poland are PL and POL.
+Summit|The Factbook lists Rysy as the highest point in Poland.
+Holiday|Constitution Day falls on 3 May in Poland.
+Music|An anthem of Poland is “Mazurek Dabrowskiego”.
+#PS
+Food|Musakhan is a local choice in Palestine. Expect sumac chicken with onions on bread.
+Region|Palestine is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Palestine.
+City|Gaza City is in Palestine.
+Currency|ILS is the code for the Israeli New Shekel.
+Internet|.ps is the country domain for Palestine.
+Menu|In Israel, Sabich is pita with aubergine and egg.
+Phone|For Palestine, start with +970 when calling from abroad.
+Code|The ISO country codes for Palestine are PS and PSE.
+Heritage|UNESCO added Ancient Jericho/Tell es-Sultan in Palestine to the World Heritage List in 2023.
+Peaks|The World Factbook lists Mitspe Shlagim as the highest point in Israel.
+Anthems|“Hatikvah” is an anthem of Israel.
+#PT
+Food|Pastel de nata is a local choice in Portugal. Expect a small custard tart.
+Capital|Lisbon is the capital of Portugal.
+Region|Portugal is in Southern Europe in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Portugal.
+Border|Portugal and Spain meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.pt is the country domain for Portugal.
+Phone|For Portugal, start with +351 when calling from abroad.
+Code|The ISO country codes for Portugal are PT and PRT.
+Summit|The Factbook lists Ponta do Pico as the highest point in Portugal.
+Holiday|Portugal Day (Dia de Portugal) falls on 10 June in Portugal.
+Music|An anthem of Portugal is “A Portugesa”.
+#PW
+Food|Taro chips is a local choice in Palau. Expect crisp slices of a root crop.
+Capital|Ngerulmud is the capital of Palau.
+Region|Palau is in Micronesia in the Natural Earth atlas.
+Language|English is one of the languages used in Palau.
+Currency|USD is the code for the US Dollar.
+Internet|.pw is the country domain for Palau.
+Phone|For Palau, start with +680 when calling from abroad.
+Code|The ISO country codes for Palau are PW and PLW.
+Summit|The Factbook lists Mount Ngerchelchuus as the highest point in Palau.
+Holiday|Constitution Day falls on 9 July in Palau.
+Heritage|UNESCO added Rock Islands Southern Lagoon in Palau to the World Heritage List in 2012.
+Music|An anthem of Palau is “Belau rekid”.
+#PY
+Food|Sopa paraguaya is a local choice in Paraguay. Expect a savoury corn bread.
+Capital|Asunción is the capital of Paraguay.
+Region|Paraguay is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Paraguay.
+Border|Paraguay and Bolivia meet along a land border.
+Currency|PYG is the code for the Paraguayan Guarani.
+Internet|.py is the country domain for Paraguay.
+Farms|The Factbook lists soybeans among the top 10 farm products of Paraguay by weight in 2023.
+Exports|The Factbook lists soybeans among the top 5 exports of Paraguay by value in 2023.
+Phone|For Paraguay, start with +595 when calling from abroad.
+Code|The ISO country codes for Paraguay are PY and PRY.
+Summit|The Factbook lists Cerro Pero as the highest point in Paraguay.
+#QA
+Food|Harees is a local choice in Qatar. Expect wheat cooked with meat.
+Capital|Doha is the capital of Qatar.
+Region|Qatar is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Qatar.
+Border|Qatar and Saudi Arabia meet along a land border.
+Currency|QAR is the code for the Qatari Riyal.
+Internet|.qa is the country domain for Qatar.
+Phone|For Qatar, start with +974 when calling from abroad.
+Code|The ISO country codes for Qatar are QA and QAT.
+Summit|The Factbook lists Tuwayyir al Hamir as the highest point in Qatar.
+Holiday|National Day falls on 18 December in Qatar.
+Music|An anthem of Qatar is “Al-Salam Al-Amiri”.
+#RO
+Food|Sarmale is a local choice in Romania. Expect stuffed leaves.
+Capital|Bucharest is the capital of Romania.
+Region|Romania is in Eastern Europe in the Natural Earth atlas.
+Language|Romanian is one of the languages used in Romania.
+Border|Romania and Moldova meet along a land border.
+Currency|RON is the code for the Romanian Leu.
+Internet|.ro is the country domain for Romania.
+Farms|The Factbook lists wheat among the top 10 farm products of Romania by weight in 2023.
+Phone|For Romania, start with +40 when calling from abroad.
+Code|The ISO country codes for Romania are RO and ROU.
+Summit|The Factbook lists Moldoveanu as the highest point in Romania.
+Heritage|UNESCO added Churches of Moldavia in Romania to the World Heritage List in 1993.
+#RS
+Food|Gibanica is a local choice in Serbia. Expect a cheese and filo pie.
+Capital|Belgrade is the capital of Serbia.
+Region|Serbia is in Southern Europe in the Natural Earth atlas.
+Language|Serbian is one of the languages used in Serbia.
+Border|Serbia and Albania meet along a land border.
+Currency|RSD is the code for the Serbian Dinar.
+Internet|.rs is the country domain for Serbia.
+Phone|For Serbia, start with +381 when calling from abroad.
+Code|The ISO country codes for Serbia are RS and SRB.
+Summit|The Factbook lists Midzor as the highest point in Serbia.
+Holiday|Statehood Day falls on 15 February in Serbia.
+Music|An anthem of Serbia is “Boze pravde”.
+#RU
+Food|Blini is a local choice in Russia. Expect thin pancakes.
+Capital|Moscow is the capital of Russia.
+Region|Russia is in Eastern Europe in the Natural Earth atlas.
+Language|Russian is one of the languages used in Russia.
+Border|Russia and Georgia meet along a land border.
+Currency|RUB is the code for the Russian Ruble.
+Internet|.ru is the country domain for Russia.
+Phone|For Russia, start with +7 when calling from abroad.
+Code|The ISO country codes for Russia are RU and RUS.
+Summit|The Factbook lists Gora El'brus as the highest point in Russia.
+Holiday|Russia Day falls on 12 June in Russia.
+Heritage|UNESCO added Central Sikhote-Alin in Russia to the World Heritage List in 2001.
+#RW
+Food|Isombe is a local choice in Rwanda. Expect pounded cassava leaves.
+Capital|Kigali is the capital of Rwanda.
+Region|Rwanda is in Eastern Africa in the Natural Earth atlas.
+Border|Rwanda and Tanzania meet along a land border.
+Currency|RWF is the code for the Rwandan Franc.
+Internet|.rw is the country domain for Rwanda.
+Phone|For Rwanda, start with +250 when calling from abroad.
+Code|The ISO country codes for Rwanda are RW and RWA.
+Summit|The Factbook lists Volcan Karisimbi as the highest point in Rwanda.
+Holiday|Independence Day falls on 1 July in Rwanda.
+Heritage|UNESCO added Nyungwe National Park in Rwanda to the World Heritage List in 2023.
+Music|An anthem of Rwanda is “Rwanda nziza”.
+#SA
+Food|Kabsa is a local choice in Saudi Arabia. Expect spiced rice with meat.
+Capital|Riyadh is the capital of Saudi Arabia.
+Region|Saudi Arabia is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Saudi Arabia.
+Border|Saudi Arabia and Qatar meet along a land border.
+Currency|SAR is the code for the Saudi Riyal.
+Internet|.sa is the country domain for Saudi Arabia.
+Phone|For Saudi Arabia, start with +966 when calling from abroad.
+Code|The ISO country codes for Saudi Arabia are SA and SAU.
+Summit|The Factbook lists As Sarawat range as the highest point in Saudi Arabia.
+Heritage|UNESCO added At-Turaif District in ad-Dir'iyah in Saudi Arabia to the World Heritage List in 2010.
+Music|An anthem of Saudi Arabia is “Aash Al Maleek”.
+#SB
+Food|Cassava pudding is a local choice in Solomon Islands. Expect grated root baked with coconut.
+Capital|Honiara is the capital of Solomon Islands.
+Region|Solomon Islands is in Melanesia in the Natural Earth atlas.
+Language|English is one of the languages used in Solomon Islands.
+Currency|SBD is the code for the Solomon Islands Dollar.
+Internet|.sb is the country domain for Solomon Islands.
+Phone|For Solomon Islands, start with +677 when calling from abroad.
+Code|The ISO country codes for Solomon Islands are SB and SLB.
+Summit|The Factbook lists Mount Popomanaseu as the highest point in Solomon Islands.
+Holiday|Independence Day falls on 7 July in Solomon Islands.
+Heritage|UNESCO added East Rennell in Solomon Islands to the World Heritage List in 1998.
+Music|An anthem of Solomon Islands is “God Save the King”.
+#SC
+Food|Ladob is a local choice in Seychelles. Expect plantain or tubers in coconut milk.
+Capital|Victoria is the capital of Seychelles.
+Region|Seychelles is in Eastern Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Seychelles.
+Currency|SCR is the code for the Seychellois Rupee.
+Internet|.sc is the country domain for Seychelles.
+Phone|For Seychelles, start with +248 when calling from abroad.
+Code|The ISO country codes for Seychelles are SC and SYC.
+Summit|The Factbook lists Morne Seychellois as the highest point in Seychelles.
+Holiday|Constitution Day falls on 18 June in Seychelles.
+Heritage|UNESCO added Aldabra Atoll in Seychelles to the World Heritage List in 1982.
+Music|An anthem of Seychelles is “Koste Seselwa”.
+#SD
+Food|Ful medames is a local choice in Sudan. Expect slow-cooked fava beans.
+Region|Sudan is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Sudan.
+Border|Sudan and South Sudan meet along a land border.
+Currency|SDG is the code for the Sudanese Pound.
+Internet|.sd is the country domain for Sudan.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Sudan by weight in 2023.
+Phone|For Sudan, start with +249 when calling from abroad.
+Code|The ISO country codes for Sudan are SD and SDN.
+Summit|The Factbook lists Jabal Marrah as the highest point in Sudan.
+Holiday|Independence Day falls on 1 January in Sudan.
+Music|An anthem of Sudan is “Nahnu Djundulla Djundulwatan”.
+#SE
+Food|Kanelbulle is a local choice in Sweden. Expect a cinnamon bun.
+Capital|Stockholm is the capital of Sweden.
+Region|Sweden is in Northern Europe in the Natural Earth atlas.
+Language|Swedish is one of the languages used in Sweden.
+Border|Sweden and Norway meet along a land border.
+Currency|SEK is the code for the Swedish Krona.
+Internet|.se is the country domain for Sweden.
+Phone|For Sweden, start with +46 when calling from abroad.
+Code|The ISO country codes for Sweden are SE and SWE.
+Summit|The Factbook lists Kebnekaise South as the highest point in Sweden.
+Holiday|National Day falls on 6 June in Sweden.
+Music|An anthem of Sweden is “Kungssangen”.
+#SG
+Food|Kaya toast is a local choice in Singapore. Expect toast with coconut jam.
+Region|Singapore is in South-Eastern Asia in the Natural Earth atlas.
+Language|English is one of the languages used in Singapore.
+Currency|SGD is the code for the Singapore Dollar.
+Internet|.sg is the country domain for Singapore.
+Farms|The Factbook lists chicken among the top 10 farm products of Singapore by weight in 2023.
+Phone|For Singapore, start with +65 when calling from abroad.
+Code|The ISO country codes for Singapore are SG and SGP.
+Summit|The Factbook lists Bukit Timah as the highest point in Singapore.
+Holiday|National Day falls on 9 August in Singapore.
+Heritage|UNESCO added Singapore Botanic Gardens in Singapore to the World Heritage List in 2015.
+Music|An anthem of Singapore is “Majulah Singapura”.
+#SI
+Food|Potica is a local choice in Slovenia. Expect a rolled cake with filling.
+Capital|Ljubljana is the capital of Slovenia.
+Region|Slovenia is in Southern Europe in the Natural Earth atlas.
+Language|Slovenian is one of the languages used in Slovenia.
+Border|Slovenia and Hungary meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.si is the country domain for Slovenia.
+Phone|For Slovenia, start with +386 when calling from abroad.
+Code|The ISO country codes for Slovenia are SI and SVN.
+Summit|The Factbook lists Triglav as the highest point in Slovenia.
+Holiday|Independence Day/Statehood Day falls on 25 June in Slovenia.
+Music|An anthem of Slovenia is “Zdravljica”.
+#SK
+Food|Bryndzové halušky is a local choice in Slovakia. Expect dumplings with sheep cheese.
+Capital|Bratislava is the capital of Slovakia.
+Region|Slovakia is in Eastern Europe in the Natural Earth atlas.
+Language|Slovak is one of the languages used in Slovakia.
+Border|Slovakia and Poland meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.sk is the country domain for Slovakia.
+Phone|For Slovakia, start with +421 when calling from abroad.
+Code|The ISO country codes for Slovakia are SK and SVK.
+Summit|The Factbook lists Gerlachovsky Stit as the highest point in Slovakia.
+Holiday|Constitution Day falls on 1 September in Slovakia.
+Music|An anthem of Slovakia is “Nad Tatrou sa blyska”.
+#SL
+Food|Cassava leaf stew is a local choice in Sierra Leone. Expect a dish of cooked leafy greens.
+Capital|Freetown is the capital of Sierra Leone.
+Region|Sierra Leone is in Western Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Sierra Leone.
+Border|Sierra Leone and Liberia meet along a land border.
+Currency|SLE is the code for the Sierra Leonean Leone.
+Internet|.sl is the country domain for Sierra Leone.
+Phone|For Sierra Leone, start with +232 when calling from abroad.
+Code|The ISO country codes for Sierra Leone are SL and SLE.
+Summit|The Factbook lists Loma Mansa as the highest point in Sierra Leone.
+Holiday|Independence Day falls on 27 April in Sierra Leone.
+Heritage|UNESCO added Gola-Tiwai Complex in Sierra Leone to the World Heritage List in 2025.
+#SM
+Food|Torta Tre Monti is a local choice in San Marino. Expect layers of wafers and chocolate.
+Capital|City of San Marino is the capital of San Marino.
+Region|San Marino is in Southern Europe in the Natural Earth atlas.
+Language|Italian is one of the languages used in San Marino.
+Border|San Marino and Italy meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.sm is the country domain for San Marino.
+Exports|The Factbook lists other foods among the top 5 exports of San Marino by value in 2023.
+Phone|For San Marino, start with +378 when calling from abroad.
+Code|The ISO country codes for San Marino are SM and SMR.
+Summit|The Factbook lists Monte Titano as the highest point in San Marino.
+Music|An anthem of San Marino is “Inno Nazionale della Repubblica”.
+#SN
+Food|Yassa poulet is a local choice in Senegal. Expect chicken with onions and citrus.
+Capital|Dakar is the capital of Senegal.
+Region|Senegal is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Senegal.
+Border|Senegal and Guinea meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.sn is the country domain for Senegal.
+Farms|The Factbook lists rice among the top 10 farm products of Senegal by weight in 2023.
+Phone|For Senegal, start with +221 when calling from abroad.
+Code|The ISO country codes for Senegal are SN and SEN.
+Holiday|Independence Day falls on 4 April in Senegal.
+Heritage|UNESCO added Djoudj National Bird Sanctuary in Senegal to the World Heritage List in 1981.
+#SO
+Food|Canjeero is a local choice in Somalia. Expect a spongy fermented pancake.
+Capital|Mogadishu is the capital of Somalia.
+Region|Somalia is in Eastern Africa in the Natural Earth atlas.
+Border|Somalia and Ethiopia meet along a land border.
+Currency|SOS is the code for the Somali Shilling.
+Internet|.so is the country domain for Somalia.
+Farms|The Factbook lists camel milk among the top 10 farm products of Somalia by weight in 2023.
+Phone|For Somalia, start with +252 when calling from abroad.
+Code|The ISO country codes for Somalia are SO and SOM.
+Summit|The Factbook lists Mount Shimbiris as the highest point in Somalia.
+Holiday|Foundation of the Somali Republic falls on 1 July in Somalia.
+Music|An anthem of Somalia is “Qolobaa Calankeed”.
+#SR
+Food|Pom is a local choice in Suriname. Expect a baked root and chicken dish.
+Capital|Paramaribo is the capital of Suriname.
+Region|Suriname is in South America in the Natural Earth atlas.
+Language|Dutch is one of the languages used in Suriname.
+Border|Suriname and Guyana meet along a land border.
+Currency|SRD is the code for the Surinamese Dollar.
+Internet|.sr is the country domain for Suriname.
+Phone|For Suriname, start with +597 when calling from abroad.
+Code|The ISO country codes for Suriname are SR and SUR.
+Summit|The Factbook lists Juliana Top as the highest point in Suriname.
+Holiday|Independence Day falls on 25 November in Suriname.
+Heritage|UNESCO added Central Suriname Nature Reserve in Suriname to the World Heritage List in 2000.
+#SS
+Food|Kisra is a local choice in South Sudan. Expect thin fermented sorghum bread.
+Capital|Juba is the capital of South Sudan.
+Region|South Sudan is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in South Sudan.
+Border|South Sudan and DR Congo meet along a land border.
+Currency|SSP is the code for the South Sudanese Pound.
+Internet|.ss is the country domain for South Sudan.
+Farms|The Factbook lists milk among the top 10 farm products of South Sudan by weight in 2023.
+Phone|For South Sudan, start with +211 when calling from abroad.
+Code|The ISO country codes for South Sudan are SS and SSD.
+Summit|The Factbook lists Kinyeti as the highest point in South Sudan.
+Holiday|Independence Day falls on 9 July in South Sudan.
+#ST
+Food|Calulu is a local choice in São Tomé and Príncipe. Expect a stew with greens and fish.
+Region|São Tomé and Príncipe is in Middle Africa in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in São Tomé and Príncipe.
+Currency|STN is the code for the São Tomé & Príncipe Dobra.
+Internet|.st is the country domain for São Tomé and Príncipe.
+Exports|The Factbook lists crude petroleum among the top 5 exports of São Tomé and Príncipe by value in 2023.
+Phone|For São Tomé and Príncipe, start with +239 when calling from abroad.
+Code|The ISO country codes for São Tomé and Príncipe are ST and STP.
+Summit|The Factbook lists Pico de Sao Tome as the highest point in São Tomé and Príncipe.
+Holiday|Independence Day falls on 12 July in São Tomé and Príncipe.
+Farms|The Factbook lists taro among the top 10 farm products of São Tomé and Príncipe by weight in 2023.
+Music|An anthem of São Tomé and Príncipe is “Independencia total”.
+#SV
+Food|Pupusa is a local choice in El Salvador. Expect a stuffed griddle cake.
+Capital|San Salvador is the capital of El Salvador.
+Region|El Salvador is in Central America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in El Salvador.
+Border|El Salvador and Guatemala meet along a land border.
+Currency|USD is the code for the US Dollar.
+Internet|.sv is the country domain for El Salvador.
+Phone|For El Salvador, start with +503 when calling from abroad.
+Code|The ISO country codes for El Salvador are SV and SLV.
+Summit|The Factbook lists Cerro El Pital as the highest point in El Salvador.
+Holiday|Independence Day falls on 15 September in El Salvador.
+Music|An anthem of El Salvador is “Himno Nacional de El Salvador”.
+#SY
+Food|Kibbeh is a local choice in Syria. Expect bulgur and minced meat.
+Capital|Damascus is the capital of Syria.
+Region|Syria is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Syria.
+Border|Syria and Iraq meet along a land border.
+Currency|SYP is the code for the Syrian Pound.
+Internet|.sy is the country domain for Syria.
+Phone|For Syria, start with +963 when calling from abroad.
+Code|The ISO country codes for Syria are SY and SYR.
+Summit|The Factbook lists Mount Hermon as the highest point in Syria.
+Holiday|Independence Day (Evacuation Day) falls on 17 April in Syria.
+Heritage|UNESCO added Ancient City of Aleppo in Syria to the World Heritage List in 1986.
+#SZ
+Food|Sishwala is a local choice in Eswatini. Expect thick maize porridge.
+Region|Eswatini is in Southern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Eswatini.
+Border|Eswatini and South Africa meet along a land border.
+Currency|SZL is the code for the Swazi Lilangeni.
+Internet|.sz is the country domain for Eswatini.
+Farms|The Factbook lists sugarcane among the top 10 farm products of Eswatini by weight in 2023.
+Exports|The Factbook lists scented mixtures among the top 5 exports of Eswatini by value in 2023.
+Phone|For Eswatini, start with +268 when calling from abroad.
+Code|The ISO country codes for Eswatini are SZ and SWZ.
+Summit|The Factbook lists Emlembe as the highest point in Eswatini.
+Holiday|Independence Day (Somhlolo Day) falls on 6 September in Eswatini.
+#TD
+Food|Daraba is a local choice in Chad. Expect a vegetable stew with okra.
+Capital|N'Djamena is the capital of Chad.
+Region|Chad is in Middle Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Chad.
+Border|Chad and Niger meet along a land border.
+Currency|XAF is the code for the Central African CFA Franc.
+Internet|.td is the country domain for Chad.
+Phone|For Chad, start with +235 when calling from abroad.
+Code|The ISO country codes for Chad are TD and TCD.
+Summit|The Factbook lists Emi Koussi as the highest point in Chad.
+Holiday|Independence Day falls on 11 August in Chad.
+Music|An anthem of Chad is “La Tchadienne”.
+#TG
+Food|Ablo is a local choice in Togo. Expect small steamed cakes.
+Capital|Lomé is the capital of Togo.
+Region|Togo is in Western Africa in the Natural Earth atlas.
+Language|French is one of the languages used in Togo.
+Border|Togo and Benin meet along a land border.
+Currency|XOF is the code for the West African CFA Franc.
+Internet|.tg is the country domain for Togo.
+Phone|For Togo, start with +228 when calling from abroad.
+Code|The ISO country codes for Togo are TG and TGO.
+Summit|The Factbook lists Mont Agou as the highest point in Togo.
+Holiday|Independence Day falls on 27 April in Togo.
+Music|An anthem of Togo is “Salut à toi, pays de nos aieux”.
+#TH
+Food|Som tam is a local choice in Thailand. Expect a green papaya salad.
+Capital|Bangkok is the capital of Thailand.
+Region|Thailand is in South-Eastern Asia in the Natural Earth atlas.
+Language|Thai is one of the languages used in Thailand.
+Border|Thailand and Laos meet along a land border.
+Currency|THB is the code for the Thai Baht.
+Internet|.th is the country domain for Thailand.
+Phone|For Thailand, start with +66 when calling from abroad.
+Code|The ISO country codes for Thailand are TH and THA.
+Summit|The Factbook lists Doi Inthanon as the highest point in Thailand.
+Holiday|Birthday of King WACHIRALONGKON falls on 28 July in Thailand.
+Music|An anthem of Thailand is “Phleng Sanlasoen Phra Barami”.
+#TJ
+Food|Qurutob is a local choice in Tajikistan. Expect flatbread soaked in yogurt sauce.
+Capital|Dushanbe is the capital of Tajikistan.
+Region|Tajikistan is in Central Asia in the Natural Earth atlas.
+Language|Tajik is one of the languages used in Tajikistan.
+Border|Tajikistan and China meet along a land border.
+Currency|TJS is the code for the Tajikistani Somoni.
+Internet|.tj is the country domain for Tajikistan.
+Phone|For Tajikistan, start with +992 when calling from abroad.
+Code|The ISO country codes for Tajikistan are TJ and TJK.
+Summit|The Factbook lists Qullai Somoniyon as the highest point in Tajikistan.
+Holiday|Independence Day (or National Day) falls on 9 September in Tajikistan.
+Music|An anthem of Tajikistan is “Surudi milli”.
+#TL
+Food|Batar daan is a local choice in Timor-Leste. Expect corn with beans and pumpkin.
+Capital|Dili is the capital of Timor-Leste.
+Region|Timor-Leste is in South-Eastern Asia in the Natural Earth atlas.
+Language|Portuguese is one of the languages used in Timor-Leste.
+Border|Timor-Leste and Indonesia meet along a land border.
+Currency|USD is the code for the US Dollar.
+Internet|.tl is the country domain for Timor-Leste.
+Phone|For Timor-Leste, start with +670 when calling from abroad.
+Code|The ISO country codes for Timor-Leste are TL and TLS.
+Summit|The Factbook lists Foho Tatamailau as the highest point in Timor-Leste.
+Holiday|Restoration of Independence Day falls on 20 May in Timor-Leste.
+Music|An anthem of Timor-Leste is “Patria”.
+#TM
+Food|Dograma is a local choice in Turkmenistan. Expect bread and meat served with broth.
+Capital|Ashgabat is the capital of Turkmenistan.
+Region|Turkmenistan is in Central Asia in the Natural Earth atlas.
+Language|Turkmen is one of the languages used in Turkmenistan.
+Border|Turkmenistan and Afghanistan meet along a land border.
+Currency|TMT is the code for the Turkmenistani Manat.
+Internet|.tm is the country domain for Turkmenistan.
+Phone|For Turkmenistan, start with +993 when calling from abroad.
+Code|The ISO country codes for Turkmenistan are TM and TKM.
+Summit|The Factbook lists Gora Ayribaba as the highest point in Turkmenistan.
+Holiday|Independence Day falls on 27 October in Turkmenistan.
+Music|An anthem of Turkmenistan is “Garaşsyz, Bitarap Türkmenistanyň”.
+#TN
+Food|Brik is a local choice in Tunisia. Expect a crisp filled pastry.
+Capital|Tunis is the capital of Tunisia.
+Region|Tunisia is in Northern Africa in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Tunisia.
+Border|Tunisia and Algeria meet along a land border.
+Currency|TND is the code for the Tunisian Dinar.
+Internet|.tn is the country domain for Tunisia.
+Phone|For Tunisia, start with +216 when calling from abroad.
+Code|The ISO country codes for Tunisia are TN and TUN.
+Summit|The Factbook lists Jebel ech Chambi as the highest point in Tunisia.
+Holiday|Independence Day falls on 20 March in Tunisia.
+Music|An anthem of Tunisia is “Humat Al Hima”.
+#TO
+Food|Lu pulu is a local choice in Tonga. Expect taro leaves with beef and coconut.
+Capital|Nuku'alofa is the capital of Tonga.
+Region|Tonga is in Polynesia in the Natural Earth atlas.
+Language|English is one of the languages used in Tonga.
+Currency|TOP is the code for the Tongan Paʻanga.
+Internet|.to is the country domain for Tonga.
+Farms|The Factbook lists coconuts among the top 10 farm products of Tonga by weight in 2023.
+Exports|The Factbook lists refined petroleum among the top 5 exports of Tonga by value in 2023.
+Phone|For Tonga, start with +676 when calling from abroad.
+Code|The ISO country codes for Tonga are TO and TON.
+Summit|The Factbook lists Kao Volcano on Kao Island as the highest point in Tonga.
+Holiday|Official birthday of King TUPOU VI falls on 4 July in Tonga.
+#TR
+Food|Menemen is a local choice in Türkiye. Expect eggs with tomatoes and peppers.
+Capital|Ankara is the capital of Türkiye.
+Region|Türkiye is in Western Asia in the Natural Earth atlas.
+Language|Turkish is one of the languages used in Türkiye.
+Border|Türkiye and Syria meet along a land border.
+Currency|TRY is the code for the Turkish Lira.
+Internet|.tr is the country domain for Türkiye.
+Phone|For Türkiye, start with +90 when calling from abroad.
+Code|The ISO country codes for Türkiye are TR and TUR.
+Summit|The Factbook lists Mount Ararat as the highest point in Türkiye.
+Holiday|Republic Day falls on 29 October in Türkiye.
+Music|An anthem of Türkiye is “Istiklal Marsi”.
+#TT
+Food|Doubles is a local choice in Trinidad and Tobago. Expect curried chickpeas in fried bread.
+Capital|Port of Spain is the capital of Trinidad and Tobago.
+Region|Trinidad and Tobago is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Trinidad and Tobago.
+Currency|TTD is the code for the Trinidad & Tobago Dollar.
+Internet|.tt is the country domain for Trinidad and Tobago.
+Farms|The Factbook lists chicken among the top 10 farm products of Trinidad and Tobago by weight in 2023.
+Phone|For Trinidad and Tobago, start with +1868 when calling from abroad.
+Code|The ISO country codes for Trinidad and Tobago are TT and TTO.
+Summit|The Factbook lists El Cerro del Aripo as the highest point in Trinidad and Tobago.
+Holiday|Independence Day falls on 31 August in Trinidad and Tobago.
+Music|An anthem of Trinidad and Tobago is “Forged From the Love of Liberty”.
+#TV
+Food|Pulaka is a local choice in Tuvalu. Expect a swamp taro root.
+Capital|Funafuti is the capital of Tuvalu.
+Region|Tuvalu is in Polynesia in the Natural Earth atlas.
+Language|English is one of the languages used in Tuvalu.
+Currency|AUD is the code for the Australian Dollar.
+Internet|.tv is the country domain for Tuvalu.
+Farms|The Factbook lists coconuts among the top 10 farm products of Tuvalu by weight in 2023.
+Imports|The Factbook lists ships among the top 5 imports of Tuvalu by value in 2023.
+Phone|For Tuvalu, start with +688 when calling from abroad.
+Code|The ISO country codes for Tuvalu are TV and TUV.
+Holiday|Independence Day falls on 1 October in Tuvalu.
+Music|An anthem of Tuvalu is “God Save the King”.
+#TW
+Food|Gua bao is a local choice in Taiwan. Expect steamed bun folded around filling.
+Capital|Taipei is the capital of Taiwan.
+Region|Taiwan is in Eastern Asia in the Natural Earth atlas.
+Language|Chinese is one of the languages used in Taiwan.
+Currency|TWD is the code for the New Taiwan Dollar.
+Internet|.tw is the country domain for Taiwan.
+Farms|The Factbook lists rice among the top 10 farm products of Taiwan by weight in 2023.
+Phone|For Taiwan, start with +886 when calling from abroad.
+Code|The ISO country codes for Taiwan are TW and TWN.
+Summit|The Factbook lists Yu Shan as the highest point in Taiwan.
+Holiday|Republic Day (National Day) falls on 10 October in Taiwan.
+Music|An anthem of Taiwan is “Zhonghua Minguo guoge”.
+#TZ
+Food|Chipsi mayai is a local choice in Tanzania. Expect an omelette with fries.
+Capital|Dodoma is the capital of Tanzania.
+Region|Tanzania is in Eastern Africa in the Natural Earth atlas.
+Language|Swahili is one of the languages used in Tanzania.
+Border|Tanzania and Mozambique meet along a land border.
+Currency|TZS is the code for the Tanzanian Shilling.
+Internet|.tz is the country domain for Tanzania.
+Phone|For Tanzania, start with +255 when calling from abroad.
+Code|The ISO country codes for Tanzania are TZ and TZA.
+Summit|The Factbook lists Kilimanjaro as the highest point in Tanzania.
+Heritage|UNESCO added Kilimanjaro National Park in Tanzania to the World Heritage List in 1987.
+Music|An anthem of Tanzania is “Mungu ibariki Afrika”.
+#UA
+Food|Varenyky is a local choice in Ukraine. Expect filled dumplings.
+Capital|Kyiv is the capital of Ukraine.
+Region|Ukraine is in Eastern Europe in the Natural Earth atlas.
+Language|Ukrainian is one of the languages used in Ukraine.
+Border|Ukraine and Poland meet along a land border.
+Currency|UAH is the code for the Ukrainian Hryvnia.
+Internet|.ua is the country domain for Ukraine.
+Phone|For Ukraine, start with +380 when calling from abroad.
+Code|The ISO country codes for Ukraine are UA and UKR.
+Summit|The Factbook lists Hora Hoverla as the highest point in Ukraine.
+Holiday|Independence Day falls on 24 August in Ukraine.
+Music|An anthem of Ukraine is “Shche ne vmerla Ukraina”.
+#UG
+Food|Rolex is a local choice in Uganda. Expect an omelette rolled in chapati.
+Capital|Kampala is the capital of Uganda.
+Region|Uganda is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Uganda.
+Border|Uganda and Tanzania meet along a land border.
+Currency|UGX is the code for the Ugandan Shilling.
+Internet|.ug is the country domain for Uganda.
+Phone|For Uganda, start with +256 when calling from abroad.
+Code|The ISO country codes for Uganda are UG and UGA.
+Summit|The Factbook lists Margherita Peak on Mount Stanley as the highest point in Uganda.
+Holiday|Independence Day falls on 9 October in Uganda.
+Heritage|UNESCO added Bwindi Impenetrable National Park in Uganda to the World Heritage List in 1994.
+#US
+Food|Gumbo is a local choice in the United States. Expect a thick Louisiana stew.
+Capital|Washington D.C. is the capital of the United States.
+Region|United States is in Northern America in the Natural Earth atlas.
+Language|English is one of the languages used in the United States.
+Border|United States and Canada meet along a land border.
+Currency|USD is the code for the US Dollar.
+Internet|.us is the country domain for the United States.
+Phone|For the United States, start with +1 when calling from abroad.
+Code|The ISO country codes for the United States are US and USA.
+Summit|The Factbook lists Mount McKinley as the highest point in the United States.
+Holiday|Independence Day falls on 4 July in the United States.
+Music|An anthem of the United States is “The Star-Spangled Banner”.
+#UY
+Food|Chivito is a local choice in Uruguay. Expect a steak sandwich with toppings.
+Capital|Montevideo is the capital of Uruguay.
+Region|Uruguay is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Uruguay.
+Border|Uruguay and Brazil meet along a land border.
+Currency|UYU is the code for the Uruguayan Peso.
+Internet|.uy is the country domain for Uruguay.
+Phone|For Uruguay, start with +598 when calling from abroad.
+Code|The ISO country codes for Uruguay are UY and URY.
+Summit|The Factbook lists Cerro Catedral as the highest point in Uruguay.
+Holiday|Independence Day falls on 25 August in Uruguay.
+Music|An anthem of Uruguay is “Himno Nacional”.
+#UZ
+Food|Plov is a local choice in Uzbekistan. Expect rice cooked with carrots and meat.
+Capital|Tashkent is the capital of Uzbekistan.
+Region|Uzbekistan is in Central Asia in the Natural Earth atlas.
+Language|Uzbek is one of the languages used in Uzbekistan.
+Border|Uzbekistan and Turkmenistan meet along a land border.
+Currency|UZS is the code for the Uzbekistani Som.
+Internet|.uz is the country domain for Uzbekistan.
+Phone|For Uzbekistan, start with +998 when calling from abroad.
+Code|The ISO country codes for Uzbekistan are UZ and UZB.
+Summit|The Factbook lists Xazrat Sulton Tog' as the highest point in Uzbekistan.
+Holiday|Independence Day falls on 1 September in Uzbekistan.
+Heritage|UNESCO added Historic Centre of Bukhara in Uzbekistan to the World Heritage List in 1993.
+#VA
+Region|Vatican City is in Southern Europe in the Natural Earth atlas.
+Language|Italian is one of the languages used in Vatican City.
+Border|Vatican City and Italy meet along a land border.
+Currency|EUR is the code for the Euro.
+Internet|.va is the country domain for Vatican City.
+Flags|The flag is that of Italy. Its capital is Rome.
+Menu|In Italy, Arancini is fried stuffed rice balls.
+Phone|For Vatican City, start with +39 when calling from abroad.
+Code|The ISO country codes for Vatican City are VA and VAT.
+Summit|The Factbook lists Vatican Gardens as the highest point in Vatican City.
+Heritage|UNESCO added Vatican City in Vatican City to the World Heritage List in 1984.
+Peaks|The World Factbook lists Mont Blanc as the highest point in Italy.
+#VC
+Capital|Kingstown is the capital of Saint Vincent and the Grenadines.
+Region|Saint Vincent and the Grenadines is in Caribbean in the Natural Earth atlas.
+Language|English is one of the languages used in Saint Vincent and the Grenadines.
+Currency|XCD is the code for the East Caribbean Dollar.
+Internet|.vc is the country domain for Saint Vincent and the Grenadines.
+Exports|The Factbook lists ships among the top 5 exports of Saint Vincent and the Grenadines by value in 2023.
+Imports|The Factbook lists ships among the top 5 imports of Saint Vincent and the Grenadines by value in 2023.
+Phone|For Saint Vincent and the Grenadines, start with +1784 when calling from abroad.
+Code|The ISO country codes for Saint Vincent and the Grenadines are VC and VCT.
+Summit|The Factbook lists La Soufriere as the highest point in Saint Vincent and the Grenadines.
+Holiday|Independence Day falls on 27 October in Saint Vincent and the Grenadines.
+Music|An anthem of Saint Vincent and the Grenadines is “God Save the King”.
+#VE
+Food|Pabellón criollo is a local choice in Venezuela. Expect shredded beef with beans and rice.
+Capital|Caracas is the capital of Venezuela.
+Region|Venezuela is in South America in the Natural Earth atlas.
+Language|Spanish is one of the languages used in Venezuela.
+Border|Venezuela and Guyana meet along a land border.
+Currency|VES is the code for the Venezuelan Bolívar.
+Internet|.ve is the country domain for Venezuela.
+Phone|For Venezuela, start with +58 when calling from abroad.
+Code|The ISO country codes for Venezuela are VE and VEN.
+Summit|The Factbook lists Pico Bolivar as the highest point in Venezuela.
+Holiday|Independence Day falls on 5 July in Venezuela.
+Music|An anthem of Venezuela is “Gloria al bravo pueblo”.
+#VN
+Food|Bánh mì is a local choice in Vietnam. Expect a filled baguette.
+Capital|Hanoi is the capital of Vietnam.
+Region|Vietnam is in South-Eastern Asia in the Natural Earth atlas.
+Language|Vietnamese is one of the languages used in Vietnam.
+Border|Vietnam and China meet along a land border.
+Currency|VND is the code for the Vietnamese Dong.
+Internet|.vn is the country domain for Vietnam.
+Phone|For Vietnam, start with +84 when calling from abroad.
+Code|The ISO country codes for Vietnam are VN and VNM.
+Summit|The Factbook lists Fan Si Pan as the highest point in Vietnam.
+Holiday|Independence Day (National Day) falls on 2 September in Vietnam.
+Music|An anthem of Vietnam is “Tien quan ca”.
+#VU
+Food|Laplap is a local choice in Vanuatu. Expect grated starchy crops baked in leaves.
+Capital|Port Vila is the capital of Vanuatu.
+Region|Vanuatu is in Melanesia in the Natural Earth atlas.
+Currency|VUV is the code for the Vanuatu Vatu.
+Internet|.vu is the country domain for Vanuatu.
+Farms|The Factbook lists coconuts among the top 10 farm products of Vanuatu by weight in 2023.
+Phone|For Vanuatu, start with +678 when calling from abroad.
+Code|The ISO country codes for Vanuatu are VU and VUT.
+Summit|The Factbook lists Tabwemasana as the highest point in Vanuatu.
+Holiday|Independence Day falls on 30 July in Vanuatu.
+Heritage|UNESCO added Chief Roi Mata's Domain in Vanuatu to the World Heritage List in 2008.
+Music|An anthem of Vanuatu is “Yumi, Yumi, Yumi”.
+#WS
+Food|Panipopo is a local choice in Samoa. Expect sweet buns in coconut sauce.
+Capital|Apia is the capital of Samoa.
+Region|Samoa is in Polynesia in the Natural Earth atlas.
+Language|Samoan is one of the languages used in Samoa.
+Currency|WST is the code for the Samoan Tala.
+Internet|.ws is the country domain for Samoa.
+Farms|The Factbook lists coconuts among the top 10 farm products of Samoa by weight in 2023.
+Phone|For Samoa, start with +685 when calling from abroad.
+Code|The ISO country codes for Samoa are WS and WSM.
+Summit|The Factbook lists Mount Silisili as the highest point in Samoa.
+Holiday|Independence Day Celebration falls on 1 June in Samoa.
+Music|An anthem of Samoa is “O le Fu'a o le Sa'olotoga o Samoa”.
+#XK
+Food|Flija is a local choice in Kosovo. Expect layers of batter and cream.
+Capital|Pristina is the capital of Kosovo.
+Region|Kosovo is in Southern Europe in the Natural Earth atlas.
+Language|Albanian is one of the languages used in Kosovo.
+City|Prizren is in Kosovo.
+Currency|EUR is the code for the Euro.
+Exports|The Factbook lists mattress materials among the top 5 exports of Kosovo by value in 2021.
+Imports|The Factbook lists refined petroleum among the top 6 imports of Kosovo by value in 2021.
+Phone|For Kosovo, start with +383 when calling from abroad.
+Summit|The Factbook lists Gjeravica/Deravica as the highest point in Kosovo.
+Holiday|Independence Day falls on 17 February in Kosovo.
+Music|An anthem of Kosovo is “Europe”.
+#YE
+Food|Saltah is a local choice in Yemen. Expect a stew topped with fenugreek foam.
+Region|Yemen is in Western Asia in the Natural Earth atlas.
+Language|Arabic is one of the languages used in Yemen.
+Border|Yemen and Saudi Arabia meet along a land border.
+Currency|YER is the code for the Yemeni Rial.
+Internet|.ye is the country domain for Yemen.
+Phone|For Yemen, start with +967 when calling from abroad.
+Code|The ISO country codes for Yemen are YE and YEM.
+Summit|The Factbook lists Jabal an Nabi Shu'ayb as the highest point in Yemen.
+Holiday|Unification Day falls on 22 May in Yemen.
+Heritage|UNESCO added Historic Town of Zabid in Yemen to the World Heritage List in 1993.
+Music|An anthem of Yemen is “Al-qumhuriyatu l-muttahida”.
+#ZA
+Food|Bunny chow is a local choice in South Africa. Expect curry served inside a loaf.
+Region|South Africa is in Southern Africa in the Natural Earth atlas.
+Language|Afrikaans is one of the languages used in South Africa.
+Border|South Africa and Zimbabwe meet along a land border.
+Currency|ZAR is the code for the South African Rand.
+Internet|.za is the country domain for South Africa.
+Phone|For South Africa, start with +27 when calling from abroad.
+Code|The ISO country codes for South Africa are ZA and ZAF.
+Summit|The Factbook lists Ntheledi as the highest point in South Africa.
+Holiday|Freedom Day falls on 27 April in South Africa.
+Heritage|UNESCO added Barberton Makhonjwa Mountains in South Africa to the World Heritage List in 2018.
+Music|An anthem of South Africa is “National Anthem of South Africa”.
+#ZM
+Food|Nshima is a local choice in Zambia. Expect stiff maize porridge.
+Capital|Lusaka is the capital of Zambia.
+Region|Zambia is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Zambia.
+Border|Zambia and Zimbabwe meet along a land border.
+Currency|ZMW is the code for the Zambian Kwacha.
+Internet|.zm is the country domain for Zambia.
+Phone|For Zambia, start with +260 when calling from abroad.
+Code|The ISO country codes for Zambia are ZM and ZMB.
+Summit|The Factbook lists Mafinga Central as the highest point in Zambia.
+Holiday|Independence Day falls on 24 October in Zambia.
+Music|An anthem of Zambia is “Lumbanyeni Zambia”.
+#ZW
+Food|Sadza is a local choice in Zimbabwe. Expect thick maize meal porridge.
+Capital|Harare is the capital of Zimbabwe.
+Region|Zimbabwe is in Eastern Africa in the Natural Earth atlas.
+Language|English is one of the languages used in Zimbabwe.
+Border|Zimbabwe and South Africa meet along a land border.
+Currency|ZWG is the code for the Zimbabwean Gold.
+Internet|.zw is the country domain for Zimbabwe.
+Phone|For Zimbabwe, start with +263 when calling from abroad.
+Code|The ISO country codes for Zimbabwe are ZW and ZWE.
+Summit|The Factbook lists Inyangani as the highest point in Zimbabwe.
+Holiday|Independence Day falls on 18 April in Zimbabwe.
+Music|An anthem of Zimbabwe is “Kalibusiswe Ilizwe leZimbabwe”.

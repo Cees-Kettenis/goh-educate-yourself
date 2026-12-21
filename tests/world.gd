@@ -1,0 +1,48 @@
+extends SceneTree
+const Race = preload("res://game/race.gd")
+const World = preload("res://game/world.gd")
+const Destinations = preload("res://game/destinations.gd")
+
+
+func _initialize():
+	run.call_deferred()
+
+
+func run():
+	seed(721)
+	var world = World.new()
+	root.add_child(world)
+	var routes = {}
+	var coasts = {}
+	var min_sea = 10
+	for i in Race.COUNTRIES.size():
+		var d = Destinations.all[i]
+		assert(i in Destinations.matches(d.regions[0], d.name))
+		assert(i in Destinations.matches("All", d.code))
+		var game = Race.new()
+		game.add(1)
+		game.s.country = i
+		game.s.length = 70
+		game.start()
+		world.menu(i)
+		world.board(game.s)
+		assert(world.spots.size() == 71)
+		assert(world.scenery.houses_built <= 720)
+		assert(is_equal_approx(world.unit * world.map_root.scale.x, World.TILE_SIZE))
+		var coast_key = hash(world.atlas.coasts)
+		var route_key = hash(world.atlas.route.get_baked_points())
+		assert(not coasts.has(coast_key) and not routes.has(route_key))
+		coasts[coast_key] = true
+		routes[route_key] = true
+		var seen = {}
+		for child in world.scenery.get_children():
+			if child.name.begins_with("Coast_"):
+				assert(not seen.has(child.name))
+				seen[child.name] = true
+		min_sea = mini(min_sea, seen.size())
+		assert(seen.size() <= 10)
+		if i % 10 == 0:
+			print(d.name, " checked")
+		await process_frame
+	print(routes.size(), " distinct routes and coastlines. Minimum coastal scenes ", min_sea)
+	quit()

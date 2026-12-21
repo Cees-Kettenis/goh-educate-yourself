@@ -1,0 +1,197 @@
+MY|Nasi lemak|Rice cooked in coconut milk
+JP|Onigiri|A shaped rice ball
+AU|Lamington|Sponge cake coated in coconut
+NL|Stroopwafel|Two thin waffles with syrup
+AF|Kabuli palaw|Rice with carrots and raisins
+AL|Tavë kosi|Lamb baked with yogurt
+DZ|Chakhchoukha|Torn flatbread with stew
+AD|Trinxat|Mashed potato and cabbage
+AO|Muamba de galinha|Chicken with palm oil
+AG|Fungee|Cornmeal cooked with okra
+AR|Choripán|Grilled sausage in bread
+AM|Lavash|A thin flatbread
+AT|Sachertorte|Chocolate cake with apricot jam
+AZ|Qutab|A folded stuffed flatbread
+BS|Conch fritters|Fried bites of shellfish
+BH|Balaleet|Sweet vermicelli with egg
+BD|Bhapa pitha|Steamed rice cakes
+BB|Cou-cou|Cornmeal cooked with okra
+BY|Draniki|Grated potato pancakes
+BE|Speculoos|Spiced biscuits
+BZ|Fry jacks|Puffy fried dough
+BJ|Amiwo|Cornmeal cooked with tomato
+BT|Ema datshi|Chillies with cheese
+BO|Salteña|A juicy baked pastry
+BA|Ćevapi|Small grilled minced meat rolls
+BW|Seswaa|Slow-cooked pounded meat
+BR|Pão de queijo|Cheese bread made with tapioca
+BN|Ambuyat|Sticky sago starch
+BG|Banitsa|A layered pastry with cheese
+BF|Riz gras|Rice cooked in tomato broth
+BI|Ibitoke|Cooking bananas
+CV|Cachupa|A slow-cooked corn and bean stew
+KH|Fish amok|Fish steamed in coconut curry
+CM|Ndolé|Bitter leaves cooked with peanuts
+CA|Poutine|Fries with gravy and cheese curds
+CF|Kanda|Meatballs with pumpkin seeds
+TD|Daraba|A vegetable stew with okra
+CL|Pastel de choclo|A savoury pie topped with corn
+CN|Xiaolongbao|Steamed soup dumplings
+CO|Bandeja paisa|A platter with beans and rice
+KM|Langouste à la vanille|Lobster with vanilla
+CR|Gallo pinto|Rice mixed with beans
+HR|Peka|Food cooked under a covered bell
+CU|Ropa vieja|Shredded beef in tomato sauce
+CY|Halloumi|A firm cheese that grills well
+CZ|Bramboráky|Garlicky potato pancakes
+CD|Pondu|A stew of cassava leaves
+DK|Smørrebrød|An open-faced sandwich
+DJ|Skoudehkaris|Spiced rice with meat
+DM|Callaloo soup|A soup of leafy greens
+DO|Mangú|Mashed green plantains
+EC|Llapingachos|Stuffed potato patties
+EG|Koshari|Rice, lentils and pasta
+SV|Pupusa|A stuffed griddle cake
+GQ|Pepesup|A spicy soup
+ER|Zigni|A spicy meat stew
+EE|Verivorst|Blood sausage
+SZ|Sishwala|Thick maize porridge
+ET|Injera|A spongy sour flatbread
+FJ|Kokoda|Fish cured in citrus with coconut
+FI|Karjalanpiirakka|A rye pastry often filled with rice
+FR|Ratatouille|Stewed summer vegetables
+GA|Poulet nyembwe|Chicken in palm nut sauce
+GM|Domoda|A peanut stew
+GE|Khachapuri|Cheese-filled bread
+DE|Currywurst|Sausage with spiced tomato sauce
+GH|Kelewele|Fried spiced plantain
+GR|Spanakopita|Spinach pie in filo pastry
+GD|Oil down|Breadfruit cooked in coconut milk
+GT|Pepián|A stew thickened with ground seeds
+GN|Mafé|A groundnut sauce
+GW|Caldo de mancarra|A stew with peanuts
+GY|Pepperpot|A meat stew with cassareep
+HT|Soup joumou|A squash soup
+HN|Baleada|A flour tortilla with beans
+HU|Lángos|Fried flatbread
+IS|Skyr|A thick cultured dairy food
+IN|Masala dosa|A crisp crepe with spiced potatoes
+ID|Gado-gado|Vegetables with peanut sauce
+IR|Tahdig|The crisp bottom layer of rice
+IQ|Masgouf|Fish grilled beside a fire
+IE|Boxty|A potato pancake
+IL|Sabich|Pita with aubergine and egg
+IT|Arancini|Fried stuffed rice balls
+CI|Attiéké|Fermented cassava granules
+JM|Ackee and saltfish|Fruit cooked with salted cod
+JO|Mansaf|Lamb in a dried yogurt sauce
+KZ|Beshbarmak|Boiled meat over flat noodles
+KE|Ugali|Stiff maize porridge
+KI|Palusami|Taro leaves with coconut cream
+XK|Flija|Layers of batter and cream
+KW|Machboos|Spiced rice with meat or fish
+KG|Boorsok|Small pieces of fried dough
+LA|Larb|A minced meat salad with herbs
+LV|Sklandrausis|A carrot and potato tart
+LB|Tabbouleh|A parsley salad with bulgur
+LS|Papa|Thick maize porridge
+LR|Palm butter soup|A soup made from palm fruit
+LY|Bazin|A dome of cooked barley dough
+LI|Käsknöpfle|Small dumplings with cheese
+LT|Cepelinai|Stuffed potato dumplings
+LU|Gromperekichelcher|Crisp potato fritters
+MG|Romazava|A stew with leafy greens
+MW|Nsima|Stiff maize porridge
+MV|Mas huni|Tuna mixed with coconut
+ML|Tigadèguèna|A peanut sauce
+MT|Pastizzi|Flaky savoury pastries
+MH|Chukuchuk|Rice balls rolled in coconut
+MR|Thieboudienne|Fish with rice and vegetables
+MU|Dholl puri|Flatbread filled with split peas
+MX|Chilaquiles|Tortilla pieces in salsa
+FM|Breadfruit chips|Thin slices of a starchy fruit
+MD|Mămăligă|A yellow cornmeal porridge
+MC|Barbagiuan|A fried pastry with greens
+MN|Buuz|Steamed meat dumplings
+ME|Kačamak|A thick porridge often with potato
+MA|Harira|Tomato soup with pulses
+MZ|Matapa|Cassava leaves with peanuts
+MM|Mohinga|Rice noodles in fish broth
+NA|Kapana|Grilled strips of meat
+NR|Coconut fish|Fish coated in coconut
+NP|Momo|Filled dumplings
+NZ|Hāngī|Food cooked in an earth oven
+NI|Nacatamal|Corn dough cooked in a leaf
+NE|Dambou|Steamed grain with leafy greens
+NG|Akara|Fried bean fritters
+KP|Pyongyang naengmyeon|Cold noodles in broth
+MK|Tavče gravče|Baked beans in a clay dish
+NO|Fårikål|Mutton and cabbage stew
+OM|Shuwa|Slow-roasted spiced meat
+PK|Nihari|Slow-cooked meat stew
+PW|Taro chips|Crisp slices of a root crop
+PS|Musakhan|Sumac chicken with onions on bread
+PA|Sancocho de gallina|Chicken soup with root vegetables
+PG|Mumu|Food cooked with hot stones
+PY|Sopa paraguaya|A savoury corn bread
+PE|Causa limeña|Layers of seasoned mashed potato
+PH|Halo-halo|Shaved ice with sweet toppings
+PL|Pierogi|Filled dumplings
+PT|Pastel de nata|A small custard tart
+QA|Harees|Wheat cooked with meat
+CG|Saka-saka|Cassava leaves cooked as greens
+RO|Sarmale|Stuffed leaves
+RU|Blini|Thin pancakes
+RW|Isombe|Pounded cassava leaves
+KN|Goat water|A rich meat stew
+LC|Green fig and saltfish|Green bananas and salted fish
+VC|Roasted breadfruit|A starchy fruit cooked over heat
+WS|Panipopo|Sweet buns in coconut sauce
+SM|Torta Tre Monti|Layers of wafers and chocolate
+SA|Kabsa|Spiced rice with meat
+SN|Yassa poulet|Chicken with onions and citrus
+RS|Gibanica|A cheese and filo pie
+SC|Ladob|Plantain or tubers in coconut milk
+SL|Cassava leaf stew|A dish of cooked leafy greens
+SG|Kaya toast|Toast with coconut jam
+SK|Bryndzové halušky|Dumplings with sheep cheese
+SI|Potica|A rolled cake with filling
+SB|Cassava pudding|Grated root baked with coconut
+SO|Canjeero|A spongy fermented pancake
+ZA|Bunny chow|Curry served inside a loaf
+KR|Bibimbap|Rice mixed with assorted toppings
+SS|Kisra|Thin fermented sorghum bread
+ES|Gazpacho|A chilled vegetable soup
+LK|Kottu roti|Chopped flatbread stir-fried
+SD|Ful medames|Slow-cooked fava beans
+SR|Pom|A baked root and chicken dish
+SE|Kanelbulle|A cinnamon bun
+CH|Raclette|Melted cheese often with potatoes
+SY|Kibbeh|Bulgur and minced meat
+ST|Calulu|A stew with greens and fish
+TW|Gua bao|Steamed bun folded around filling
+TJ|Qurutob|Flatbread soaked in yogurt sauce
+TZ|Chipsi mayai|An omelette with fries
+TH|Som tam|A green papaya salad
+TL|Batar daan|Corn with beans and pumpkin
+TG|Ablo|Small steamed cakes
+TO|Lu pulu|Taro leaves with beef and coconut
+TT|Doubles|Curried chickpeas in fried bread
+TN|Brik|A crisp filled pastry
+TM|Dograma|Bread and meat served with broth
+TV|Pulaka|A swamp taro root
+TR|Menemen|Eggs with tomatoes and peppers
+UG|Rolex|An omelette rolled in chapati
+UA|Varenyky|Filled dumplings
+AE|Luqaimat|Sweet fried dough balls
+GB|Yorkshire pudding|A puffed baked batter
+US|Gumbo|A thick Louisiana stew
+UY|Chivito|A steak sandwich with toppings
+UZ|Plov|Rice cooked with carrots and meat
+VU|Laplap|Grated starchy crops baked in leaves
+VA|Cacio e pepe|Pasta with cheese and black pepper
+VE|Pabellón criollo|Shredded beef with beans and rice
+VN|Bánh mì|A filled baguette
+YE|Saltah|A stew topped with fenugreek foam
+ZM|Nshima|Stiff maize porridge
+ZW|Sadza|Thick maize meal porridge

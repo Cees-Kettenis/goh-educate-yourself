@@ -1,0 +1,156 @@
+#Street food|000111121122
+Nasi lemak|Coconut rice|Sambal and anchovies
+Satay|Grilled meat skewers|Peanut dipping sauce
+Roti canai|Flaky flatbread|Dough spun in the air
+Penang asam laksa|Sour fish noodle soup|Tamarind and mackerel
+Char kway teow|Wok-fried flat noodles|Cockles and bean sprouts
+Nasi kerabu|Blue rice with herbs|Butterfly pea flowers
+Bak kut teh|Herbal pork rib broth|Clay pot and garlic
+Apam balik|Folded sweet pancake|Crushed peanuts and corn
+Otak-otak|Spiced fish paste parcel|Grilled leaf wrapping
+Ketupat|Compressed rice parcels|Woven palm cases
+Nasi kandar|Rice with mixed curries|Penang's carrying poles
+Lemang|Glutinous rice in a tube|Bamboo over a fire
+#Sweet treats|000112212122
+Cendol|Green jelly dessert|Icy palm sugar syrup
+Teh tarik|Pulled milk tea|Foam from pouring
+Kaya|Coconut egg jam|Butter and toast
+Ais kacang|Shaved ice mound|Red beans and syrups
+Onde-onde|Chewy pandan balls|Liquid palm sugar centre
+Dodol|Sticky brown confection|Hours of stirring
+Kuih lapis|Striped steamed cake|Peelable layers
+Pisang goreng|Battered fruit fritters|Deep-fried bananas
+Bubur cha cha|Sweet coconut soup|Yam and sweet potato
+Sirap bandung|Pink milk drink|Rose syrup
+Tau fu fah|Silky bean curd pudding|Soft set soy milk
+Kuih ketayap|Rolled green crepe|Grated coconut filling
+#Fruit market|000000101000
+Durian|Spiky fruit with a strong smell|Creamy yellow lobes
+Rambutan|Hairy red fruit|Soft flexible spines
+Mangosteen|Purple fruit with white segments|Thick violet rind
+Star fruit|Ridged yellow fruit|Five-pointed slices
+Dragon fruit|Pink cactus fruit|Tiny black speckled seeds
+Jackfruit|Giant knobbly fruit|Sticky yellow bulbs
+Coconut|Palm fruit with a hard shell|Water inside a nut
+Pineapple|Tropical fruit with a crown|Diamond-patterned skin
+Pomelo|Very large citrus fruit|Thick spongy pith
+Papaya|Orange fruit with a hollow middle|Cavity of black seeds
+Banana|Curved fruit in bunches|Peel in long strips
+Watermelon|Striped melon|Juicy red wedges
+#Wildlife|001101121112
+Orangutan|Red-haired great ape|Sleeping nests in trees
+Malayan tapir|Black and white forest mammal|Short flexible trunk
+Proboscis monkey|Bornean long-nosed primate|Large hanging nose
+Rhinoceros hornbill|Large bird with a curved casque|Sarawak's state bird
+Malayan tiger|Striped big cat|National coat of arms
+Sun bear|Small tropical bear|Pale crescent on chest
+Pangolin|Armoured ant eater|Overlapping scales
+Asian elephant|Giant with a trunk|Smaller ears than African cousins
+Green turtle|Marine reptile with flippers|Seagrass grazing
+Flying fox|Large fruit bat|Roosting upside down
+Slow loris|Wide-eyed nocturnal primate|Venomous bite
+Rafflesia|Giant parasitic bloom|Smell of rotting meat
+#Traditions|012111212221
+Batik|Patterned cloth|Wax resist dyeing
+Songket|Luxurious woven textile|Gold or silver threads
+Wau bulan|Moon-shaped kite|Kelantan's skies
+Congkak|Counting board game|Seeds in two rows of pits
+Gasing|Spinning toy|Cord wound around wood
+Wayang kulit|Shadow puppet theatre|Leather figures and a screen
+Dikir barat|Group singing tradition|Seated rhythmic clapping
+Silat|Traditional martial art|Self-defence performances
+Kompang|Hand-held frame drum|Wedding processions
+Sape|Plucked Bornean lute|Carved wooden body and strings
+Keris|Traditional dagger|Distinctive sculpted hilt
+Baju kurung|Loose two-piece outfit|Loose tunic and long skirt
+#Celebrations|000011110000
+Hari Raya Aidilfitri|End of the fasting month|Open houses after Ramadan
+Deepavali|Festival of Lights|Kolam floor patterns
+Thaipusam|Devotion to Murugan|Kavadi at Batu Caves
+Chinese New Year|Lunar new year festivities|Red ang pow packets
+Mid-Autumn Festival|Full moon celebration|Mooncakes and lanterns
+Kaamatan|Sabah harvest celebration|Unduk Ngadau pageant
+Gawai Dayak|Sarawak harvest celebration|Dayak longhouse festivities
+Wesak|Celebration of the Buddha|Buddhist temple processions
+Hari Merdeka|Malaya's independence day|31 August
+Malaysia Day|Formation of the federation in 1963|16 September
+Christmas|Celebration of Jesus' birth|25 December
+Hari Raya Aidiladha|Festival of sacrifice|Hajj season
+#On the road|112211012111
+Penang|George Town street art|Kek Lok Si Temple
+Kedah|Rice bowl of Malaysia|Alor Setar
+Perlis|Smallest state|Kangar
+Perak|Ipoh white coffee|Kellie's Castle
+Selangor|Batu Caves|Shah Alam
+Pahang|Cameron Highlands tea|Kuantan
+Johor|Southern causeway to Singapore|Legoland Malaysia
+Melaka|Red Stadthuys|Jonker Street
+Terengganu|Redang Island|Crystal Mosque
+Kelantan|Kota Bharu markets|Siti Khadijah Market
+Sarawak|Land of the Hornbills|Kuching waterfront
+Sabah|Land Below the Wind|Mount Kinabalu
+#City sights|001111121222
+Petronas Twin Towers|Paired silver skyscrapers|Double-decker skybridge
+KL Tower|Tall communications tower|Bukit Nanas
+Merdeka Square|Historic flag-raising field|Royal Selangor Club opposite
+Central Market KL|Arts and crafts market|Blue Art Deco facade
+Petaling Street|Chinatown shopping street|Green canopy in Chinatown
+Bukit Bintang|Shopping and nightlife district|Pavilion KL
+Batu Caves|Limestone temple caves|Colourful staircase
+KLCC Park|City park below twin skyscrapers|Lake Symphony fountains
+National Mosque|Modern mosque in KL|Folded umbrella roof
+Thean Hou Temple|Hilltop Chinese temple|Goddess of the sea
+Perdana Botanical Gardens|Historic KL lake gardens|Formerly Lake Gardens
+National Monument|Bronze memorial to fallen heroes|Group of soldiers with a flag
+#Island hopping|001112222212
+Langkawi|Kedah island archipelago|Curved Sky Bridge
+Penang Island|Island of George Town|Penang Hill funicular
+Tioman|Pahang diving island|Tekek village
+Sipadan|Oceanic dive island off Sabah|Barracuda Point
+Pangkor|Island off Lumut|Dutch fort near Teluk Gedung
+Labuan|Federal island off Borneo|Offshore financial centre
+Redang|Island of the film Summer Holiday|Pasir Panjang in a marine park
+Perhentian Islands|Besar and Kecil holiday islands|Boats from Kuala Besut
+Tunku Abdul Rahman Park|Islands by Kota Kinabalu|Manukan and Sapi
+Pulau Ketam|Island with stilt houses near Port Klang|Fishing village reached by ferry from Port Klang
+Peninsular Malaysia|Western part of Malaysia|Land border with Thailand
+Malaysian Borneo|Eastern part of Malaysia|Land border with Brunei
+#Sport|000100111222
+Badminton|Shuttlecock rallies|Lee Chong Wei
+Squash|Racket game against walls|Nicol David
+Track cycling|Racing in a velodrome|Azizulhasni Awang
+Diving|Springboard or platform|Pandelela Rinong
+Football|Goals and penalties on grass|Harimau Malaya
+Sepak takraw|Kick volleyball|Woven ball over a net
+Field hockey|Curved sticks on turf|Speedy Tigers
+Tenpin bowling|Rolling for strikes|Shalin Zulkifli
+Motorsport|Engines on a racing circuit|Sepang Grand Prix
+Archery|Arrows at a target|Khairul Anuar Mohamad
+Swimming|Pool lanes and strokes|Welson Sim
+Golf|Clubs and putting greens|Gavin Green
+#Popular culture|001111000220
+P. Ramlee|Classic Malay actor and singer|Bujang Lapok
+Michelle Yeoh|Oscar winner from Ipoh|Everything Everywhere All at Once
+Yasmin Ahmad|Filmmaker known for festive ads|Director of Sepet
+Lat|Cartoonist of village life|The Kampung Boy
+Jimmy Choo|Luxury shoe designer|Heels on the red carpet
+Siti Nurhaliza|Pop vocalist from Pahang|Singer of Cindai
+Upin and Ipin|Animated twin brothers|Yellow and blue shirts
+BoBoiBoy|Animated elemental superhero|Power to split into elements
+Ejen Ali|Animated young secret agent|MATA spy agency
+The Garden of Evening Mists|Novel by Tan Twan Eng|Japanese garden in the highlands
+Gopal|Food-transforming cartoon hero|Turns objects into food
+AirAsia|Low-cost airline|Now Everyone Can Fly
+#National life|000122001111
+Ringgit|National currency|Hundred sen
+Jalur Gemilang|Name of the national flag|Fourteen stripes
+Negaraku|National anthem|Melody from Perak
+Bunga raya|National flower|Red hibiscus
+Rukun Negara|National principles|Five guiding beliefs
+Dewan Rakyat|Lower house of Parliament|Elected representatives
+Dewan Negara|Upper house of Parliament|Senators
+Putrajaya|Federal administrative centre|Pink Putra Mosque
+Kuala Lumpur|National capital|Gombak and Klang rivers meet
+Proton|Malaysian car maker behind Saga|Wira and Satria
+Perodua|Car maker behind Myvi|Kancil and Axia
+Touch 'n Go|Stored-value payment card|Toll booth readers

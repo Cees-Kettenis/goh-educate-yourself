@@ -1,0 +1,28 @@
+#Malaysia
+landmark|Which city has this pair of skyscrapers?|Kuala Lumpur|Johor Bahru|George Town|Kuching|The Petronas Twin Towers stand beside KLCC Park.
+3|Which animal on Malaysia's coat of arms is this?|Tiger|Leopard|Lion|Cheetah|Two tigers support the shield on Malaysia's coat of arms.
+5|Which forest animal has this short trunk and white saddle?|Tapir|Sun bear|Wild boar|Pangolin|The Malayan tapir has a pale band across its back.
+6|On which island could you see this ape in the wild in Malaysia?|Borneo|Penang|Langkawi|Tioman|Borneo and Sumatra are home to wild orangutans.
+7|Which Malaysian state is nicknamed after this bird?|Sarawak|Pahang|Johor|Kedah|Sarawak is the Land of the Hornbills.
+market|A row of these stalls opens after dark. What is the Malay term for a night market?|Pasar malam|Pasar pagi|Kedai buku|Balai raya|Malam means night, while pagi means morning.
+#Japan
+landmark|Which Japanese volcano is shown here?|Mount Fuji|Mount Aso|Mount Unzen|Mount Sakurajima|Fuji is Japan's highest peak.
+gate|Which religion uses gates like this to mark sacred space?|Shinto|Sikhism|Islam|Christianity|A torii marks the entrance to sacred ground at a Shinto shrine.
+pagoda|What is this tiered tower called?|Pagoda|Torii|Ryokan|Dojo|Pagodas in Japan are associated with Buddhist temples.
+house|What are the red decorations hanging by this entrance?|Lanterns|Carp streamers|Wind chimes|Folding fans|Red paper lanterns often hang outside Japanese pubs.
+landmark|Which island would you visit to see this mountain?|Honshu|Shikoku|Hokkaido|Kyushu|Mount Fuji lies on Honshu, between Shizuoka and Yamanashi.
+gate|Which Kyoto shrine is famous for long paths lined with these gates?|Fushimi Inari|Meiji Jingu|Itsukushima|Ise Jingu|Thousands of torii line the paths up Mount Inari.
+#Australia
+landmark|Which Australian city has this waterfront venue?|Sydney|Perth|Brisbane|Melbourne|Sydney Opera House looks out over Sydney Harbour.
+landmark|Which activity is this building best known for?|Live performances|Cricket matches|Parliamentary debates|Horse racing|Sydney Opera House hosts theatre, music and dance.
+kangaroo|Which flightless bird shares the Australian coat of arms with this animal?|Emu|Ostrich|Cassowary|Kiwi|A red kangaroo and an emu support the Australian shield.
+kangaroo|What do Australians call a baby of this animal?|Joey|Calf|Cub|Kit|A young kangaroo is a joey. It spends its early months in the pouch.
+canyon|Which mineral compounds give much of the Red Centre this rusty colour?|Iron oxides|Quartz crystals|Salt crystals|Calcium carbonate|Oxidised iron gives many desert soils their reddish colour.
+landmark|Which country was the architect of this building from?|Denmark|Sweden|France|Italy|Danish architect Jørn Utzon won the design competition.
+#Netherlands
+landmark|What traditionally powered this Dutch machine?|Wind|Steam|Coal|Tides|Wind turns the sails, which drive machinery inside.
+tulips|Which spring flower is planted in colourful Dutch fields like these?|Tulip|Sunflower|Daisy|Orchid|Dutch growers plant tulip bulbs in long rows.
+house|These narrow gabled houses typically face what in Amsterdam?|Canals|Rice terraces|Vineyards|Sea cliffs|Tall, narrow homes line the historic canal belt.
+landmark|What was a key job of mills like these at Kinderdijk?|Pumping water|Smelting iron|Sorting mail|Cutting marble|The mills moved water out of low-lying polders.
+tulips|Which century saw a Dutch speculative frenzy over these bulbs?|17th century|14th century|19th century|20th century|Tulip prices collapsed in 1637.
+house|What is the Dutch name for a house on a canal?|Grachtenpand|Boerderij|Vuurtoren|Gemeentehuis|A gracht is a canal, and a pand is a building.

@@ -1,0 +1,737 @@
+#Technology
+0Keyboard|Which device has a space bar and an Enter key?|The space bar normally inserts a blank character.
+0Mouse|Which handheld computer device lets you point and double-click?|Early examples rolled on a ball instead of using an optical sensor.
+0Microphone|What captures your voice on a video call?|It converts sound waves into electrical signals.
+0Printer|You need a paper copy of a digital ticket. Which device helps?|Inkjet models spray tiny droplets onto the page.
+0Scanner|What turns a paper photograph into a digital file using light?|A flatbed model reads the image beneath a glass plate.
+0Webcam|What captures your face during a video meeting?|The name refers to sending video over the web.
+0Projector|Which device throws a large image onto a classroom wall?|A lens focuses the image onto a surface.
+0Headphones|Which device lets you listen privately with both ears?|Each ear can receive a separate stereo channel.
+1Router|What directs packets between your home network and the internet?|It chooses where to forward traffic between networks.
+1RAM|Which working memory normally loses its contents when a computer loses power?|Active applications keep temporary data there.
+1GPU|Which computer component specialises in rendering graphics in parallel?|Many small calculations can run at once.
+1SSD|Which type of computer drive stores files in flash memory without spinning disks?|The initials stand for solid-state drive.
+2Accelerometer|What sensor can tell a phone which way is down when held still?|It measures acceleration along one or more axes.
+2LiDAR|What technology measures distance using pulses of laser light?|Timing reflections can produce a 3D map.
+2Stylus|What is the pen-like input tool used with a graphics tablet?|Many models report pressure as well as position.
+3Plotter|Which drawing machine traditionally moved pens across paper to produce technical plans?|Engineers used these machines to draw precise lines.
+3Oscilloscope|Which instrument displays changes in voltage as a trace over time?|Time usually runs along the horizontal axis.
+3Thermistor|Which electronic component changes resistance to sense temperature?|The name combines thermal and resistor.
+#Online
+0Email|Where do you use a subject line, Bcc and an attachment?|Bcc hides a recipient's address from other recipients.
+0Browser|What kind of application opens websites in tabs?|Firefox and Safari are examples.
+0Search engine|What kind of service indexes web pages and ranks results for a query?|Its index helps it find relevant pages quickly.
+0Emoji|What do we call small pictographs like a smiling face in a text message?|The Japanese name combines picture and character.
+0Podcast|What is an on-demand audio series you can subscribe to?|New episodes can arrive automatically in a listening app.
+0Hashtag|What do you make by putting a # immediately before a topic on social media?|It groups posts about the same subject.
+0QR code|Which square pattern can a phone scan to open a restaurant menu?|The initials stand for Quick Response.
+0Hyperlink|What is clickable text that takes you to another page called?|A link can also point to a specific place on the same page.
+1Cookie|What small piece of data can a website ask a browser to store for future visits?|It can help remember a preference such as language.
+1Cache|What keeps local copies of recently used content to speed up loading?|A saved copy can avoid fetching the same file again.
+1URL|Which abbreviation means the address of a web resource?|It stands for Uniform Resource Locator.
+1HTML|Which language uses tags to mark up headings and paragraphs on a web page?|It describes the structure of the document.
+1CSS|Which language defines styles such as web page colours and spacing?|The initials mean Cascading Style Sheets.
+2DNS|Which naming system looks up an internet address for a domain name?|A resolver requests records for the name.
+2RSS|Which feed format lets a reader collect updates from blogs in one place?|Publishers provide a structured list of recent posts.
+2Latency|What term describes the delay before a network response arrives?|Players often notice it as lag.
+2Bandwidth|What describes how much data a connection can carry per second?|It is often measured in megabits per second.
+3WebSocket|Which protocol keeps a two-way connection open between a web page and a server?|Either end can send a message without a new page request.
+3Unicode|Which standard assigns a code point to characters across writing systems?|It covers scripts from Arabic to Thai as well as symbols.
+#Inventions
+0Telephone|What was Alexander Graham Bell demonstrating when he called for Mr Watson in 1876?|The device transmitted intelligible speech electrically.
+0Light bulb|What did Edison and Swan develop practical incandescent versions of?|A hot filament produces the light.
+0Aeroplane|What did the Wright brothers fly at Kitty Hawk in 1903?|The first powered flight lasted about twelve seconds.
+0Bicycle|What two-wheeled vehicle had an enormous front wheel in its penny-farthing form?|The pedals drove the front wheel directly.
+0Telescope|What instrument let Galileo see four moons orbiting Jupiter?|He reported the discovery in 1610.
+0Microscope|What instrument did Robert Hooke use to study the tiny compartments in cork?|He called the compartments cells.
+0Compass|What navigation tool has a needle that aligns with Earth's magnetic field?|It points roughly towards magnetic north.
+0Zipper|Which fastener closes by sliding two rows of teeth together?|A slider guides the teeth into place.
+1Phonograph|What invention let Edison record sound on a foil-covered cylinder?|Speech could be played back by following a groove.
+1Stethoscope|What did René Laennec invent to listen to sounds inside the chest?|His first design used a single tube.
+1Printing press|Which machine made it possible to produce many identical pages using movable type?|Individual letters could be reused for the next page.
+1Barometer|Which weather instrument did Torricelli make with a column of mercury?|It measures atmospheric pressure.
+1Battery|What was Alessandro Volta's stack of metal discs an early example of?|His voltaic pile supplied a steady electric current.
+2Jacquard loom|Which textile machine used punched cards to control woven patterns?|The cards specified which threads to lift.
+2Sextant|What lets a sailor measure the angle between the horizon and a star?|The scale traditionally spans a sixth of a circle.
+2Pendulum clock|Which timekeeper did Christiaan Huygens develop using a swinging weight?|The regular swing controls the advance of the gears.
+2Cotton gin|Which machine separated seeds from fibres in textile production?|Its name uses a shortened form of engine.
+3Linotype|Which machine cast an entire line of printing type in hot metal?|Newspaper printers used it to set text rapidly.
+3Antikythera mechanism|Which ancient geared device recovered from a shipwreck modelled astronomical cycles?|Its bronze gears could track eclipse cycles.
+#Scientists
+0Albert Einstein|Who published the theory of special relativity in 1905?|His work connected the measurements of space and time.
+0Isaac Newton|Which scientist described gravity and three laws of motion in the Principia?|The book appeared in 1687.
+0Charles Darwin|Who wrote On the Origin of Species?|The book explains evolution by natural selection.
+0Marie Curie|Who shared the discovery of radium with her husband Pierre?|She won Nobel Prizes in physics and chemistry.
+0Stephen Hawking|Who wrote A Brief History of Time while studying black holes?|He predicted that black holes can emit radiation.
+1Ada Lovelace|Who published an algorithm for Babbage's proposed Analytical Engine in 1843?|Her notes described how to calculate Bernoulli numbers.
+1Alan Turing|Who proposed the imitation game as a test of machine intelligence?|He described the idea in a 1950 paper.
+1Louis Pasteur|Which chemist developed a heat treatment to reduce spoilage in wine?|The process now bears his name.
+1Gregor Mendel|Who used pea plants to work out patterns of inheritance?|He tracked traits such as seed shape and colour.
+1Nikola Tesla|Which inventor developed a rotating magnetic field motor for alternating current?|His induction motor helped make AC power useful.
+1Jane Goodall|Who observed wild chimpanzees making tools at Gombe?|She saw them adapt twigs to fish for termites.
+2Rosalind Franklin|Whose team produced Photo 51, a key X-ray image of DNA?|Raymond Gosling made the image under her supervision.
+2Carl Linnaeus|Who established the two-part scientific naming system for species?|A scientific name pairs a genus with a specific epithet.
+2Dmitri Mendeleev|Who left gaps for undiscovered elements in an influential 1869 table?|Some of his predictions matched elements found later.
+2Katherine Johnson|Who checked the orbital calculations for John Glenn's 1962 spaceflight?|Glenn asked for a human check of the computer's figures.
+2Michael Faraday|Who demonstrated electromagnetic induction using coils and a ring in 1831?|A changing magnetic field can produce a current.
+3Emmy Noether|Whose theorem connects continuous symmetries to conservation laws?|Time symmetry is connected to conservation of energy.
+3Chien-Shiung Wu|Who led the cobalt-60 experiment that challenged mirror symmetry in weak interactions?|The experiment showed that parity could be violated.
+3Ibn al-Haytham|Which medieval scholar wrote the Book of Optics?|He argued that light enters the eye from observed objects.
+3Srinivasa Ramanujan|Which mathematician sent a famous letter of formulas to G. H. Hardy in 1913?|The correspondence led to a collaboration in Cambridge.
+#Space
+0Mars|Which planet is nicknamed the Red Planet?|Iron oxides colour its dusty surface.
+0Saturn|Which planet is famous for a wide, bright system of icy rings?|The rings contain countless separate particles.
+0Jupiter|Which planet has a giant storm called the Great Red Spot?|The storm is wider than Earth.
+0Mercury|Which planet completes an orbit of the Sun in just 88 Earth days?|It follows the innermost planetary orbit.
+0Venus|Which planet has the hottest average surface in our solar system?|A dense carbon dioxide atmosphere traps heat.
+0Earth|On which planet would you find the Mariana Trench?|It lies beneath the western Pacific Ocean.
+0Moon|Which body did Apollo 11 land on in 1969?|The landing site was in the Sea of Tranquility.
+0Sun|What star supplies almost all the energy for Earth's weather?|Uneven heating drives winds and ocean currents.
+1Neptune|Which planet was discovered in 1846 after its position was predicted mathematically?|Astronomers followed predictions based on another planet's orbit.
+1Uranus|Which planet spins almost on its side with a tilt of about 98 degrees?|Each pole faces the Sun for years at a time.
+1Pluto|Which former ninth planet was reclassified as a dwarf planet in 2006?|It shares its orbital neighbourhood with other icy bodies.
+1Titan|Which moon of Saturn has lakes of liquid methane and ethane?|Its dense atmosphere is mostly nitrogen.
+2Europa|Which icy moon of Jupiter is named for a Phoenician princess in Greek myth?|Evidence points to an ocean beneath its surface.
+2Io|Which moon of Jupiter is the most volcanically active world in our solar system?|Tidal forces heat its interior.
+2Ganymede|Which is the largest moon in our solar system?|This moon of Jupiter is even wider than Mercury.
+2Ceres|Which dwarf planet lies in the asteroid belt between Mars and Jupiter?|It was discovered on the first day of 1801.
+3Triton|Which large moon orbits Neptune in the opposite direction to the planet's rotation?|Its backwards orbit suggests it was captured.
+3Enceladus|Which small moon of Saturn sprays water from fractures called tiger stripes?|Cassini flew through its icy plumes.
+3Charon|Which moon is so large relative to Pluto that their common centre lies outside Pluto?|James Christy discovered this companion in 1978.
+#Night sky
+0Milky Way|What is the name of our home galaxy?|Our solar system lies in one of its spiral features.
+0Constellation|What is a named pattern of stars such as Orion called?|Its stars can be very different distances from Earth.
+0Shooting star|What is the everyday name for a streak of light from a meteor?|A small object entering the atmosphere produces the streak.
+0Solar eclipse|What do you see when the Moon passes directly between you and the Sun?|The Moon's shadow falls on part of Earth.
+0Full moon|What phase shows the entire sunlit face of Earth's natural satellite?|It occurs when the satellite is opposite the Sun in our sky.
+1Light-year|Which astronomical unit measures the distance light travels in one year?|It is about 9.46 trillion kilometres.
+1Black hole|What object has an event horizon beyond which even light cannot escape?|The boundary marks the point of no return.
+1Comet|Which icy visitor can grow a tail when it approaches the Sun?|Gas and dust escape as its ice warms.
+1Supernova|What is the explosive death of a massive star called?|The explosion can briefly outshine a galaxy.
+1Polaris|Which star currently lies close to the north celestial pole?|Northern travellers have used it to find north.
+2Andromeda|Which large spiral galaxy is also called M31?|It is about 2.5 million light-years away.
+2Pulsar|What rapidly rotating stellar remnant sends regular flashes past Earth?|Its beams sweep across space like a lighthouse.
+2Nebula|What is a vast interstellar cloud of gas and dust called?|Some are nurseries where new stars form.
+2Red giant|Which stage will the Sun enter as it expands after exhausting its core hydrogen?|Its outer layers will cool as they spread out.
+3Oort cloud|What proposed distant shell of icy bodies supplies long-period comets?|It may extend much farther than the Kuiper belt.
+3Quasar|What extremely luminous galactic nucleus is powered by matter falling towards a huge black hole?|Its name comes from quasi-stellar radio source.
+#The body
+0Heart|Which organ pumps blood around your body?|Its four chambers keep blood moving through two linked circuits.
+0Lungs|Which organs exchange oxygen and carbon dioxide in tiny air sacs?|The air sacs are called alveoli.
+0Brain|Which organ inside your skull coordinates thought and movement?|Networks of nerve cells process information.
+0Skin|What is the largest organ of the human body by surface area?|It forms a protective barrier around the body.
+0Tongue|Which muscular organ helps move food around the mouth and form words?|Its surface also carries many taste buds.
+0Iris|What is the coloured ring around the pupil called?|Its muscles adjust how much light enters the eye.
+0Ribs|Which curved bones form a protective cage around the chest?|Most people have twelve pairs.
+0Kneecap|What is the everyday name for the patella?|This bone sits in front of the knee joint.
+0Spine|What column of bones protects the spinal cord?|Its individual bones are vertebrae.
+1Kidneys|Which paired organs filter blood and produce urine?|Tiny filtering units are called nephrons.
+1Liver|Which organ makes bile and stores energy as glycogen?|Bile helps the body digest fats.
+1Pancreas|Which gland behind the stomach produces insulin?|Small clusters of cells release hormones into the blood.
+1Femur|What is the longest bone in the human body?|It runs from the hip to the knee.
+1Diaphragm|Which dome-shaped muscle moves down as you breathe in?|This increases the space inside your chest.
+1Retina|Which layer at the back of the eye contains rods and cones?|These cells respond to light.
+2Cochlea|Which spiral-shaped part of the inner ear converts vibrations into nerve signals?|Its name comes from the Greek word for a snail.
+2Thyroid|Which butterfly-shaped gland lies at the front of the neck?|Its hormones help regulate metabolism.
+2Clavicle|What is the anatomical name for the collarbone?|It links the breastbone to the shoulder blade.
+2Spleen|Which organ near the stomach removes many old red blood cells?|It also plays a role in the immune system.
+3Stapes|Which tiny bone in the ear is shaped like a stirrup?|It is the smallest bone in the human body.
+3Corpus callosum|Which band of nerve fibres connects the two cerebral hemispheres?|It allows signals to pass between the two sides.
+3Hyoid|Which U-shaped bone in the neck has no direct joint with another bone?|Muscles and ligaments hold it in place.
+#Chemistry
+0Oxygen|Which gas from the air do humans use in aerobic respiration?|It makes up about a fifth of dry air.
+0Hydrogen|Which is the lightest chemical element?|Its simplest atom has just one proton and one electron.
+0Helium|Which non-flammable gas makes party balloons float?|It is much less dense than air.
+0Gold|Which yellow precious metal has the chemical symbol Au?|The symbol comes from the Latin word aurum.
+0Iron|Which metal is the main ingredient of steel?|Carbon changes its hardness and strength.
+0Carbon|Diamond and graphite are different forms of which element?|The atoms are arranged differently in each material.
+0Copper|Which reddish metal is widely used to carry current in household wiring?|It conducts electricity and can be drawn into thin wires.
+0Aluminium|What lightweight metal is widely used for drinks cans and kitchen foil?|A thin oxide layer protects the surface.
+1Nitrogen|Which gas makes up about 78 percent of Earth's dry atmosphere?|Its molecules normally contain two atoms.
+1Sodium|Which metal combines with chlorine to make ordinary table salt?|Its chemical symbol is Na.
+1Silver|Which element with the symbol Ag has the highest electrical conductivity of any metal?|Its Latin name is argentum.
+1Silicon|Which element forms the basis of most computer chips?|It is a semiconductor whose electrical properties can be controlled.
+1Calcium|Which element gives its name to the carbonate in limestone and chalk?|The same compound occurs in many seashells.
+1Neon|Which noble gas gives classic illuminated signs a red-orange glow?|Electric current excites the gas in a sealed tube.
+2Tungsten|Which element has the symbol W and an exceptionally high melting point?|The symbol comes from the name wolfram.
+2Potassium|Which element uses the symbol K, from the Latinised name kalium?|Its ions help nerve cells send signals.
+2Lithium|Which metal has atomic number three and is used in many rechargeable cells?|It is the lightest metal.
+2Zinc|Which metal coats steel in the process called galvanising?|The coating helps protect steel against corrosion.
+3Gallium|Which metal, atomic number 31, can melt in a warm hand?|Its melting point is just below 30 degrees Celsius.
+3Bismuth|Which element with atomic number 83 forms colourful stair-step crystals?|A thin oxide coating produces the colours.
+3Argon|Which noble gas is the third most abundant gas in dry air?|It accounts for just under one percent.
+#Physics
+0Gravity|What force keeps your feet on the ground?|Masses attract each other.
+0Friction|What force helps your shoes grip a dry floor?|It resists sliding between surfaces.
+0Reflection|What makes you see your face in a mirror?|Light bounces back from the smooth surface.
+0Magnetism|What makes two like poles push apart?|Opposite poles attract each other.
+0Evaporation|What makes a puddle disappear on a warm dry day?|Molecules escape from the liquid surface into the air.
+0Condensation|What forms water droplets on the outside of a cold glass?|Water vapour in the surrounding air cools into liquid.
+0Freezing|What change of state happens when liquid water becomes ice?|The molecules form a solid structure.
+1Refraction|Why does a straw look bent where it enters water?|Light changes direction as it crosses between materials.
+1Inertia|What tendency keeps a passenger moving forward when a bus stops suddenly?|An object keeps its motion unless a force changes it.
+1Buoyancy|What upward force keeps a ship afloat?|The water pushes up with the weight of the displaced water.
+1Conduction|How does heat travel along a solid metal spoon in hot soup?|Energy passes through the material without bulk movement.
+1Convection|Which process transfers heat as warm fluid rises and cooler fluid sinks?|Moving fluid carries energy with it.
+2Doppler effect|Why does an ambulance siren sound lower after it passes you?|Relative motion changes the frequency you hear.
+2Sublimation|What is the direct change from solid to gas called?|Dry ice changes this way at normal atmospheric pressure.
+2Diffraction|What is the spreading of waves as they pass through a narrow opening called?|The effect is strongest when the opening is close to a wavelength wide.
+2Resonance|What happens when a repeated push matches a swing's natural rhythm?|Energy builds up and the swing goes higher.
+3Capillary action|What draws water up the narrow gaps in a paper towel?|Attraction to the fibres helps liquid climb against gravity.
+3Piezoelectricity|What allows a quartz crystal to generate a voltage when squeezed?|Pressure shifts electric charges in the crystal.
+#Wildlife
+0Cheetah|Which land animal is the fastest sprinter?|Its flexible spine helps it take long strides.
+0Elephant|Which land mammal uses a trunk to lift food and draw up water?|The trunk combines the nose and upper lip.
+0Giraffe|Which living animal is the tallest?|Its long neck still has just seven neck vertebrae.
+0Giant panda|Which black-and-white bear feeds mainly on bamboo?|A modified wrist bone helps it grip stems.
+0Kangaroo|Which large marsupial uses a powerful tail for balance while hopping?|The tail also acts as a fifth limb at slow speeds.
+0Zebra|Which African relative of the horse has a unique pattern of black and white stripes?|Individuals can be identified by their stripe patterns.
+0Sloth|Which slow-moving mammal spends much of its life hanging upside down in trees?|Curved claws help it hang with little effort.
+0Bat|What is the only kind of mammal capable of sustained powered flight?|Skin stretched over elongated fingers forms its wings.
+0Camel|Which desert animal stores fat in one or two humps?|The fat is an energy reserve.
+0Skunk|Which small striped mammal sprays a strong-smelling liquid in defence?|Scent glands under the tail produce the spray.
+1Platypus|Which egg-laying mammal has a bill like a duck's?|Its bill detects tiny electrical signals from prey.
+1Pangolin|Which mammal rolls up behind an armour of overlapping scales?|Its scales are made of keratin, like fingernails.
+1Capybara|Which is the largest living rodent?|This South American animal is a strong swimmer.
+1Orangutan|Which shaggy red ape builds sleeping nests high in rainforest trees?|It spends much of its life in trees.
+1Aardvark|Which nocturnal African burrower has a name meaning earth pig in Afrikaans?|It feeds mainly on ants and termites.
+1Hippopotamus|Which large African mammal has a Greek name meaning river horse?|Its eyes and nostrils sit high on its head.
+2Narwhal|Which Arctic whale grows a long spiralling tusk from a tooth?|The tusk usually grows from the left upper jaw of a male.
+2Wombat|Which burrowing marsupial is known for cube-shaped droppings?|Different parts of its intestine stretch by different amounts.
+2Meerkat|Which member of the mongoose family posts sentries in the Kalahari?|A lookout calls to warn the group of danger.
+2Fennec fox|Which small Saharan canid has enormous ears that help shed heat?|The ears also help locate prey under sand.
+3Saiga|Which steppe antelope has an enlarged nose that filters dust?|The nasal passages also warm cold winter air.
+3Aye-aye|Which nocturnal lemur taps branches and extracts grubs with a long middle finger?|It listens for hollow spaces beneath the bark.
+#Birds
+0Penguin|Which flightless bird swims with wings shaped like flippers?|Its dense feathers help keep water away from its skin.
+0Ostrich|Which living bird lays the largest eggs?|It is also the tallest living bird.
+0Flamingo|Which long-legged bird gets its pink colour from pigments in its food?|Carotenoids come from algae and small aquatic animals.
+0Hummingbird|Which tiny nectar drinker can fly backwards under its own power?|Its wings rotate during the stroke to maintain lift.
+0Peacock|Which male bird fans out a colourful train covered in eyespots?|The display feathers grow above its true tail.
+0Woodpecker|Which bird drums on tree trunks with its beak to mark territory?|A hollow branch can amplify the sound.
+0Pelican|Which waterbird scoops fish into a large pouch beneath its bill?|Water drains away before the bird swallows.
+0Kiwi|Which flightless bird has nostrils near the tip of its long bill?|It probes the soil for small prey.
+1Kingfisher|Which brightly coloured bird often dives from a perch to catch small fish in streams?|Its straight bill helps it seize prey.
+1Albatross|Which ocean traveller includes the species with the longest wingspan of any living bird?|The wandering species can span over three metres.
+1Cuckoo|Which bird gives its name to a clock and often lays eggs in other birds' nests?|The common species is a brood parasite.
+1Peregrine falcon|Which bird reaches extraordinary speeds in a hunting dive called a stoop?|It folds its wings close to reduce drag.
+1Toucan|Which rainforest bird uses its enormous colourful bill to release body heat?|Changing blood flow lets the bill act as a radiator.
+2Arctic tern|Which seabird makes a pole-to-pole migration each year?|It experiences summer in both hemispheres.
+2Lyrebird|Which songbird mimics other birds and has a tail resembling a stringed instrument?|Males use their elaborate songs in courtship.
+2Kākāpō|Which heavy, nocturnal parrot cannot fly?|Males produce low booming calls during breeding season.
+3Hoatzin|Which South American leaf-eating bird has chicks with claws on their wings?|The young use the claws to climb back into branches.
+3Shoebill|Which African wetland bird has a huge bill shaped like a wooden clog?|It can stand motionless while waiting for lungfish.
+#Sea life
+0Blue whale|What is the largest animal known to have lived on Earth?|It feeds mostly on tiny krill.
+0Octopus|Which soft-bodied sea animal has eight arms lined with suckers?|It also has three hearts.
+0Seahorse|In which fish does the male carry the developing young in a pouch?|The female transfers eggs into the male's pouch.
+0Dolphin|Which marine mammal is famous for riding the bow waves of boats and using clicks to hunt?|Echoes help it locate objects underwater.
+0Sea turtle|Which marine reptile returns to a beach to lay eggs in sand?|Hatchlings usually make their way to the sea at night.
+0Starfish|Which sea creature often has five arms and hundreds of tube feet?|A water-powered system moves its feet.
+0Jellyfish|Which drifting animal has a bell-shaped body and stinging tentacles?|It has a network of nerves without a central brain.
+0Clownfish|Which orange fish with white bands lives among a sea anemone's tentacles?|A protective mucus layer helps it avoid stings.
+1Whale shark|Which spotted filter feeder is the largest living fish?|It strains plankton and small prey from seawater.
+1Manta ray|Which fish uses wide triangular fins to glide and horn-like lobes to guide food?|It filters tiny organisms from the water.
+1Sea otter|Which marine mammal rests on its back and uses stones to crack shells?|Its dense fur helps it stay warm.
+1Pufferfish|Which fish can inflate its body by swallowing water when threatened?|Inflation makes it harder for predators to swallow.
+1Hermit crab|Which crustacean moves into empty snail shells as it grows?|The borrowed shell protects a soft abdomen.
+2Anglerfish|Which deep-sea predator is famous for a glowing lure above its mouth?|In many species bacteria produce the light.
+2Mantis shrimp|Which crustacean can strike so fast it creates collapsing bubbles in water?|Some species use club-like limbs to break shells.
+2Nautilus|Which relative of the squid lives inside a chambered spiral shell?|Gas and liquid in the chambers regulate buoyancy.
+3Coelacanth|Which fish was thought extinct until a living example was found off South Africa in 1938?|Its paired fins sit on fleshy lobes.
+3Horseshoe crab|Which helmet-shaped marine animal has blue blood and is closer to spiders than to true crabs?|Copper in its oxygen-carrying protein gives the blue colour.
+#Plants
+0Cactus|What desert plant usually stores water in thick stems protected by spines?|In most species the spines are modified leaves.
+0Sunflower|Which tall garden plant has a large yellow head full of edible seeds?|The head consists of many tiny flowers.
+0Bamboo|Which giant grass is used to make scaffolding and chopsticks?|Its stems have joints called nodes.
+0Maple|Which tree supplies sap for a sweet syrup often poured on pancakes?|Boiling concentrates the sugars in the sap.
+0Oak|Which tree grows from an acorn?|Each acorn is a nut with a small cup at its base.
+0Coconut palm|Which tropical tree produces a large fruit with a fibrous husk and drinkable liquid?|Its fruit can float across seawater.
+0Venus flytrap|Which carnivorous plant snaps two hinged lobes shut around insects?|Sensitive hairs trigger the trap.
+0Dandelion|Which yellow lawn flower forms a white puffball you can blow apart?|Each tiny parachute carries a fruit on the wind.
+1Mangrove|Which coastal trees can grow in salty tidal mud and often have exposed roots?|Their roots shelter young fish.
+1Baobab|Which African tree stores water in a huge swollen trunk and looks upside down when bare?|Its thick trunk helps it survive dry seasons.
+1Lavender|Which purple flower shares its name with a pale violet colour and scents linen sachets?|Fragrant oils are concentrated in the flowers.
+1Papyrus|Which tall wetland plant was cut into strips to make ancient writing sheets?|Strips of the inner stem were pressed together.
+1Cork oak|Which Mediterranean tree is stripped of bark to make traditional wine stoppers?|New bark grows back after harvesting.
+2Pitcher plant|Which carnivorous plant traps insects in fluid-filled leaves with slippery rims?|Prey slips into a pool of digestive fluid.
+2Rafflesia|Which parasitic plant produces the world's largest single flower?|It draws nutrients from a host vine.
+2Ginkgo|Which tree has fan-shaped leaves and just one surviving species in its genus?|Fossils show relatives with similar leaves millions of years ago.
+3Welwitschia|Which Namib Desert plant grows just two main leaves throughout its long life?|The leaves can split into many ribbons.
+3Banyan|Which fig tree sends down aerial roots that form extra supporting trunks?|A single tree can spread over a very large area.
+#Weather
+0Rainbow|What coloured arc appears when sunlight passes through raindrops?|Water droplets separate sunlight into its colours.
+0Lightning|What bright electrical flash is followed by thunder?|Light travels much faster than sound.
+0Tornado|What violently rotating column of air connects a storm cloud to the ground?|A visible funnel may form inside the spinning air.
+0Fog|What do we call a cloud of tiny droplets at ground level?|It reduces how far you can see.
+0Hail|What falls as balls of ice from strong thunderstorms?|Rising air keeps the ice aloft as it grows.
+0Drought|What is a long period with much less rain than usual called?|Water supplies can shrink as dry conditions persist.
+0Blizzard|What is a storm with strong winds and severely reduced visibility in snow called?|Blowing snow can obscure the view even after snowfall ends.
+0Dew|What are the tiny drops that form on cool grass overnight called?|Moisture in the air condenses on the cool surface.
+1Monsoon|What seasonal change in wind direction brings summer rains to much of South Asia?|Land and sea heat at different rates.
+1Typhoon|What is a strong tropical cyclone in the northwestern Pacific called?|Similar storms in the Atlantic are called hurricanes.
+1Aurora|What is the scientific name for the northern or southern lights?|Charged particles excite gases high in the atmosphere.
+1Mirage|What optical effect makes a hot dry road look wet in the distance?|Layers of air bend light from the sky.
+2El Niño|What climate pattern features unusually warm surface waters in the central and eastern tropical Pacific?|It can shift rainfall patterns far from the Pacific.
+2Jet stream|What narrow band of strong winds high in the atmosphere can speed up flights?|Pilots can take advantage of these high-altitude winds.
+2Rain shadow|What dry area forms downwind of a mountain range?|Rising air loses moisture on the other side of the mountains.
+3Virga|What is precipitation called when it evaporates before reaching the ground?|It appears as streaks hanging beneath clouds.
+3Katabatic wind|What is a downhill flow of cold dense air under gravity called?|It can be especially strong near the edge of an ice sheet.
+#Earth science
+0Volcano|What landform erupts lava and ash from a vent?|Molten rock below the surface is called magma.
+0Earthquake|What results when rocks suddenly slip along a fault and shake the ground?|Released energy travels as seismic waves.
+0Glacier|What slowly moving mass of ice forms from layers of compacted snow?|Its weight causes the ice to deform and flow.
+0Tsunami|What series of large sea waves can follow a sudden movement of the seabed?|The waves grow taller in shallow coastal water.
+0Fossil|What do we call a preserved trace or remain of ancient life in rock?|Even a footprint can be preserved this way.
+0Delta|What landform builds up when a river drops sediment at its mouth?|The river often divides into smaller channels.
+0Geyser|What kind of hot spring periodically shoots water and steam into the air?|Pressure builds in an underground water system.
+0Canyon|What deep valley with steep walls can a river carve over millions of years?|Flowing water carries away pieces of rock.
+1Stalactite|What mineral formation hangs down from a cave ceiling?|Dripping water leaves small deposits behind.
+1Atoll|What is a ring-shaped coral reef surrounding a lagoon called?|One can form around a sinking volcanic island.
+1Fjord|What is a deep coastal inlet carved by a glacier called?|Seawater floods the valley as ice retreats.
+1Magma chamber|Where can molten rock accumulate beneath a volcano?|It can feed eruptions through fractures in the rock.
+1Continental shelf|What submerged edge of a continent slopes gently into the sea?|It ends where the seafloor begins a steeper descent.
+2Caldera|What large basin forms when the top of a volcano collapses after an eruption?|A lake may fill the depression.
+2Permafrost|What ground stays at or below zero degrees Celsius for at least two consecutive years?|Its surface layer may thaw each summer.
+2Moraine|What ridge of debris is deposited by a glacier?|The material can range from fine sediment to boulders.
+3Karst|What landscape of sinkholes and caves forms as water dissolves limestone?|Streams in these landscapes often flow underground.
+3Oxbow lake|What crescent-shaped body of water forms when a river cuts off a bend?|Sediment eventually seals the old channel at both ends.
+#World events
+0Industrial Revolution|What transformation shifted production from hand tools towards mechanised factories?|Steam power and textile machinery helped drive the change.
+0World War I|Which conflict began weeks after the assassination of Archduke Franz Ferdinand?|The armistice on the Western Front came in November 1918.
+0World War II|Which global conflict in Europe began with Germany's invasion of Poland in 1939?|Fighting ended in Europe in May 1945.
+0Cold War|What name describes the decades of rivalry between the US and the Soviet Union after 1945?|The rivalry included arms and space races.
+0Fall of the Berlin Wall|Which 1989 event became a symbol of the end of the Cold War in Europe?|Germany reunified the following year.
+0Great Depression|What worldwide economic slump followed the Wall Street crash of 1929?|Unemployment climbed sharply in many countries.
+0Renaissance|What European cultural revival is associated with Leonardo and Michelangelo?|The name means rebirth.
+1Cuban Missile Crisis|Which 1962 confrontation centred on Soviet weapons in the Caribbean?|The standoff lasted thirteen days in October.
+1Reformation|Which religious movement is closely associated with Martin Luther's 95 theses?|It led to the development of Protestant churches.
+1Arab Spring|What name was given to the wave of protests that began in Tunisia in late 2010?|Demonstrations spread to several countries in 2011.
+1Black Death|What name is given to the plague pandemic that devastated Europe in the 1300s?|It spread along routes linking Asia, Africa and Europe.
+2Suez Crisis|Which 1956 international crisis disrupted shipping between the Mediterranean and the Red Sea?|Britain, France and Israel intervened militarily.
+#Explorers
+0Neil Armstrong|Who took the first human step onto the lunar surface?|Buzz Aldrin followed him down the ladder.
+0Yuri Gagarin|Who became the first human to travel into space?|His single orbit took about 108 minutes.
+0Marco Polo|Which Venetian traveller described a long stay at the court of Kublai Khan?|His account circulated in Europe around 1300.
+0Christopher Columbus|Who crossed the Atlantic in 1492 on a voyage sponsored by the Spanish monarchs?|The expedition reached islands in the Caribbean.
+0Amelia Earhart|Who was the first woman to fly solo across the Atlantic?|She landed in Northern Ireland in 1932.
+1Roald Amundsen|Who led the first expedition to reach the South Pole?|His Norwegian team arrived in December 1911.
+1Valentina Tereshkova|Who became the first woman in space in 1963?|She flew aboard Vostok 6.
+1Zheng He|Which Ming admiral led seven major voyages across the Indian Ocean?|His fleets reached the east coast of Africa.
+1Vasco da Gama|Who led the Portuguese voyage that reached Calicut by sea in 1498?|The expedition sailed around southern Africa.
+1Ibn Battuta|Which Moroccan traveller described decades of journeys in the Rihla?|He left Tangier in 1325 on pilgrimage.
+2Ernest Shackleton|Whose Antarctic expedition lost the ship Endurance to pack ice?|All members of the stranded ship's crew survived.
+2James Cook|Who commanded HMS Endeavour on its voyage to observe the transit of Venus in Tahiti?|The transit took place in 1769.
+2Ferdinand Magellan|Who led the first expedition to sail around the world but died before the voyage was completed?|Juan Sebastián Elcano completed the voyage.
+2Junko Tabei|Who became the first woman to reach the summit of Everest?|She reached the summit in 1975.
+3Alexei Leonov|Who stepped outside Voskhod 2 for the first spacewalk?|He spent about twelve minutes outside the spacecraft.
+3Jeanne Baret|Which botanist's assistant is recognised as the first woman to circumnavigate the globe?|She joined Bougainville's expedition disguised as a man.
+#Landscapes
+0Sahara|What is the largest hot desert in the world?|It stretches across northern Africa.
+0Himalayas|Which mountain range includes Everest and Lhotse?|Lhotse is connected to Everest by the South Col.
+0Andes|What mountain chain runs along the western edge of South America?|The chain follows the edge of the South American tectonic plate.
+0Alps|Which European mountain range includes the Matterhorn?|The peak straddles the Swiss and Italian border.
+0Antarctica|Which continent contains the South Pole?|Its ice sheet holds most of Earth's fresh water.
+0Gobi|Which desert stretches across southern Mongolia and northern China?|Large parts are rocky plains.
+0Rocky Mountains|Which mountain system stretches from western Canada to New Mexico?|It includes a long section of the Continental Divide.
+1Pyrenees|Which mountains form a natural barrier between Spain and France?|Andorra lies high in this range.
+2Atlas Mountains|Which mountains stretch across Morocco, Algeria and Tunisia?|Toubkal is the highest summit.
+2Great Rift Valley|Which system of deep valleys runs through East Africa?|Tectonic plates are slowly pulling apart there.
+2Patagonia|Which region spans southern Argentina and Chile east and west of the Andes?|It includes glaciers, grasslands and rugged coasts.
+3Tibetan Plateau|Which high region is sometimes called the Third Pole for its vast stores of ice?|Several of Asia's major rivers rise in this region.
+#On the water
+0Pacific Ocean|What is the world’s largest ocean?|It stretches from the Americas to Asia and Australia.
+0Atlantic Ocean|Which ocean would you cross sailing directly from Lisbon to New York?|A long volcanic ridge lies beneath it.
+0Indian Ocean|Which ocean lies between Africa and Australia, south of Asia?|Monsoon winds shaped its historic sailing routes.
+0Arctic Ocean|Which ocean contains the North Pole?|Sea ice covers much of its surface in winter.
+0Mediterranean Sea|What sea lies south of Sicily and north of Libya?|It connects to the Atlantic near Gibraltar.
+0Red Sea|Which sea separates northeast Africa from the Arabian Peninsula?|Its northern end connects to the Suez Canal.
+0Dead Sea|Which salty lake between Jordan and the West Bank is famous for making swimmers float?|Dissolved salts make its water unusually dense.
+0Caribbean Sea|Which sea lies between Jamaica and the northern coast of South America?|It borders the eastern coast of Central America.
+1Caspian Sea|What is the world's largest inland body of water by area?|Despite its name it has no natural outlet to an ocean.
+1Lake Baikal|Which freshwater lake is the deepest in the world?|It holds an enormous volume of liquid fresh water.
+1Lake Victoria|Which is Africa's largest lake by surface area?|It borders Kenya, Tanzania and Uganda.
+1Baltic Sea|Which sea would you cross sailing from Stockholm to Tallinn?|Its waters are a mixture of salt and fresh water.
+1Black Sea|Which sea lies directly south of Ukraine and north of Türkiye?|The Bosporus links it to the Sea of Marmara.
+2Lake Titicaca|Which high Andean lake is shared by Peru and Bolivia?|The Uros people build floating islands from reeds there.
+2Lake Superior|Which of North America's Great Lakes has the largest surface area?|It is the westernmost of the five Great Lakes.
+2Adriatic Sea|Which sea lies between Italy and Croatia?|Venice sits near its northern end.
+2Arabian Sea|Which sea lies west of India and south of Pakistan?|It is part of the northern Indian Ocean.
+3Lake Tanganyika|Which African lake is the world's second deepest?|Its elongated basin follows a branch of the East African Rift.
+3Weddell Sea|In which Antarctic sea was Shackleton's Endurance trapped by ice?|The wreck was located there in 2022.
+#Art
+0Leonardo da Vinci|Who painted the Mona Lisa?|Its sitter is generally identified as Lisa Gherardini.
+0Vincent van Gogh|Who painted The Starry Night while living in Saint-Rémy?|The night sky dominates the landscape in swirling strokes.
+0Pablo Picasso|Who painted Guernica in response to the bombing of a Basque town?|The large canvas uses black, white and grey.
+0Salvador Dalí|Which artist painted the melting clocks in The Persistence of Memory?|The small canvas belongs to the Surrealist movement.
+0Claude Monet|Which painter repeatedly painted water lilies in his garden at Giverny?|He designed the pond that became the subject of the series.
+0Frida Kahlo|Which painter made self-portraits featuring her distinctive joined eyebrows?|Her home in Mexico City was known as the Blue House.
+0Banksy|Which anonymous street artist made Girl with Balloon?|A version partially shredded itself after an auction.
+0Andy Warhol|Who turned Campbell's soup cans into a series of Pop Art paintings?|The 1962 series consisted of 32 canvases.
+1Edvard Munch|Which Norwegian artist created The Scream?|Several painted and pastel versions exist.
+1Johannes Vermeer|Who painted Girl with a Pearl Earring?|The work is a study of a character in exotic dress.
+1Hokusai|Who created the woodblock print The Great Wave off Kanagawa?|It belongs to a series of views of Mount Fuji.
+1Gustav Klimt|Who used gold leaf in the painting The Kiss?|It belongs to the artist's Golden Period.
+1Auguste Rodin|Who sculpted the seated figure known as The Thinker?|It was conceived as part of The Gates of Hell.
+2Sandro Botticelli|Who painted The Birth of Venus with the goddess standing on a shell?|The painting hangs in the Uffizi in Florence.
+2Georgia O'Keeffe|Which painter was known for close-up views of flowers that filled the canvas?|She spent many years working in the Southwest.
+2René Magritte|Who painted a man whose face is hidden by a green apple in The Son of Man?|The painting shows a man in a bowler hat.
+2Grant Wood|Who painted the pitchfork and farmhouse in American Gothic?|The house that inspired it stands in Iowa.
+3Artemisia Gentileschi|Which Baroque painter portrayed herself as the Allegory of Painting?|Her self-portrait shows her leaning forward with a brush.
+3Georges Seurat|Who painted A Sunday Afternoon on the Island of La Grande Jatte using tiny dots?|The technique is called pointillism.
+3Käthe Kollwitz|Which printmaker created the series A Weavers' Revolt?|The prints depict hardship and resistance among textile workers.
+#Books
+0J. K. Rowling|Who wrote the novels about a wizard attending Hogwarts?|The first book appeared in the UK in 1997.
+0J. R. R. Tolkien|Who wrote The Hobbit?|The novel follows Bilbo on an unexpected journey.
+0William Shakespeare|Who wrote Romeo and Juliet?|The play centres on two rival families in Verona.
+0Charles Dickens|Who created the miser Ebenezer Scrooge?|The character appears in A Christmas Carol.
+0Jane Austen|Who wrote Pride and Prejudice?|Elizabeth Bennet is the second of five sisters.
+0George Orwell|Who wrote the novel Nineteen Eighty-Four?|It introduced the political slogan Big Brother is watching you.
+0Lewis Carroll|Who wrote Alice's Adventures in Wonderland?|The author was a mathematician named Charles Dodgson.
+0Roald Dahl|Who wrote Charlie and the Chocolate Factory?|Five children win a tour with golden tickets.
+1Mary Shelley|Who wrote Frankenstein as a young woman?|The novel grew out of a ghost-story challenge.
+1Arthur Conan Doyle|Which author created detective Sherlock Holmes?|The detective first appeared in A Study in Scarlet.
+1Agatha Christie|Who created the Belgian detective Hercule Poirot?|He made his debut in The Mysterious Affair at Styles.
+1Mark Twain|Who wrote Adventures of Huckleberry Finn?|The author was born Samuel Clemens.
+1Jules Verne|Who sent Phileas Fogg around the world in eighty days?|Fogg sets out to win a wager.
+2Chinua Achebe|Who wrote Things Fall Apart about an Igbo community facing colonial change?|Okonkwo is the central character.
+2Murasaki Shikibu|Who wrote the classic novel The Tale of Genji?|The story dates to the early eleventh century.
+2Leo Tolstoy|Who wrote War and Peace?|The novel follows several families during the Napoleonic era.
+2Miguel de Cervantes|Who wrote about Don Quixote mistaking windmills for giants?|Sancho Panza accompanies the would-be knight.
+3Toni Morrison|Who wrote Beloved, the story of Sethe and a haunting in Ohio?|The novel won the Pulitzer Prize for fiction in 1988.
+3Italo Calvino|Who wrote Invisible Cities as conversations between a traveller and an emperor?|The imagined speakers are Marco Polo and Kublai Khan.
+3Naguib Mahfouz|Which author wrote the Cairo Trilogy beginning with Palace Walk?|The novels follow three generations of one family.
+#Music
+0Piano|Which instrument normally has 88 black and white keys and hammers that strike strings?|Pressing a key sets a hammer in motion.
+0Violin|What is the smallest and highest-pitched standard member of the orchestral bowed string family?|It normally has four strings tuned in fifths.
+0Guitar|Which standard six-string instrument is played by strumming chords on a fretted neck?|The lowest string is usually tuned to E.
+0Drum kit|Which setup combines a bass pedal, snare and cymbals for a single player?|A hi-hat uses two cymbals on a stand.
+0Harp|Which large triangular string instrument is plucked with both hands in an orchestra?|Pedals can change the pitch of the strings.
+0Trumpet|Which high brass instrument often has three valves and plays fanfares?|Players buzz their lips into a cup-shaped mouthpiece.
+0Flute|Which orchestral woodwind is held sideways and played by blowing across a hole?|Modern concert versions are often made of metal.
+0Accordion|Which instrument uses expanding bellows with keys or buttons on either side?|Air flowing past reeds makes the sound.
+1Saxophone|Which woodwind was invented by Adolphe Sax?|A single reed produces sound despite its metal body.
+1Trombone|Which brass instrument changes pitch with a long sliding tube?|Moving the slide out lowers the pitch.
+1Ukulele|Which small four-string instrument typically uses the tuning G, C, E, A?|It developed from instruments brought by Portuguese immigrants.
+1Bagpipes|Which instrument supplies air to its drones from a squeezed reservoir?|A melody pipe is called the chanter.
+2Oboe|Which double-reed instrument usually sounds the tuning A for an orchestra?|Its clear penetrating tone carries across the ensemble.
+2Cello|Which bowed string instrument is held between a seated player's knees and supported by an endpin?|Its strings are tuned an octave below the viola.
+2Theremin|Which electronic instrument is played by moving hands near antennas without touching it?|One hand controls pitch and the other controls volume.
+#Cinema
+0Steven Spielberg|Who directed Jurassic Park and Jaws?|Both films used mechanical creatures during production.
+0James Cameron|Who directed the 1997 film Titanic?|The production included underwater footage of the wreck.
+0Hayao Miyazaki|Who directed the animated feature Spirited Away?|The film won the Academy Award for animated feature.
+0Christopher Nolan|Who directed the dream-heist film Inception?|Its story moves between several layers of dreaming.
+0George Lucas|Who directed the original 1977 Star Wars film?|Its opening crawl drew on adventure serials.
+0Alfred Hitchcock|Who directed the suspense films Psycho and Rear Window?|He often appeared briefly in his own films.
+0Peter Jackson|Who directed the three Lord of the Rings films released from 2001 to 2003?|The trilogy was filmed in New Zealand.
+0Greta Gerwig|Who directed the 2023 film Barbie?|She co-wrote the screenplay with Noah Baumbach.
+1Bong Joon Ho|Who directed Parasite, the first non-English-language film to win Best Picture?|It won four Oscars in 2020.
+1Francis Ford Coppola|Who directed The Godfather?|The screenplay adapted Mario Puzo's novel.
+1Ridley Scott|Who directed the original Alien and Blade Runner?|The films offered two different visions of the future.
+1Quentin Tarantino|Who directed Pulp Fiction?|It won the Palme d'Or at Cannes in 1994.
+1Ang Lee|Who directed Life of Pi and Crouching Tiger, Hidden Dragon?|Both films won multiple Academy Awards.
+2Akira Kurosawa|Who directed Seven Samurai?|The story inspired the western The Magnificent Seven.
+2Satyajit Ray|Who directed the Apu Trilogy beginning with Pather Panchali?|The trilogy follows Apu from childhood to adulthood.
+2Wong Kar-wai|Who directed In the Mood for Love?|The story unfolds in 1960s Hong Kong.
+2Guillermo del Toro|Who directed Pan's Labyrinth?|The film combines fantasy with the aftermath of the Spanish Civil War.
+3Agnès Varda|Who directed the French New Wave film Cléo from 5 to 7?|The film follows a singer waiting for medical results.
+3Chloé Zhao|Who directed Nomadland?|The production featured real travellers alongside professional actors.
+3Ousmane Sembène|Who directed the 1966 Senegalese film Black Girl?|The filmmaker was also a novelist.
+#Classical music
+0Beethoven|Whose Ninth Symphony ends with a choral setting of Ode to Joy?|The final movement brings voices into the symphony.
+0Mozart|Who composed The Magic Flute?|The opera premiered in Vienna in 1791.
+0Vivaldi|Who composed the four violin concertos known as The Four Seasons?|Musical effects imitate birds, storms and other seasonal sounds.
+0Tchaikovsky|Who composed the music for Swan Lake and The Nutcracker?|Both works were written for ballet.
+0Bach|Which Baroque composer wrote the Brandenburg Concertos?|The six concertos use different instrumental combinations.
+0John Williams|Who composed the two-note shark theme for Jaws?|The repeated notes speed up as danger approaches.
+0Johann Strauss II|Who composed the waltz The Blue Danube?|The piece became closely associated with Vienna.
+0Handel|Who composed the Hallelujah chorus in Messiah?|The oratorio premiered in Dublin in 1742.
+1Chopin|Which Polish-born composer wrote the Minute Waltz and many piano nocturnes?|He spent much of his adult life in Paris.
+1Debussy|Who composed the piano piece Clair de lune?|The title means moonlight in French.
+1Bizet|Who composed the opera Carmen?|The opera is set in Seville.
+1Verdi|Who composed the operas Aida and La traviata?|Aida premiered in Cairo in 1871.
+1Wagner|Who composed the four-opera Ring cycle?|The cycle takes inspiration from Germanic and Norse legends.
+2Ravel|Who composed Boléro around a repeating snare drum rhythm?|The melody passes between instruments as the volume grows.
+2Stravinsky|Whose ballet The Rite of Spring caused an uproar at its 1913 premiere?|The first performance took place in Paris.
+2Holst|Who composed the orchestral suite The Planets?|Its seven movements draw on astrological characters.
+2Dvořák|Who composed the symphony nicknamed From the New World?|It premiered at Carnegie Hall in 1893.
+3Clara Schumann|Which pianist composed a Piano Concerto in A minor, Op. 7, as a teenager?|She performed its premiere in Leipzig in 1835.
+3Sibelius|Who composed the orchestral tone poem Finlandia?|A hymn-like melody appears near its end.
+3Rimsky-Korsakov|Who wrote the orchestral suite Scheherazade?|A solo violin represents the storyteller.
+#Sport
+0Football|Which sport has a goalkeeper, corner kicks and an offside rule at the FIFA World Cup?|A standard team starts with eleven players.
+0Basketball|In which sport does a shot from beyond the arc earn three points?|The arc separates two-point and three-point shots.
+0Tennis|In which sport does a score go from love to 15, 30 and 40?|At 40 all the score is called deuce.
+0Golf|In which sport is a birdie one stroke under par?|An eagle is two strokes under par.
+0Cricket|In which sport can a batter be dismissed leg before wicket?|An umpire judges whether the ball would have hit the stumps.
+0Badminton|Which racket sport uses a shuttlecock?|A traditional shuttle has sixteen feathers.
+0Baseball|Which sport has a diamond, a pitcher and a home plate?|A runner scores by returning to home plate.
+0Ice hockey|Which team sport uses skates, sticks and a rubber puck?|Players try to send the puck past a goaltender.
+1Rugby union|In which fifteen-a-side sport is a try worth five points?|A successful conversion adds two more.
+1Fencing|In which sport would you choose between foil, épée and sabre?|Each weapon has its own target area and rules.
+1Curling|Which sport involves sweeping ice in front of a moving stone?|Sweeping can change how far the stone travels.
+1Water polo|Which pool sport has seven players per side in the water, including a goalkeeper?|Field players normally handle the ball with one hand.
+1Volleyball|In which indoor sport does the libero wear a different colour and specialise in defence?|The libero replaces back-row players.
+2Biathlon|Which Winter Olympic sport combines cross-country skiing and rifle shooting?|Missed targets usually cost time or extra distance.
+2Squash|Which racket sport uses a small rubber ball and a front wall with a tin along the bottom?|Hitting the tin puts the ball out of play.
+2Ski jumping|In which winter sport are competitors judged on both flight distance and landing style?|A traditional landing is called a telemark.
+2Archery|Which Olympic sport uses a recurve bow at a distance of 70 metres?|A central gold circle scores ten points.
+3Modern pentathlon|Which Olympic sport traditionally combined fencing, swimming, riding, running and shooting?|An obstacle course was selected to replace riding after Paris 2024.
+3Sepak takraw|Which sport sends a woven ball over a net using kicks and headers?|Players can use spectacular overhead kicks to spike the ball.
+3Kabaddi|In which team sport does a raider cross the centre line to tag defenders and return?|Defenders score by stopping the raider from getting back.
+#Games
+0Chess|In which game can you castle to move a king and rook in one turn?|Neither piece may have moved earlier in the game.
+0Scrabble|In which game can letter tiles cover a triple word score square?|Players build connected words on a grid.
+0Dominoes|Which game uses rectangular tiles with two ends marked by dots?|The dots on the tiles are called pips.
+0Jenga|Which game involves pulling wooden blocks from a tower and stacking them on top?|The tower grows taller and less stable.
+0Monopoly|In which game do you collect rent and pass Go?|A property set lets its owner build houses under the standard rules.
+0Bingo|In which game do players mark called numbers on cards to complete a pattern?|The winning pattern is set before the round.
+0Sudoku|Which puzzle normally asks you to place digits 1 to 9 in rows, columns and boxes?|Each digit appears once in each group.
+0Snakes and Ladders|Which board game sends you up a rung or down a slippery reptile?|Older versions of the game were played in India.
+1Go|Which strategy game surrounds territory with black and white stones on a 19 by 19 grid?|The stones sit on intersections.
+1Backgammon|Which game moves checkers around 24 narrow triangles using two dice?|Removing pieces at the end is called bearing off.
+1Mahjong|Which four-player tile game traditionally has suits of dots, bamboo and characters?|Other tiles include winds and dragons.
+1Poker|In which card game can a full house beat a flush in standard hand rankings?|A full house contains three of one rank and two of another.
+1Darts|In which game can three throws score a maximum of 180 on a standard board?|Three treble twenties produce the maximum.
+2Bridge|Which card game has a bidding auction followed by play with a dummy hand?|The declarer's partner places their cards face up.
+2Baccarat|Which casino game compares player and banker hands with a target total of nine?|Only the last digit of the total counts.
+2Othello|Which game uses reversible discs that flip when trapped between opposing pieces?|The standard board has 64 squares.
+2Cribbage|Which card game traditionally keeps score by moving pegs along a board?|A standard game ends at 121 points.
+3Mancala|What family of games involves sowing seeds or stones into rows of pits?|Oware and Kalah belong to this family.
+3Xiangqi|Which strategy game has a river, two palaces and pieces called cannons?|A cannon jumps over a screen to capture.
+#Kitchen
+0Cinnamon|Which spice comes in sticks of rolled tree bark?|The inner bark curls as it dries.
+0Vanilla|Which baking flavour comes from cured orchid pods?|The pods are often called beans.
+0Pepper|What spice is ground from dried berries in a mill beside the salt shaker?|Black and white varieties come from the same plant.
+0Ginger|What knobbly underground stem gives a spicy kick to biscuits and ale?|The edible stem is called a rhizome.
+0Garlic|Which pungent bulb separates into cloves?|Crushing the cloves releases compounds responsible for the smell.
+0Mint|Which cooling herb is traditionally used in a mojito?|Menthol is responsible for the cool sensation in peppermint.
+0Basil|Which leafy herb is the main green ingredient of traditional Genoese pesto?|It is crushed with pine nuts, cheese, olive oil and garlic.
+0Chilli|What ingredient gives hot sauces their heat through capsaicin?|Most capsaicin is produced around the pale internal ribs.
+1Turmeric|Which golden spice colours many curries and stains fingers yellow?|Curcumin gives the spice much of its colour.
+1Saffron|Which costly spice consists of red threads picked from crocus flowers?|Each flower produces only three stigmas.
+1Rosemary|Which woody herb with needle-like leaves is often paired with roast lamb?|Its aromatic leaves stay green throughout the year.
+1Coriander|Which herb has leaves also known as cilantro?|Its dried seeds are used as a spice.
+1Nutmeg|Which seed is enclosed in the red covering that becomes the spice mace?|Two different spices come from one fruit.
+2Cardamom|Which fragrant spice comes in green pods and flavours many South Asian milk teas?|The pods contain small aromatic seeds.
+2Star anise|Which eight-pointed spice has a sweet liquorice scent?|The points are the chambers of a dried fruit.
+2Paprika|Which red powder made from dried capsicums is central to Hungarian goulash?|It comes in sweet and hot varieties.
+2Cloves|Which small nail-shaped spice is a dried flower bud?|The buds are picked before they open.
+3Sumac|Which tart reddish spice made from dried berries is often mixed into za'atar?|It adds a lemon-like sourness without liquid.
+3Asafoetida|Which pungent resin, also called hing, mellows when fried in oil?|Cooking softens its sharp smell into a savoury flavour.
+3Fenugreek|Which herb produces the dried leaves called kasuri methi?|Both the leaves and the angular yellow seeds are used in cooking.
+#Wordplay
+0Palindrome|What is a word like “level” that reads the same forwards and backwards?|Racecar is another example.
+0Rhyme|What sound pattern connects the endings of “light” and “night”?|The sounds after the opening consonants match.
+0Synonym|What is a word with a similar meaning to another word called?|Quick and fast can play this role.
+0Antonym|How is “empty” related to “full”?|The words express opposite meanings.
+0Verb|Which part of speech describes an action such as jumping in “They jump”?|The form of an action word can change with tense.
+0Adjective|What part of speech is “blue” in “a blue umbrella”?|It describes the noun umbrella.
+0Plural|What grammatical form turns “child” into “children”?|English has several irregular forms for more than one.
+0Question mark|Which punctuation symbol ends a direct written enquiry in English?|In Spanish an inverted version also opens the enquiry.
+1Anagram|What do you make by rearranging the letters of “listen” into “silent”?|Each letter is used exactly once.
+1Alliteration|What device repeats the opening sound in “wild winds whistle”?|The repeated consonant sound adds rhythm.
+1Simile|What figure of speech compares using “like” or “as”, as in “as brave as a lion”?|The comparison is made explicit.
+1Metaphor|What device directly describes one thing as another in “time is a thief”?|The comparison suggests time steals moments from us.
+1Homophone|What do you call a word that sounds like another, as in “sea” and “see”?|The words have different meanings despite identical pronunciation.
+2Onomatopoeia|Which term describes words that imitate sounds, such as “buzz” and “hiss”?|The word itself echoes the sound it describes.
+2Oxymoron|What device pairs apparently contradictory words in “deafening silence”?|The tension between the terms creates emphasis.
+2Acronym|What kind of abbreviation is NASA when pronounced as a word?|The initial letters form a pronounceable name.
+2Portmanteau|Which term describes a blended word like “brunch”?|Breakfast and lunch contribute parts of their names.
+3Pangram|What do we call a sentence containing every letter of the alphabet?|The quick brown fox jumps over the lazy dog is an English example.
+3Synecdoche|What device uses a part for the whole, as in “all hands on deck”?|Hands stand for the sailors themselves.
+3Malapropism|What is the comic misuse of a similar-sounding word, like “flamingo” for “flamenco”?|The term comes from Mrs Malaprop in the play The Rivals.
+#Everyday maths
+012|How many eggs are in a dozen?|A dozen is two groups of six.
+060|How many minutes are in one hour?|Each minute contains another sixty seconds.
+050|A jacket costs 100 before a half-price sale. What is the sale price?|Halving the original price gives the discount price.
+024|How many hours make up three eight-hour shifts?|Three times eight covers a full day.
+0100|How many centimetres make one metre?|The prefix centi means one hundredth.
+0365|How many days are in an ordinary non-leap year?|February has 28 days in that year.
+090|How many degrees are in a right angle?|It is a quarter of a full turn.
+010|Five friends split 50 sweets equally. How many does each get?|Divide the total by the number of friends.
+115|How much is a 20 percent tip on a bill of 75?|One fifth of the bill is the tip.
+136|A square garden has sides of six metres. What is its area in square metres?|Multiply the side length by itself.
+145|How many minutes are in three quarters of an hour?|Each quarter lasts fifteen minutes.
+1180|In flat geometry, how many degrees do the three interior angles of a triangle total?|The angles together make a straight angle.
+116|A recipe uses four eggs for six people. How many eggs serve 24 at the same rate?|Four times as many people need four times as many eggs.
+272|A car travels 120 kilometres in 100 minutes. What is its average speed in km/h?|It travels 1.2 kilometres per minute.
+2144|What is the smallest square number divisible by both 16 and 9?|The numbers share no prime factor, so multiply them.
+225|A price falls from 80 to 60. What percentage was taken off?|The decrease is one quarter of the original price.
+228|Eight people each shake every other person's hand once. How many handshakes occur?|Multiply eight by seven and divide by two to avoid double counting.
+3120|How many different ways can five friends stand in a line?|Multiply five by four by three by two by one.
+321|How many dots are there on all six faces of a standard die combined?|The three opposite pairs each add to seven.
+335|How many ways can you choose three people from seven if order does not matter?|Divide seven times six times five by the six orders of each group.
+#Shapes
+0Triangle|Which flat shape has three straight sides?|Joining three non-collinear points makes one.
+0Square|Which flat shape has four equal sides and four right angles?|Its two diagonals are equal in length.
+0Circle|What shape has every point on its edge the same distance from a centre?|That distance is called the radius.
+0Cube|Which solid has six identical square faces?|A standard game die has this shape.
+0Sphere|What is the geometric shape of a perfectly round ball?|Every surface point is equally far from its centre.
+0Cylinder|What solid has two parallel circular ends like a straight drinks can?|The curved side unrolls into a rectangle.
+0Cone|Which solid has a circular base and narrows to a single point?|An ice cream wafer often takes this shape.
+0Hexagon|What six-sided shape is repeated in a honeycomb?|Regular versions fit together without gaps.
+1Pentagon|What is the name of a five-sided polygon?|Its interior angles total 540 degrees.
+1Octagon|Which eight-sided shape is used for standard stop signs?|The shape makes it recognisable even from behind.
+1Ellipse|What shape describes a planet's ideal orbit around the Sun?|The Sun lies at one of its two foci.
+1Rhombus|Which quadrilateral has four equal sides but need not have right angles?|Opposite angles are equal.
+1Tetrahedron|Which solid has exactly four triangular faces?|The regular version is used as a four-sided die.
+2Dodecahedron|Which regular solid has twelve pentagonal faces?|Three pentagons meet at each vertex.
+2Icosahedron|Which regular solid has twenty triangular faces?|Five equilateral triangles meet at each corner.
+2Torus|What is the mathematical name for the surface of a ring doughnut?|It has one hole through the middle.
+2Parabola|What curve describes an ideal projectile's path in uniform gravity without air resistance?|Its reflective properties also make it useful in satellite dishes.
+3Möbius strip|What one-sided surface can you make by giving a paper strip a half turn and joining its ends?|A pencil can trace its entire surface without crossing an edge.
+3Hyperbola|Which conic section has two separate branches approaching straight lines?|The lines are called asymptotes.
+3Octahedron|Which regular solid looks like two square pyramids joined at their bases?|It has eight triangular faces.
+#Getting around
+0Submarine|Which vessel can travel deep under the surface and use a periscope near the top?|Ballast tanks help control its depth.
+0Tram|Which rail vehicle often runs on tracks embedded in city streets?|Many draw electrical power from overhead wires.
+0Hot-air balloon|Which aircraft lifts a basket by heating the gas inside a large fabric envelope?|The heated air is less dense than the air around it.
+0Helicopter|Which aircraft can hover using long powered rotor blades above the cabin?|Tilting the rotor thrust lets the aircraft move sideways.
+0Kayak|Which narrow craft is typically paddled from a seated position with a double-ended paddle?|Traditional designs have a covered deck.
+0Ferry|What service regularly carries passengers and sometimes cars across a body of water?|Some vessels let drivers roll straight on and off.
+0Ambulance|Which road vehicle carries patients and often has a stretcher and siren?|Its crew can provide care during transport.
+0Unicycle|What pedal-powered vehicle has just one wheel under the rider?|The rider balances both forwards and sideways.
+0Glider|Which aircraft stays aloft without an engine by riding rising air?|Columns of warm air called thermals can provide lift.
+1Hovercraft|What vehicle skims over water or land on a cushion of air?|A flexible skirt helps trap the air underneath.
+1Funicular|What type of hillside railway uses a cable to link counterbalancing cars?|A descending car helps pull another uphill.
+1Catamaran|Which sailing vessel has two parallel hulls?|The wide spacing between the hulls provides stability.
+1Monorail|Which train system runs on or hangs from a single beam?|Some designs straddle a raised concrete track.
+1Rickshaw|What is the traditional name of a small passenger carriage pulled by a running person?|Later versions used bicycles or motors.
+1Zeppelin|Which rigid airship used a metal framework enclosing separate gas cells?|A rigid frame keeps the aircraft’s shape even when gas pressure varies.
+1Sampan|What small, often flat-bottomed wooden boat is common on East Asian rivers?|Traditional designs can be moved with a single sculling oar.
+1Hydrofoil|What kind of boat rises above the surface on submerged wings as it gains speed?|Lifting the hull reduces drag from the water.
+1Tandem bicycle|Which two-wheeler lets two riders pedal one behind the other?|The front rider normally controls the steering.
+2Autogyro|Which aircraft uses a freely spinning rotor for lift and a separate propeller for thrust?|Air passing through the rotor keeps it turning.
+2Barge|What flat-bottomed vessel is commonly pushed or towed along canals carrying bulk freight?|A shallow draught helps it navigate inland waterways.
+2Palanquin|What enclosed passenger seat was carried on poles by a group of people?|Bearers supported the poles on their shoulders.
+2Dhow|What traditional sailing vessel with triangular sails carried goods across the Arabian Sea?|Sailors used seasonal winds to travel between ports.
+2Coracle|What small roundish boat was traditionally made with a woven frame covered in hide?|It is light enough for one person to carry.
+#Toolbox
+0Hammer|You need to drive a nail into a plank. Which tool has a flat striking face for the job?|A claw on the other end can pull the nail back out.
+0Screwdriver|Which hand tool has a Phillips version with a cross-shaped tip?|The tip fits into a matching recess in the fastener.
+0Tape measure|What might you pull out of a small case to check whether a sofa will fit through a door?|Many have a spring that winds the marked strip back inside.
+0Paint roller|What spreads colour across a wall using a spinning sleeve on a bent handle?|A thicker sleeve can reach into textured surfaces.
+0Ladder|Which piece of equipment has rungs you climb to reach a high shelf?|A folding version can stand on its own when opened.
+0Scissors|Which cutting tool has two pivoting blades and finger loops?|The blades slide past each other to shear the material.
+0Torch|What battery-powered tool shines a beam into a dark cupboard?|A reflector helps direct the light forward.
+0Plunger|Which tool has a rubber cup you push and pull over a blocked drain?|The cup forms a seal so that moving the handle changes the pressure.
+1Spirit level|What tool uses a bubble between two marks to check if a shelf is horizontal?|The bubble rises to the highest point in a slightly curved vial.
+1Pliers|Which hand tool grips and bends wire with two jaws and a pair of handles?|Long-nosed versions can reach into narrow spaces.
+1Allen key|Which L-shaped tool fits a six-sided recess in a furniture bolt?|It is also called a hex key.
+1Chisel|Which tool has a sharp bevelled edge that can be tapped with a mallet to carve wood?|A woodworker can use it to cut a recess for a hinge.
+1Hacksaw|Which cutting tool stretches a thin, fine-toothed blade across a metal frame?|The blade can be replaced while keeping the same handle and frame.
+2Vice|Which device fixed to a workbench holds a piece between jaws tightened by a screw?|Soft jaw covers help prevent marks on the workpiece.
+2Calipers|Which measuring tool can have sliding jaws for checking both inside and outside diameters?|A vernier scale can show fractions of a division.
+2Soldering iron|Which heated hand tool melts a filler metal to connect electronic components?|The filler flows onto the contact surfaces and sets as it cools.
+2Plane|Which woodworking tool shaves thin curls from a board with a blade set in a flat sole?|Changing how far the blade projects changes the depth of the cut.
+3Plumb bob|What pointed weight hangs from a string to establish a true vertical line?|Gravity aligns the string so a builder can check whether a wall leans.
+3Countersink|Which cutter creates a conical recess so a flat-head screw can sit flush?|The recess matches the slope under the head.
+3Try square|Which fixed right-angle tool checks whether a cut is perpendicular to the edge of a board?|Its thicker stock rests against the reference edge.
+#Cooking techniques
+0Boiling|What cooking method keeps potatoes under water with large bubbles breaking the surface?|The bubbles contain water vapour.
+0Steaming|How do dumplings cook in a basket above a pan of hot water?|Water vapour releases heat as it condenses on the cooler food.
+0Grating|How do you turn a block of cheese into shreds by rubbing it across sharp holes?|Different sizes of holes produce different textures.
+0Whisking|What action turns egg whites into foam with a wire balloon-shaped utensil?|Egg proteins help hold the bubbles in place.
+0Peeling|What are you doing when you strip the outer skin from a carrot?|A swivel blade can follow the curve of the vegetable.
+0Mashing|How would you turn soft cooked potatoes into a fluffy mound by pressing them repeatedly?|Too much mixing can make the starch turn the texture gluey.
+0Dicing|Which knife technique cuts vegetables into small cubes?|Even pieces tend to cook at a similar rate.
+0Kneading|What are you doing when you repeatedly stretch and fold bread dough to make it elastic?|Working wheat dough helps build a stretchy network of gluten.
+1Simmering|A soup has just a few gentle bubbles rising now and then. What is this cooking method?|Gentle heat helps delicate ingredients keep their shape.
+1Poaching|How is a shell-free egg cooked gently in water until its white sets around the yolk?|Very fresh eggs have firmer whites that hold together more easily.
+1Marinating|What do you call resting food in a seasoned liquid before cooking?|A mixture might contain herbs, oil and lemon juice.
+1Sifting|What technique passes flour through fine mesh to break up lumps?|It also helps distribute dry ingredients evenly.
+1Folding|What gentle mixing motion brings batter up from underneath to keep air in it?|A broad spatula helps combine mixtures with fewer strokes.
+2Blanching|Which technique briefly cooks vegetables in hot water before quickly cooling them?|A bowl of ice water can stop the cooking almost immediately.
+2Deglazing|What do cooks call adding liquid to a hot pan to loosen the browned bits after frying?|The dissolved bits add flavour to a pan sauce.
+2Braising|Which method often starts by browning meat, then cooks it slowly with a little liquid under a lid?|Moist heat and time soften tough connective tissue.
+2Emulsifying|Which process disperses tiny droplets of oil in a water-based liquid to make mayonnaise?|Substances in egg yolk help keep the droplets apart.
+3Blind baking|What is the term for cooking a pastry case before adding its filling?|Weights can keep the base from puffing up in the oven.
+3Tempering|Which chocolate-making process carefully heats and cools cocoa butter for a glossy finish and clean snap?|The goal is to encourage a stable arrangement of fat crystals.
+3Macerating|What is the term for softening sliced fruit by sprinkling it with sugar and letting its juices collect?|The juices and sugar together form a syrup.
+#Photography
+0Tripod|What three-legged support keeps a camera still for a long exposure?|Adjustable legs let the camera stand level on uneven ground.
+0Flash|What provides a brief burst of light just as a photo is taken?|Bouncing the light off a ceiling can soften shadows.
+0Selfie|What is a photo you take of yourself, often with a phone held at arm's length?|A front-facing camera lets you check the framing as you shoot.
+0Panorama|What type of wide photo can a phone make by stitching together views as you turn?|Overlapping details help the software line up neighbouring frames.
+0Portrait|Which type of photograph focuses on a person's face or character?|A plain background can help draw attention to the subject's expression.
+0Silhouette|What do you call a dark outline of a person against a bright sunset?|Exposing for the bright background leaves very little detail in the foreground.
+0Timer|Which camera feature counts down so the photographer can join a group shot?|A short delay can also prevent shake from pressing the button.
+0Crop|Which edit removes the outer parts of a picture to change its framing?|It can move a subject away from the centre without taking another shot.
+1Aperture|What is the adjustable opening in a lens that controls how much light passes through?|A lower f-number means a wider opening for the same focal length.
+1Shutter speed|Which setting might you change from 1/60 to 1/1000 of a second to freeze a moving ball?|A shorter exposure gives the ball less time to move in the frame.
+1White balance|Which adjustment makes a sheet of paper look neutral under a yellow lamp?|Light sources differ in colour, and cameras can compensate for that tint.
+1Viewfinder|What do you look through when you bring a camera up to your eye to frame a shot?|Some use mirrors and glass while others contain a tiny screen.
+1Macro|Which type of photography can fill the frame with the tiny facets of an insect's eye?|At high magnification even a small change in distance affects focus.
+2Histogram|Which graph shows the distribution of dark and bright pixels in a photo?|Shadows are usually on the left and highlights on the right.
+2Panning|What technique follows a moving cyclist during exposure to streak the background?|Matching the subject's movement can keep the rider relatively sharp.
+2Bokeh|Which term describes the visual quality of out-of-focus areas in a photograph?|Distant lights can appear as soft discs or polygons.
+2Polarising filter|What rotating lens accessory can reduce glare on the surface of a lake?|Its effect changes as you rotate it relative to the reflected light.
+3Bracketing|What technique records several versions of one scene at different exposure settings?|The photographer can select a frame later or combine details from several.
+3Vignetting|Which effect makes a photograph noticeably darker at the corners than in the centre?|It can result from the lens design or be added during editing.
+3Parallax|What makes a nearby object appear to shift against the background when you change viewing position?|A similar shift occurs if you look at a raised thumb with alternate eyes.
+#Clothing
+0Gloves|Which accessory covers the hands with a separate section for each finger?|A mitten instead groups most fingers together.
+0Scarf|What long strip of fabric might you wrap around your neck on a chilly day?|Loose layers can trap warm air close to the skin.
+0Belt|What accessory passes through loops at the waist and usually fastens with a buckle?|Several holes let the wearer adjust the fit.
+0Socks|Which item usually sits between your feet and the inside of your shoes?|A cushioned sole can help reduce rubbing.
+0Umbrella|Which accessory opens a canopy above your head to keep rain off?|Hinged ribs let the canopy fold around a central shaft.
+0Apron|Which garment ties around the waist to protect clothes while cooking?|Some versions include a bib to protect the chest as well.
+0Hood|What part of a sweatshirt can you pull up over your head?|A drawstring often adjusts the opening around the face.
+0Pocket|What sewn-in pouch on a pair of trousers can hold your keys?|A patch version is stitched directly onto the outside of the garment.
+1Hem|What is the finished lower edge of a skirt called?|Turning the raw edge under can keep it from fraying.
+1Cuff|What band of fabric finishes a shirt sleeve at the wrist?|Some versions fold back on themselves and fasten with a pair of links.
+1Lining|What inner layer of a jacket hides seams and helps it slide over other clothes?|A smooth fabric reduces friction when you put the jacket on.
+1Pleat|What is a deliberate fold pressed into a skirt to give it extra room to move?|The folded fabric opens as the wearer takes a step.
+1Lapels|What are the folded flaps on the front of a suit jacket just below the collar?|Common shapes include notched, peaked and shawl styles.
+2Seam allowance|What is the strip of fabric between a line of stitching and the cut edge called?|A wider strip can leave room for later alterations.
+2Dart|What wedge-shaped fold is stitched into flat fabric to make it fit a curved body?|Its two marked lines meet at a point.
+2Gusset|What extra panel is sewn into a tight spot such as an underarm to allow more movement?|A diamond-shaped insert can spread stress over several seams.
+2Bias|In sewing, what is the diagonal direction across the grain of woven fabric called?|Fabric cut at 45 degrees to the threads has extra give.
+3Selvedge|What is the finished edge formed along the length of fabric as it is woven?|The crosswise thread turns back at the edge of many traditional weaves.
+3Placket|What is the finished strip around a shirt opening that often holds the buttons and buttonholes?|Extra layers help this narrow opening keep its shape.
+3Raglan|Which sleeve style runs diagonally from the underarm all the way up to the neckline?|The diagonal seam lets the sleeve extend across the shoulder.
+#Stage and screen
+0Director|Who guides the actors' performances and decides how a scene should play out on a film set?|This person works with the cast and camera team to shape the scene.
+0Trailer|What short preview uses clips from a film to persuade you to go and see it?|Early examples sometimes ran after the main feature.
+0Subtitles|What lines of text let you read a translation of the dialogue while watching a film?|The words appear in time with the speech.
+0Audition|What do you call a tryout where an actor performs for a chance to get a role?|A second invitation to perform is often called a callback.
+1Understudy|Who learns another actor's part so they can perform it if that actor is absent?|This performer may also have a smaller role in the same production.
+1Storyboard|What series of drawings shows the planned camera shots before filming begins?|Each panel can include notes about movement or dialogue.
+1Voice-over|What do you call narration heard over a scene when the speaker is off screen?|A narrator can tell us what a character is thinking.
+1Intermission|What is the scheduled break between parts of a theatre performance called?|It gives the audience a rest and the crew time for set changes.
+1Monologue|What is an extended speech by one character in a play called?|The speaker can address another character or the audience directly.
+1Costume designer|Who plans what the characters wear to show their personality and historical period?|Fabric, colour and wear can all tell us something about a character.
+2Foley artist|Who recreates everyday noises such as footsteps in time with the filmed action?|A studio might have several different floor surfaces for recording walks.
+2Blocking|In theatre, what is the planning of actors' positions and movements called?|Marks on the stage can help performers find their places.
+2Close-up|What shot frames a small detail, such as a face filling almost the whole screen?|This framing can make a tiny change of expression easy to see.
+2Dissolve|Which transition gradually replaces one shot with another while both are briefly visible?|The overlap can suggest that time has passed.
+2Prologue|What introductory section of a play can establish events that happened before the main action?|It may be spoken directly to the audience before the first scene.
+3Gaffer|Who heads the electrical lighting crew on a film set?|This crew member helps the cinematographer achieve the desired lighting.
+3Dolly|What wheeled platform carries a camera smoothly towards or away from a subject?|Tracks can guide the platform along a repeatable path.
+3Cyclorama|What large curved backdrop at the rear of a stage can be lit to look like the sky?|A smooth curve helps hide the corners of the set.
+3Diegetic sound|What term describes audio that the characters themselves can hear in their fictional world?|Music coming from a radio in the scene is one example.
+3Fourth wall|What imaginary barrier does an actor break by speaking directly to the audience in character?|The idea treats the audience as looking into a room with one side missing.
+#Making music
+0Tempo|What musical term tells you how fast or slowly to play a piece?|A metronome can mark the speed in beats per minute.
+0Duet|What do you call a piece written for two performers?|The performers might sing together or play different instruments.
+0Chorus|Which section of a pop song usually repeats the same lyrics after each verse?|It often contains the most memorable hook.
+0Conductor|Who stands in front of an orchestra and uses gestures to guide the players?|A raised hand can cue a section to begin playing.
+1Octave|What interval separates a note from the next higher note with the same letter name?|The higher frequency is twice the lower one.
+1Rest|Which symbol in sheet music tells the player to stay silent for a set length of time?|Different shapes show how many beats of silence to count.
+1Chord|What do you call several different notes played together as a harmonic unit?|A basic major triad has three distinct notes.
+1Crescendo|Which instruction asks musicians to get gradually louder?|A widening wedge below the notes can mark this change.
+1Solo|What is a featured passage for a single performer called?|Other players may accompany the featured musician quietly.
+1Time signature|What pair of numbers at the start of a score might show four quarter-note beats per bar?|The lower number identifies the note value used as the counting unit.
+1Encore|What extra performance might musicians give after the audience applauds at the end of a concert?|The performers often return to the stage after taking a bow.
+2Staccato|Which marking tells you to play notes short and detached from one another?|A dot above or below a note can indicate this articulation.
+2Arpeggio|What is a pattern that plays the notes of a chord one after another called?|The notes may rise, fall or change direction.
+2Syncopation|What rhythmic technique gives unexpected emphasis to normally weak beats or offbeats?|The accents can work against a steady underlying pulse.
+2Timbre|What quality lets you tell a flute from a violin playing the same pitch at the same volume?|The mix of overtones and the start of the sound both contribute.
+3Ostinato|What is a short musical pattern repeated persistently while other parts change?|A repeating bass figure can anchor an entire piece.
+3Glissando|What is a continuous slide or rapid sweep between two pitches called?|A player can sweep a finger along a row of piano keys to produce this effect.
+3Fermata|Which symbol lets a performer hold a note beyond its written duration?|The sign looks like a dot under an arch.
+3Anacrusis|What is the technical name for the pickup notes before the first full bar?|The opening words of Happy Birthday come before the first strong beat.
+3Pizzicato|What instruction tells a violinist to pluck the strings with a finger instead of using the bow?|The resulting sound usually fades more quickly than a bowed note.
+3Rubato|What term describes expressive flexibility in musical timing, with slight speeding up and slowing down?|A performer can stretch a phrase to give a particular note extra weight.
