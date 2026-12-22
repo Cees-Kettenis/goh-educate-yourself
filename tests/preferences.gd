@@ -31,7 +31,7 @@ func run():
 	root.add_child(game)
 	press(game.ui, "Settings")
 	press(game.overlay, "Play settings")
-	for caption in ["Start with full map", "Question timer", "Fast travel", "Quick rival turns"]:
+	for caption in ["Reduce motion", "Start with full map", "Question timer", "Fast travel", "Quick rival turns"]:
 		press(game.overlay, caption)
 	var sliders = game.overlay.find_children("*", "HSlider", true, false)
 	sliders[0].value = 35
@@ -39,6 +39,7 @@ func run():
 	await create_timer(.3).timeout
 	prefs.config.clear()
 	prefs.load_settings()
+	assert(game.world.reduced_motion)
 	assert(prefs.level("Music") == 35 and prefs.level("Effects") == 0)
 	assert(AudioServer.is_bus_mute(AudioServer.get_bus_index("Effects")))
 	assert(net.relaxed and net.quick_rivals and net.fast_travel)
@@ -52,6 +53,12 @@ func run():
 	press(game.ui, "Continue journey")
 	assert(net.s.layout_seed == layout and net.s.tour.code == "NL")
 	assert(not game.world.following)
+	assert(game.world.sea.material_override.get_shader_parameter("reduced_motion"))
+	assert(not game.world.scenery.can_process())
+	game.world.toggle_view()
+	assert(game.world.following and not game.world.camera_move.is_running())
+	assert(game.world.camera_center.is_equal_approx(game.world.follow_target()))
+	game.world.toggle_view()
 	assert(net.movement_speed() > 1.0)
 	key(KEY_SPACE)
 	assert(net.s.phase == "moving" and game.world.roll_speed == net.movement_speed())

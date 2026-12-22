@@ -1,6 +1,7 @@
 extends SceneTree
 const Race = preload("res://game/race.gd")
 const World = preload("res://game/world.gd")
+const Countryside = preload("res://tests/countryside.gd")
 const Destinations = preload("res://game/destinations.gd")
 
 
@@ -28,6 +29,13 @@ func run():
 		world.menu(i)
 		world.board(game.s)
 		assert(world.spots.size() == 71)
+		for site in world.scenery.countryside_sites:
+			for dir in [Vector3.LEFT, Vector3.RIGHT, Vector3.FORWARD, Vector3.BACK]:
+				assert(Countryside.inside(site[0] + dir * (site[1] - .01), world.scenery.shores), d.code)
+			for point in world.route_points:
+				assert(site[0].distance_to(point / world.unit) >= site[1] + .72)
+		if d.code == "LA":
+			assert(world.scenery.countryside_sites.size() >= 10)
 		assert(world.scenery.houses_built <= 2 * ceili(game.s.length / 10.0))
 		assert(is_equal_approx(world.unit * world.map_root.scale.x, World.TILE_SIZE))
 		var visits = world.scenery.scene_order.duplicate()

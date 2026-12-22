@@ -140,7 +140,7 @@ Daruma|Round wish doll|Filling in one eye for a goal
 Kokeshi|Wooden doll|Cylindrical body without arms
 Koinobori|Fish-shaped windsock|Flying carp in May
 Yukata|Casual summer robe|Cotton festival wear
-Suica|Transit smart card|Penguin mascot on a rail card
+Suica|Transit smart card|JR East rail fare card
 #History|110212221222
 Edo|Old name for Tokyo|Capital of Tokugawa shoguns
 Meiji Restoration|Return of imperial rule in 1868|End of the shogunate

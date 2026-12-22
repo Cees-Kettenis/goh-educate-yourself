@@ -203,7 +203,13 @@ class Pack:
         fixed=False,
     ):
         subject = key(subject or a)
-        fact = token(self.code + "/" + subject)
+        # Preserve saved progress when an editorial correction changes a subject.
+        previous = {
+            ("EC", "toquilla"): "a palm",
+            ("MM", "aromatic wood"): "tree bark",
+            ("NL", "bamischijf"): "bami schijf",
+        }.get((self.code, subject), subject)
+        fact = token(self.code + "/" + previous)
         # Look past the wording and compare the clue, answer and teaching note.
         concepts = words(f"{q} {a} {note}") - COMMON
         if (
@@ -441,10 +447,13 @@ def basics(pack):
                 2,
                 "Music",
                 "anthem",
-                f"What is the title of the national anthem of {home}?",
+                "Which anthem did the Islamic Republic of Afghanistan adopt in 2006?"
+                if c == "AF" else f"What is the title of the national anthem of {home}?",
                 song,
                 [w.anthem.get(k) for k in near[:12]],
-                f"“{song}” is the national anthem of {home}.",
+                "“Milli Surood” was the anthem of the Islamic Republic of Afghanistan."
+                if c == "AF" else f"“{song}” is the national anthem of {home}.",
+                source="https://www.afghanmission.it/afghanistan/national-anthem/" if c == "AF" else "",
             )
     if (
         c not in "LS GM IL PS IN PK CN TW XK RS RU UA GE AM AZ MA DZ ES FR GB NL US".split()
@@ -453,13 +462,19 @@ def basics(pack):
         b = rng.choice(w.border[c])
         others = [w.article(k) for k in w.border[c] if k != b]
         extra = f" It also borders {others[0]}." if others else ""
+        # Keep the pool size stable so later questions keep their seeded choices.
+        # GeoNames omits the short border at Kazungula.
+        options = [k for k in near[:15] if k not in w.border[c] and c not in w.border[k]]
+        for i, other in enumerate(options):
+            if {c, other} == {"BW", "ZM"}:
+                options[i] = next(k for k in near[15:] if k not in w.border[c] and c not in w.border[k])
         pack.add(
             0,
             "Neighbours",
             "border",
             f"Which of these countries shares a land border with {home}?",
             names[b],
-            [names[k] for k in near[:15] if k not in w.border[c] and c not in w.border[k]],
+            [names[k] for k in options],
             f"{home[0].upper() + home[1:]} shares a land border with {w.article(b)}.{extra}",
         )
     indep = w.field(w.books[c], "Government", "Independence")
@@ -501,25 +516,31 @@ def basics(pack):
         )
 
 
+LANGUAGE_LABELS = {
+    "zu": "Zulu",
+    "xh": "Xhosa",
+    "yo": "Yoruba",
+    "ig": "Igbo",
+    "ak": "Akan",
+    "gd": "Scottish Gaelic",
+    "cy": "Welsh",
+    "mi": "Māori",
+    "sw": "Swahili",
+}
+
+
+def language_label(lang):
+    return LANGUAGE_LABELS.get(lang, w.languages.get(lang))
+
+
 def vocabulary(pack):
     c = pack.code
     english = w.dictionary("en")
     langs = w.locales(c)
-    extras = {
-        "zu": "Zulu",
-        "xh": "Xhosa",
-        "yo": "Yoruba",
-        "ig": "Igbo",
-        "ak": "Akan",
-        "gd": "Scottish Gaelic",
-        "cy": "Welsh",
-        "mi": "Māori",
-        "sw": "Swahili",
-    }
     for topic, (context, icons) in w.words.items():
         items = []
         for lang in langs:
-            label = w.languages.get(lang, extras.get(lang))
+            label = language_label(lang)
             if not label or lang == "en":
                 continue
             lex = w.dictionary(
@@ -627,11 +648,21 @@ def landmarks(pack):
         }.get(c, old)
         pack.add(
             1,
-            "History",
-            "former",
-            f"Which older name was used for {w.article(c)}?",
+            "Geography" if c == "KI" else "History",
+            "island group" if c == "KI" else "former",
+            "Which island group in Kiribati includes the atoll of Tarawa?"
+            if c == "KI" else f"Which older name was used for {w.article(c)}?",
             old,
             [
+                "Phoenix Islands",
+                "Line Islands",
+                "Caroline Islands",
+                "Mariana Islands",
+                "Cook Islands",
+                "Society Islands",
+                "Tuamotu Islands",
+                "Marquesas Islands",
+            ] if c == "KI" else [
                 "Ceylon",
                 "Upper Volta",
                 "Siam",
@@ -641,7 +672,9 @@ def landmarks(pack):
                 "Ellice Islands",
                 "Basutoland",
             ],
-            f"{old} is a historical name for {w.article(c)}.",
+            "Tarawa is in the Gilbert Islands. The other two main groups in Kiribati are the Phoenix and Line Islands."
+            if c == "KI" else f"{old} is a historical name for {w.article(c)}.",
+            source="https://mfed.gov.ki/sites/default/files/2025-06/KIRIBATI%20BIODIVERSITY%20AREA%20Report%20-%20KBA%20REPORT%20FINAL.pdf#page=16" if c == "KI" else "",
         )
     if w.region[c] in ("Micronesia", "Polynesia", "Melanesia", "Caribbean") or not w.border[c]:
         reg = w.region[c]
@@ -922,7 +955,11 @@ def tasting(pack):
 
 def local_pack(c):
     pack = Pack(c)
-    assert pack.authored(1, "Culture", "story", STORIES[c])
+    story_source = {
+        "AF": "https://whc.unesco.org/document/222817",
+        "NP": "https://nzhistory.govt.nz/edmund-hillary-and-tensing-norgay-reach-summit-of-everest",
+    }
+    assert pack.authored(1, "Culture", "story", STORIES[c], source=story_source.get(c, ""))
     for topic, rows in groups("extra.txt").items():
         for country, level, *row in rows:
             if c != country:
@@ -1098,6 +1135,18 @@ OVERLAP = {
 }
 
 
+GENERAL_SOURCES = {
+    "Aeroplane": "https://www.nps.gov/places/000/first-flight-landing.htm",
+    "Skin": "https://medlineplus.gov/ency/article/004014.htm",
+    "Permafrost": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/quick-facts-frozen-ground",
+    "Light-year": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+    "Mercury": "https://science.nasa.gov/mercury/facts/",
+    "Venus": "https://science.nasa.gov/venus/venus-facts/",
+    "Ganymede": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+    "Ellipse": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+}
+
+
 def general_pack():
     pack = Pack("general")
     for topic, entries in groups("general.txt").items():
@@ -1121,7 +1170,9 @@ def general_pack():
             form = q.split()[0].lower()
             if form in ("which", "what"):
                 form += "-" + topic.lower()
-            assert pack.add(level, topic, form, q, a, others, note), (item, q)
+            assert pack.add(
+                level, topic, form, q, a, others, note, source=GENERAL_SOURCES.get(a, "")
+            ), (item, q)
             if a in OVERLAP:
                 pack.rows[-1][9]["exclude"] = [names[k] for k in OVERLAP[a].split()]
     assert tuple(pack.count[i] for i in range(4)) == TARGETS

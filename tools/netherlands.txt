@@ -9,7 +9,7 @@ Kaassoufflé|Fried cheese pastry|Melted cheese in a crumbed pocket
 Kapsalon|Layered Rotterdam takeaway|Fries and shawarma under cheese
 Loempia|Fried filled roll|Vegetables in a thin crisp wrapper
 Saté|Grilled meat skewers|Indonesian roots and peanut sauce
-Bami schijf|Breaded noodle disc|Fried snack with noodles inside
+Bamischijf|Breaded noodle disc|Fried snack with noodles inside
 Eierbal|Groningen egg snack|Whole boiled egg inside ragout
 #Sweet treats|000101111112
 Stroopwafel|Syrup between thin waffles|Gouda treat warmed over a cup

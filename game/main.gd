@@ -80,7 +80,7 @@ func _ready():
 	net.rooms_changed.connect(render_rooms)
 	net.left.connect(home)
 	home()
-	if audio.enabled and not preferences.enabled("arrived"):
+	if audio.enabled and not world.reduced_motion and not preferences.enabled("arrived"):
 		preload("res://game/arrival.gd").intro(self)
 
 
@@ -990,13 +990,14 @@ func announce_turn():
 		PAPER
 	)
 	var tween = label.create_tween()
-	(
-		tween
-		. tween_property(label, "position:y", 139.0, 0.3)
-		. from(106.0)
-		. set_trans(Tween.TRANS_BACK)
-		. set_ease(Tween.EASE_OUT)
-	)
+	if not world.reduced_motion:
+		(
+			tween
+			. tween_property(label, "position:y", 139.0, 0.3)
+			. from(106.0)
+			. set_trans(Tween.TRANS_BACK)
+			. set_ease(Tween.EASE_OUT)
+		)
 	tween.tween_interval(1.25)
 	tween.tween_property(label, "modulate:a", 0.0, 0.25)
 	tween.tween_callback(label.queue_free)
@@ -1735,7 +1736,7 @@ func card(entering = true):
 		if help_ready:
 			btn(p, "50 / 50", 680, 466, 144, 48, net.command.bind("help"), MINT, 21).tooltip_text = "Remove two wrong answers once per race."
 		txt(p, action, 43, 459, 615 if help_ready else 784, 63, 21, BLUE, 0, true)
-		if not entering:
+		if not entering or world.reduced_motion:
 			return
 		p.pivot_offset = p.size * 0.5
 		(
@@ -1759,6 +1760,8 @@ func finish():
 
 
 func celebrate(dim):
+	if world.reduced_motion:
+		return
 	for i in 100:
 		var confetti = ColorRect.new()
 		confetti.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1956,11 +1959,11 @@ func show_reaction(parent, person):
 	frame(glow, Color("fff9e980"), 11, 11, 226, 226, 113)
 	if thinking:
 		glow.add_theme_stylebox_override("panel", style(Color("d5eff1"), 124, 3, 10, PAPER))
-	if streak >= 2:
+	if streak >= 2 and not world.reduced_motion:
 		var pulse = glow.create_tween().set_loops()
 		pulse.tween_property(glow, "modulate", Color(1.18, 1.16, 1), .45)
 		pulse.tween_property(glow, "modulate", Color.WHITE, .45)
-	if streak == 3:
+	if streak == 3 and not world.reduced_motion:
 		streak_burst(panel)
 	if happy:
 		for i in 7:
@@ -1971,6 +1974,8 @@ func show_reaction(parent, person):
 			star.pivot_offset = star.size * 0.5
 			var dir = Vector2.from_angle(PI * (0.89 + i * 0.2))
 			star.position = Vector2(133, 151) + dir * 127
+			if world.reduced_motion:
+				continue
 			var tw = star.create_tween().set_loops()
 			tw.tween_property(star, "scale", Vector2.ONE * 0.35, 0.36 + i * 0.035)
 			tw.tween_property(star, "scale", Vector2.ONE, 0.4)
@@ -2021,6 +2026,8 @@ func show_reaction(parent, person):
 		)
 	if show_cap:
 		txt(plate, "Get one right to take it off!", 0, 45, 276, 34, 19, PAPER)
+	if world.reduced_motion:
+		return
 	panel.pivot_offset = Vector2(155, 240)
 	panel.scale = Vector2(0.35, 0.35)
 	(
@@ -2056,6 +2063,9 @@ func animated_pet(parent, avatar, mood, wearing, pos, factor, gear = 0, look = [
 	var pet = world.animal(view, avatar)
 	world.outfit(pet, gear, look)
 	pet.pose(mood, wearing)
+	if world.reduced_motion:
+		pet._process(0.)
+		pet.set_process(false)
 	var image = TextureRect.new()
 	parent.add_child(image)
 	image.texture = view.get_texture()
@@ -2101,14 +2111,15 @@ func stamp_note(parent, index):
 	var note = frame(parent, PAPER, 1140 if parent == ui else 10, 338, 266, 308, 23, 5)
 	var mark = seal(note, 86, 8, 94, true)
 	mark.pivot_offset = mark.size * 0.5
-	mark.scale = Vector2.ONE * 1.7
-	(
-		mark
-		. create_tween()
-		. tween_property(mark, "scale", Vector2.ONE, 0.28)
-		. set_trans(Tween.TRANS_BACK)
-		. set_ease(Tween.EASE_OUT)
-	)
+	if not world.reduced_motion:
+		mark.scale = Vector2.ONE * 1.7
+		(
+			mark
+			. create_tween()
+			. tween_property(mark, "scale", Vector2.ONE, 0.28)
+			. set_trans(Tween.TRANS_BACK)
+			. set_ease(Tween.EASE_OUT)
+		)
 	txt(note, "Passport clue", 7, 104, 252, 32, 24)
 	txt(note, stamps[index].note, 14, 139, 238, 156, 20, BLUE, 1, true)
 

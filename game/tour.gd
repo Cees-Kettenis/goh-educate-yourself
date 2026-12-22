@@ -134,6 +134,7 @@ var profile = {
 	"records": {},
 	"journal": {},
 	"win_order": [],
+	"trips": [],
 	"passport_ready": false,
 	"cups": {},
 	"mistakes": [],
@@ -403,6 +404,9 @@ func start(race, code, cup = -1):
 		if not profile.origin:
 			profile.origin = code
 		profile.entry = code
+	# A confirmed restart ends the saved itinerary without counting a defeat.
+	if profile.checkpoint:
+		log_trip(profile.checkpoint, "Restarted")
 	var s = race.s
 	s.country = codes.find(code)
 	s.length = length(code) if cup < 0 else cup_length(cup)
@@ -630,6 +634,22 @@ func record(s):
 		)
 
 
+func trip_entry(s, result):
+	var t = s.tour
+	var stops = [t.code]
+	if Cup.travelling(s) and t.has("journey"):
+		stops = t.journey.map(func(i): return t.legs[i].code)
+	var player = s.players[0]
+	return {
+		"stops": stops, "cup": t.cup, "result": result,
+		"right": player.right, "total": player.total, "turn": s.round
+	}
+
+
+func log_trip(s, result):
+	profile.trips.append(trip_entry(s, result))
+
+
 func finish(s):
 	if summary:
 		return
@@ -700,7 +720,10 @@ func finish(s):
 	profile.mistakes = profile.mistakes.filter(func(m): return m.card[9].id not in t.seen)
 	profile.mistakes.append_array(t.mistakes)
 	profile.mistakes = profile.mistakes.slice(-40)
+	log_trip(s, "Won" if won else "Lost")
 	var journal = profile.journal
+	journal.current_wins = journal.get("current_wins", 0) + 1 if won else 0
+	journal.best_wins = maxi(journal.get("best_wins", 0), journal.current_wins)
 	journal.streak = maxi(journal.get("streak", 0), t.best_streak)
 	if p.get("worst_drop", 0) > journal.get("drop", 0):
 		journal.drop = p.worst_drop

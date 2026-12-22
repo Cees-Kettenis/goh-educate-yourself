@@ -74,6 +74,7 @@ func open(target = ""):
 		target = tour.suggestion()
 	code = target
 	globe = Globe.new()
+	globe.reduced_motion = g.world.reduced_motion
 	globe.create(g.ui, tour, code)
 	globe.selected.connect(select)
 	g.txt(g.ui, "World Tour", 55, 14, 460, 72, 45, PAPER, 0)
@@ -272,6 +273,8 @@ func draw_ticket():
 			g.btn(ticket, tour.WORLD, 46, 551, 524, 54, launch.bind(tour.routes.size()), MINT, 22)
 		else:
 			g.txt(ticket, hint, 0, 551, 616, 54, 21, PAPER, 1, true)
+	if g.world.reduced_motion:
+		return
 	var pop = ticket.create_tween()
 	(
 		pop
@@ -478,14 +481,18 @@ func results(dim):
 	elif r.won and t.cup < 0 and (r.first or r.rewards):
 		var complete = tour.stars(t.code).count(true) == 3
 		headline = "Three stars!" if complete else ("First victory!" if tour.profile.records.size() == 1 and r.first else "You won!")
-		var mark = g.seal(dim, 132, 271, 173, true)
-		mark.golden = complete
-		mark.pivot_offset = mark.size / 2
-		mark.scale = Vector2.ONE * 2.5
-		mark.modulate.a = 0
-		var stamp = mark.create_tween().set_parallel()
-		stamp.tween_property(mark, "modulate:a", 1., .22)
-		stamp.tween_property(mark, "scale", Vector2.ONE, .35).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		if r.first and tour.profile.records.size() == 1:
+			preload("res://game/arrival.gd").victory_passport(g, dim, complete)
+		else:
+			var mark = g.seal(dim, 132, 271, 173, true)
+			mark.golden = complete
+			if not g.world.reduced_motion:
+				mark.pivot_offset = mark.size / 2
+				mark.scale = Vector2.ONE * 2.5
+				mark.modulate.a = 0
+				var stamp = mark.create_tween().set_parallel()
+				stamp.tween_property(mark, "modulate:a", 1., .22)
+				stamp.tween_property(mark, "scale", Vector2.ONE, .35).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		g.animated_pet(dim, person.avatar, Pet.Mood.HAPPY, false, Vector2(1092, 251), .95, person.gear, person.look)
 	g.txt(p, headline, 18, 14, 690, 65, 42)
 	var subtitle = r.name + ("   •   Things unlocked" if show_items else "")
@@ -508,17 +515,20 @@ func results(dim):
 			g.flag(p, tour.codes.find(route[i]), x, 332 - width * .375, width)
 			var icon = p.get_child(-1)
 			flags.append(icon)
+			if g.world.reduced_motion:
+				continue
 			icon.modulate.a = 0.
 			icon.create_tween().tween_property(icon, "modulate:a", 1., .18).set_delay(i * .08)
 		# Replay every crossing, including detours after a failed finish.
 		var journey = t.get("journey", range(route.size()))
-		var dot = g.frame(p, GOLD, flags.front().position.x, 357, width, 6, 3)
-		var replay = dot.create_tween().set_trans(Tween.TRANS_SINE)
-		replay.tween_interval(.33)
-		for i in journey:
-			replay.tween_property(
-				dot, "position:x", flags[i].position.x, clampf(2.7 / journey.size(), .07, .34)
-			)
+		if not g.world.reduced_motion:
+			var dot = g.frame(p, GOLD, flags.front().position.x, 357, width, 6, 3)
+			var replay = dot.create_tween().set_trans(Tween.TRANS_SINE)
+			replay.tween_interval(.33)
+			for i in journey:
+				replay.tween_property(
+					dot, "position:x", flags[i].position.x, clampf(2.7 / journey.size(), .07, .34)
+				)
 	elif r.won and t.cup == tour.routes.size():
 		Keepsakes.new().podium(g, p, -1)
 	elif show_items:
@@ -570,15 +580,16 @@ func unlocked_items(panel, target, result):
 		var x = 363 + (i - (slots.size() - 1) * .5) * (width + 12) - width / 2
 		var tile = g.frame(panel, SKY, x, 177, width, 179, 22)
 		tile.pivot_offset = tile.size / 2
-		var appear = tile.create_tween()
-		appear.tween_interval(0.10 * (i + 1))
-		tile.scale = Vector2.ZERO
-		(
-			appear
-			. tween_property(tile, "scale", Vector2.ONE, 0.27)
-			. set_trans(Tween.TRANS_BACK)
-			. set_ease(Tween.EASE_OUT)
-		)
+		if not g.world.reduced_motion:
+			var appear = tile.create_tween()
+			appear.tween_interval(0.10 * (i + 1))
+			tile.scale = Vector2.ZERO
+			(
+				appear
+				. tween_property(tile, "scale", Vector2.ONE, 0.27)
+				. set_trans(Tween.TRANS_BACK)
+				. set_ease(Tween.EASE_OUT)
+			)
 		var caption = "Souvenir"
 		if slot < 0:
 			souvenir(tile, tour.codes.find(target), (width - 154) / 2, 10, .62)
@@ -750,9 +761,12 @@ func souvenir(panel, id, x, y, factor = 1.0, region = -1):
 			var d = Places.all[id]
 			toys.monument(model, {"style": d, "theme": int(d.theme)})
 		toys.flagpole(toys.group(item, Vector3(1.05, .09, -.42)), id)
-	var turn = item.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
-	turn.tween_property(item, "rotation:y", .36, 2.6)
-	turn.tween_property(item, "rotation:y", -.36, 2.6)
+	if g.world.reduced_motion:
+		toys.process_mode = Node.PROCESS_MODE_DISABLED
+	else:
+		var turn = item.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+		turn.tween_property(item, "rotation:y", .36, 2.6)
+		turn.tween_property(item, "rotation:y", -.36, 2.6)
 	var image = TextureRect.new()
 	image.texture = view.get_texture()
 	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE

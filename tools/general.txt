@@ -1,6 +1,6 @@
 #Technology
 0Keyboard|Which device has a space bar and an Enter key?|The space bar normally inserts a blank character.
-0Mouse|Which handheld computer device lets you point and double-click?|Early examples rolled on a ball instead of using an optical sensor.
+0Mouse|Which handheld computer device lets you point and double-click?|The first prototype used two wheels. Later models used a rolling ball.
 0Microphone|What captures your voice on a video call?|It converts sound waves into electrical signals.
 0Printer|You need a paper copy of a digital ticket. Which device helps?|Inkjet models spray tiny droplets onto the page.
 0Scanner|What turns a paper photograph into a digital file using light?|A flatbed model reads the image beneath a glass plate.
@@ -18,7 +18,7 @@
 3Oscilloscope|Which instrument displays changes in voltage as a trace over time?|Time usually runs along the horizontal axis.
 3Thermistor|Which electronic component changes resistance to sense temperature?|The name combines thermal and resistor.
 #Online
-0Email|Where do you use a subject line, Bcc and an attachment?|Bcc hides a recipient's address from other recipients.
+0Email|Which kind of message can have a subject line, a Bcc field and an attachment?|Bcc hides a recipient's address from other recipients.
 0Browser|What kind of application opens websites in tabs?|Firefox and Safari are examples.
 0Search engine|What kind of service indexes web pages and ranks results for a query?|Its index helps it find relevant pages quickly.
 0Emoji|What do we call small pictographs like a smiling face in a text message?|The Japanese name combines picture and character.
@@ -40,7 +40,7 @@
 #Inventions
 0Telephone|What was Alexander Graham Bell demonstrating when he called for Mr Watson in 1876?|The device transmitted intelligible speech electrically.
 0Light bulb|What did Edison and Swan develop practical incandescent versions of?|A hot filament produces the light.
-0Aeroplane|What did the Wright brothers fly at Kitty Hawk in 1903?|The first powered flight lasted about twelve seconds.
+0Aeroplane|What did the Wright brothers fly near Kitty Hawk in 1903?|Orville flew for 12 seconds on the first flight at Kill Devil Hills.
 0Bicycle|What two-wheeled vehicle had an enormous front wheel in its penny-farthing form?|The pedals drove the front wheel directly.
 0Telescope|What instrument let Galileo see four moons orbiting Jupiter?|He reported the discovery in 1610.
 0Microscope|What instrument did Robert Hooke use to study the tiny compartments in cork?|He called the compartments cells.
@@ -52,7 +52,7 @@
 1Barometer|Which weather instrument did Torricelli make with a column of mercury?|It measures atmospheric pressure.
 1Battery|What was Alessandro Volta's stack of metal discs an early example of?|His voltaic pile supplied a steady electric current.
 2Jacquard loom|Which textile machine used punched cards to control woven patterns?|The cards specified which threads to lift.
-2Sextant|What lets a sailor measure the angle between the horizon and a star?|The scale traditionally spans a sixth of a circle.
+2Sextant|What lets a sailor measure the angle between the horizon and a star?|Its name comes from its 60-degree arc, one sixth of a circle.
 2Pendulum clock|Which timekeeper did Christiaan Huygens develop using a swinging weight?|The regular swing controls the advance of the gears.
 2Cotton gin|Which machine separated seeds from fibres in textile production?|Its name uses a shortened form of engine.
 3Linotype|Which machine cast an entire line of printing type in hot metal?|Newspaper printers used it to set text rapidly.
@@ -103,8 +103,8 @@
 0Constellation|What is a named pattern of stars such as Orion called?|Its stars can be very different distances from Earth.
 0Shooting star|What is the everyday name for a streak of light from a meteor?|A small object entering the atmosphere produces the streak.
 0Solar eclipse|What do you see when the Moon passes directly between you and the Sun?|The Moon's shadow falls on part of Earth.
-0Full moon|What phase shows the entire sunlit face of Earth's natural satellite?|It occurs when the satellite is opposite the Sun in our sky.
-1Light-year|Which astronomical unit measures the distance light travels in one year?|It is about 9.46 trillion kilometres.
+0Full moon|During which phase can we see nearly all of the sunlit half of Earth’s natural satellite?|It occurs when the satellite is opposite the Sun in our sky.
+1Light-year|Which unit is the distance light travels through a vacuum in one year?|It is about 9.46 trillion kilometres.
 1Black hole|What object has an event horizon beyond which even light cannot escape?|The boundary marks the point of no return.
 1Comet|Which icy visitor can grow a tail when it approaches the Sun?|Gas and dust escape as its ice warms.
 1Supernova|What is the explosive death of a massive star called?|The explosion can briefly outshine a galaxy.
@@ -119,7 +119,7 @@
 0Heart|Which organ pumps blood around your body?|Its four chambers keep blood moving through two linked circuits.
 0Lungs|Which organs exchange oxygen and carbon dioxide in tiny air sacs?|The air sacs are called alveoli.
 0Brain|Which organ inside your skull coordinates thought and movement?|Networks of nerve cells process information.
-0Skin|What is the largest organ of the human body by surface area?|It forms a protective barrier around the body.
+0Skin|Which organ covers your body and has an outer layer called the epidermis?|The epidermis forms a barrier that helps keep germs out and moisture in.
 0Tongue|Which muscular organ helps move food around the mouth and form words?|Its surface also carries many taste buds.
 0Iris|What is the coloured ring around the pupil called?|Its muscles adjust how much light enters the eye.
 0Ribs|Which curved bones form a protective cage around the chest?|Most people have twelve pairs.
@@ -149,9 +149,9 @@
 0Aluminium|What lightweight metal is widely used for drinks cans and kitchen foil?|A thin oxide layer protects the surface.
 1Nitrogen|Which gas makes up about 78 percent of Earth's dry atmosphere?|Its molecules normally contain two atoms.
 1Sodium|Which metal combines with chlorine to make ordinary table salt?|Its chemical symbol is Na.
-1Silver|Which element with the symbol Ag has the highest electrical conductivity of any metal?|Its Latin name is argentum.
+1Silver|Which metal has the highest electrical conductivity at room temperature?|Its symbol, Ag, comes from the Latin word argentum.
 1Silicon|Which element forms the basis of most computer chips?|It is a semiconductor whose electrical properties can be controlled.
-1Calcium|Which element gives its name to the carbonate in limestone and chalk?|The same compound occurs in many seashells.
+1Calcium|Which metal combines with carbonate ions to form the main mineral in chalk?|The same compound occurs in many seashells.
 1Neon|Which noble gas gives classic illuminated signs a red-orange glow?|Electric current excites the gas in a sealed tube.
 2Tungsten|Which element has the symbol W and an exceptionally high melting point?|The symbol comes from the name wolfram.
 2Potassium|Which element uses the symbol K, from the Latinised name kalium?|Its ions help nerve cells send signals.
@@ -175,7 +175,7 @@
 1Convection|Which process transfers heat as warm fluid rises and cooler fluid sinks?|Moving fluid carries energy with it.
 2Doppler effect|Why does an ambulance siren sound lower after it passes you?|Relative motion changes the frequency you hear.
 2Sublimation|What is the direct change from solid to gas called?|Dry ice changes this way at normal atmospheric pressure.
-2Diffraction|What is the spreading of waves as they pass through a narrow opening called?|The effect is strongest when the opening is close to a wavelength wide.
+2Diffraction|What is the spreading of waves as they pass through a narrow opening called?|For a fixed wavelength, narrowing the gap makes the waves spread out more.
 2Resonance|What happens when a repeated push matches a swing's natural rhythm?|Energy builds up and the swing goes higher.
 3Capillary action|What draws water up the narrow gaps in a paper towel?|Attraction to the fibres helps liquid climb against gravity.
 3Piezoelectricity|What allows a quartz crystal to generate a voltage when squeezed?|Pressure shifts electric charges in the crystal.
@@ -212,7 +212,7 @@
 0Pelican|Which waterbird scoops fish into a large pouch beneath its bill?|Water drains away before the bird swallows.
 0Kiwi|Which flightless bird has nostrils near the tip of its long bill?|It probes the soil for small prey.
 1Kingfisher|Which brightly coloured bird often dives from a perch to catch small fish in streams?|Its straight bill helps it seize prey.
-1Albatross|Which ocean traveller includes the species with the longest wingspan of any living bird?|The wandering species can span over three metres.
+1Albatross|Which group of seabirds includes the bird with the longest wingspan?|A wandering albatross can spread its wings more than three metres wide.
 1Cuckoo|Which bird gives its name to a clock and often lays eggs in other birds' nests?|The common species is a brood parasite.
 1Peregrine falcon|Which bird reaches extraordinary speeds in a hunting dive called a stoop?|It folds its wings close to reduce drag.
 1Toucan|Which rainforest bird uses its enormous colourful bill to release body heat?|Changing blood flow lets the bill act as a radiator.
@@ -282,7 +282,7 @@
 0Earthquake|What results when rocks suddenly slip along a fault and shake the ground?|Released energy travels as seismic waves.
 0Glacier|What slowly moving mass of ice forms from layers of compacted snow?|Its weight causes the ice to deform and flow.
 0Tsunami|What series of large sea waves can follow a sudden movement of the seabed?|The waves grow taller in shallow coastal water.
-0Fossil|What do we call a preserved trace or remain of ancient life in rock?|Even a footprint can be preserved this way.
+0Fossil|What do we call the remains or traces of ancient life preserved in rock?|Even a footprint can be preserved this way.
 0Delta|What landform builds up when a river drops sediment at its mouth?|The river often divides into smaller channels.
 0Geyser|What kind of hot spring periodically shoots water and steam into the air?|Pressure builds in an underground water system.
 0Canyon|What deep valley with steep walls can a river carve over millions of years?|Flowing water carries away pieces of rock.
@@ -292,7 +292,7 @@
 1Magma chamber|Where can molten rock accumulate beneath a volcano?|It can feed eruptions through fractures in the rock.
 1Continental shelf|What submerged edge of a continent slopes gently into the sea?|It ends where the seafloor begins a steeper descent.
 2Caldera|What large basin forms when the top of a volcano collapses after an eruption?|A lake may fill the depression.
-2Permafrost|What ground stays at or below zero degrees Celsius for at least two consecutive years?|Its surface layer may thaw each summer.
+2Permafrost|What ground stays at or below zero degrees Celsius for at least two consecutive years?|The active layer above it can thaw in summer and freeze again in winter.
 2Moraine|What ridge of debris is deposited by a glacier?|The material can range from fine sediment to boulders.
 3Karst|What landscape of sinkholes and caves forms as water dissolves limestone?|Streams in these landscapes often flow underground.
 3Oxbow lake|What crescent-shaped body of water forms when a river cuts off a bend?|Sediment eventually seals the old channel at both ends.
@@ -476,7 +476,7 @@
 2Biathlon|Which Winter Olympic sport combines cross-country skiing and rifle shooting?|Missed targets usually cost time or extra distance.
 2Squash|Which racket sport uses a small rubber ball and a front wall with a tin along the bottom?|Hitting the tin puts the ball out of play.
 2Ski jumping|In which winter sport are competitors judged on both flight distance and landing style?|A traditional landing is called a telemark.
-2Archery|Which Olympic sport uses a recurve bow at a distance of 70 metres?|A central gold circle scores ten points.
+2Archery|Which Olympic sport uses a recurve bow at a distance of 70 metres?|The inner gold ring scores ten points and the outer gold ring scores nine.
 3Modern pentathlon|Which Olympic sport traditionally combined fencing, swimming, riding, running and shooting?|An obstacle course was selected to replace riding after Paris 2024.
 3Sepak takraw|Which sport sends a woven ball over a net using kicks and headers?|Players can use spectacular overhead kicks to spike the ball.
 3Kabaddi|In which team sport does a raider cross the centre line to tag defenders and return?|Defenders score by stopping the raider from getting back.
@@ -485,7 +485,7 @@
 0Scrabble|In which game can letter tiles cover a triple word score square?|Players build connected words on a grid.
 0Dominoes|Which game uses rectangular tiles with two ends marked by dots?|The dots on the tiles are called pips.
 0Jenga|Which game involves pulling wooden blocks from a tower and stacking them on top?|The tower grows taller and less stable.
-0Monopoly|In which game do you collect rent and pass Go?|A property set lets its owner build houses under the standard rules.
+0Monopoly|In which game do you collect rent and pass Go?|Under the standard rules, you need a complete colour group before you can build houses.
 0Bingo|In which game do players mark called numbers on cards to complete a pattern?|The winning pattern is set before the round.
 0Sudoku|Which puzzle normally asks you to place digits 1 to 9 in rows, columns and boxes?|Each digit appears once in each group.
 0Snakes and Ladders|Which board game sends you up a rung or down a slippery reptile?|Older versions of the game were played in India.
@@ -545,42 +545,42 @@
 #Everyday maths
 012|How many eggs are in a dozen?|A dozen is two groups of six.
 060|How many minutes are in one hour?|Each minute contains another sixty seconds.
-050|A jacket costs 100 before a half-price sale. What is the sale price?|Halving the original price gives the discount price.
+050|A jacket costs 100 before a half-price sale. What is the sale price?|Half of 100 is 50, so you pay 50 and save 50.
 024|How many hours make up three eight-hour shifts?|Three times eight covers a full day.
 0100|How many centimetres make one metre?|The prefix centi means one hundredth.
 0365|How many days are in an ordinary non-leap year?|February has 28 days in that year.
 090|How many degrees are in a right angle?|It is a quarter of a full turn.
-010|Five friends split 50 sweets equally. How many does each get?|Divide the total by the number of friends.
-115|How much is a 20 percent tip on a bill of 75?|One fifth of the bill is the tip.
-136|A square garden has sides of six metres. What is its area in square metres?|Multiply the side length by itself.
+010|Five friends split 50 sweets equally. How many does each get?|50 sweets divided equally among 5 friends gives 10 each.
+115|How much is a 20 percent tip on a bill of 75?|20% is one fifth. Dividing 75 by 5 gives a tip of 15.
+136|A square garden has sides of six metres. What is its area in square metres?|The garden covers 6 × 6 = 36 square metres.
 145|How many minutes are in three quarters of an hour?|Each quarter lasts fifteen minutes.
 1180|In flat geometry, how many degrees do the three interior angles of a triangle total?|The angles together make a straight angle.
 116|A recipe uses four eggs for six people. How many eggs serve 24 at the same rate?|Four times as many people need four times as many eggs.
-272|A car travels 120 kilometres in 100 minutes. What is its average speed in km/h?|It travels 1.2 kilometres per minute.
-2144|What is the smallest square number divisible by both 16 and 9?|The numbers share no prime factor, so multiply them.
+272|A car travels 120 kilometres in 100 minutes. What is its average speed in km/h?|120 ÷ 100 gives 1.2 kilometres per minute. Multiply by 60 to get 72 km/h.
+2144|What is the smallest positive square number divisible by both 16 and 9?|Their smallest positive common multiple is 16 × 9 = 144, which is 12 squared.
 225|A price falls from 80 to 60. What percentage was taken off?|The decrease is one quarter of the original price.
-228|Eight people each shake every other person's hand once. How many handshakes occur?|Multiply eight by seven and divide by two to avoid double counting.
-3120|How many different ways can five friends stand in a line?|Multiply five by four by three by two by one.
+228|Eight people each shake every other person's hand once. How many handshakes occur?|8 × 7 counts each handshake twice, once for each person. Halve 56 to get 28.
+3120|How many different ways can five friends stand in a line?|There are five choices for the first spot, then four for the next. 5 × 4 × 3 × 2 × 1 = 120.
 321|How many dots are there on all six faces of a standard die combined?|The three opposite pairs each add to seven.
-335|How many ways can you choose three people from seven if order does not matter?|Divide seven times six times five by the six orders of each group.
+335|How many ways can you choose three people from seven if order does not matter?|7 × 6 × 5 gives 210 ordered choices. Each trio appears in six orders, so 210 ÷ 6 = 35.
 #Shapes
 0Triangle|Which flat shape has three straight sides?|Joining three non-collinear points makes one.
 0Square|Which flat shape has four equal sides and four right angles?|Its two diagonals are equal in length.
 0Circle|What shape has every point on its edge the same distance from a centre?|That distance is called the radius.
 0Cube|Which solid has six identical square faces?|A standard game die has this shape.
-0Sphere|What is the geometric shape of a perfectly round ball?|Every surface point is equally far from its centre.
+0Sphere|What is the geometric name for the surface of a perfectly round ball?|Every surface point is equally far from its centre.
 0Cylinder|What solid has two parallel circular ends like a straight drinks can?|The curved side unrolls into a rectangle.
 0Cone|Which solid has a circular base and narrows to a single point?|An ice cream wafer often takes this shape.
 0Hexagon|What six-sided shape is repeated in a honeycomb?|Regular versions fit together without gaps.
 1Pentagon|What is the name of a five-sided polygon?|Its interior angles total 540 degrees.
 1Octagon|Which eight-sided shape is used for standard stop signs?|The shape makes it recognisable even from behind.
-1Ellipse|What shape describes a planet's ideal orbit around the Sun?|The Sun lies at one of its two foci.
+1Ellipse|What shape does Kepler’s first law give for a planet’s orbit around the Sun?|The Sun lies at one of its two foci.
 1Rhombus|Which quadrilateral has four equal sides but need not have right angles?|Opposite angles are equal.
 1Tetrahedron|Which solid has exactly four triangular faces?|The regular version is used as a four-sided die.
 2Dodecahedron|Which regular solid has twelve pentagonal faces?|Three pentagons meet at each vertex.
 2Icosahedron|Which regular solid has twenty triangular faces?|Five equilateral triangles meet at each corner.
 2Torus|What is the mathematical name for the surface of a ring doughnut?|It has one hole through the middle.
-2Parabola|What curve describes an ideal projectile's path in uniform gravity without air resistance?|Its reflective properties also make it useful in satellite dishes.
+2Parabola|A ball is thrown at an angle of 45°. What curve does it trace in uniform gravity without air resistance?|Its reflective properties also make it useful in satellite dishes.
 3Möbius strip|What one-sided surface can you make by giving a paper strip a half turn and joining its ends?|A pencil can trace its entire surface without crossing an edge.
 3Hyperbola|Which conic section has two separate branches approaching straight lines?|The lines are called asymptotes.
 3Octahedron|Which regular solid looks like two square pyramids joined at their bases?|It has eight triangular faces.
@@ -718,7 +718,7 @@
 0Duet|What do you call a piece written for two performers?|The performers might sing together or play different instruments.
 0Chorus|Which section of a pop song usually repeats the same lyrics after each verse?|It often contains the most memorable hook.
 0Conductor|Who stands in front of an orchestra and uses gestures to guide the players?|A raised hand can cue a section to begin playing.
-1Octave|What interval separates a note from the next higher note with the same letter name?|The higher frequency is twice the lower one.
+1Octave|What interval separates two notes when the higher note has twice the frequency of the lower one?|On a piano, the distance from one C to the next higher C is one octave.
 1Rest|Which symbol in sheet music tells the player to stay silent for a set length of time?|Different shapes show how many beats of silence to count.
 1Chord|What do you call several different notes played together as a harmonic unit?|A basic major triad has three distinct notes.
 1Crescendo|Which instruction asks musicians to get gradually louder?|A widening wedge below the notes can mark this change.

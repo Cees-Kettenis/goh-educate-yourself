@@ -82,6 +82,9 @@ func room(game):
 	outfit(pet, profile.gear, profile.look)
 	pet.position = Vector3(0, .1, 1.8)
 	pet.greeting = true
+	if g.world.reduced_motion:
+		pet._process(0.)
+		pet.set_process(false)
 	pet.scale = Vector3.ONE * 1.22
 	plant(-2.85, -1.)
 	plant(3.14, -1.)
@@ -267,6 +270,13 @@ func podium(game, panel, region):
 			var cup = group(pet.body, Vector3(0, .1, .97))
 			cup.scale = Vector3.ONE * .34
 			trophy(cup, region)
+			if g.world.reduced_motion:
+				cup.position = Vector3(0, 1.46, .85)
+				pet.champion = true
+				pet.elapsed = 1.3
+				pet._process(0.)
+				pet.set_process(false)
+				continue
 			var lift = cup.create_tween().set_trans(Tween.TRANS_SINE)
 			lift.tween_interval(.32)
 			lift.tween_property(cup, "position", Vector3(0, 1.46, .85), .68)
@@ -274,6 +284,9 @@ func podium(game, panel, region):
 		else:
 			pet.greeting = true
 			pet.rotation.y = .41 if i == 1 else -.41
+		if g.world.reduced_motion:
+			pet.set_process(false)
+			continue
 		var rise = base.create_tween().set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		rise.tween_property(base, "position:y", 0., .62).from(-3.).set_delay(
 			.11 * (players.size() - i - 1)

@@ -1,5 +1,5 @@
 #Flags
-FM|1|What do the four white stars on this flag represent?|The four states|Four seasons|Four languages|Four oceans|Each star represents one state in the federation.
+FM|1|What do the four white stars on this flag represent?|The four states|Four seasons|Four languages|Four oceans|The four states are Chuuk, Kosrae, Pohnpei and Yap.
 NR|2|What does the gold line above the white star represent?|The equator|A shipping lane|A beach|A mountain range|The star sits below the line because the island lies south of the equator.
 MH|2|The orange and white bands represent which pair of island chains?|Ralik and Ratak|Gilbert and Phoenix|Windward and Leeward|Society and Cook|Ralik means sunset and Ratak means sunrise.
 TV|1|Why are the nine stars arranged in this particular pattern?|They map the islands|They show a constellation|They follow a trade route|They mark wind directions|The flag shows the relative positions of Tuvalu's islands.
@@ -8,7 +8,7 @@ LR|2|What do the eleven stripes on Liberia's flag commemorate?|Independence sign
 VC|1|What do the green diamonds recall in the nickname for these islands?|Gems of the Antilles|Islands of fire|Spice islands|Windward sails|The three gems form a V for Vincent.
 SB|1|What does the diagonal yellow stripe represent?|Sunshine|A road|A volcano|An ocean current|The gold band lies between blue for sea and green for land.
 BB|1|Why does the trident on this flag have a broken shaft?|A break with colonial rule|A hurricane|A naval defeat|A coral reef|The broken trident was chosen for the independence flag in 1966.
-AG|1|What does the rising sun on the flag of Antigua and Barbuda symbolise?|A new era|Seven islands|A summer harvest|A royal crown|The design looks forward to a new chapter in the islands' history.
+AG|1|What does the rising sun on the flag of Antigua and Barbuda symbolise?|A new era|Seven islands|A summer harvest|A royal crown|The rising sun marks a new era. The blue below it represents hope.
 DM|2|What do the ten stars around the parrot stand for?|Parishes|Rivers|Islands|Volcanoes|Dominica is divided into ten parishes.
 LS|1|What is the black object at the centre of this flag?|A traditional hat|A mountain|A shield|A musical instrument|The conical Basotho hat is called a mokorotlo.
 BS|1|What does the band of gold between two aquamarine stripes stand for?|Sandy beaches|Gold mines|Sunrise|Sugar fields|The turquoise bands represent the waters surrounding the islands.
@@ -16,18 +16,18 @@ GY|2|What do the white edges of the Golden Arrowhead represent?|Rivers|Snow|Clou
 WS|1|Which constellation appears on this flag?|Southern Cross|Orion|Cassiopeia|Leo|Five white stars depict the constellation also known as Crux.
 MV|1|What does the green rectangle on this flag symbolise?|Peace and prosperity|Rice fields|A naval fleet|The equator|The white crescent inside the rectangle represents Islam.
 BT|1|What is the dragon on Bhutan's flag holding in its claws?|Jewels|Flowers|Arrows|Scrolls|The jewels symbolise the wealth and security of the country.
-KI|2|What does the wavy area below the rising sun represent?|Pacific Ocean|Rain clouds|Ice sheets|Mountain ranges|The islands are spread over an immense area of the Pacific.
+KI|2|What does the wavy area below the rising sun represent?|Pacific Ocean|Rain clouds|Ice sheets|Mountain ranges|The waves depict the Pacific. The three white stripes stand for the Gilbert, Line and Phoenix island groups.
 GM|2|Which feature is represented by the central blue band?|A river|A mountain range|A railway|The night sky|The Gambia River runs through the country towards the Atlantic.
-GD|1|What do the six stars on the outer border originally represent?|Six parishes|Six mountains|Six spices|Six ships|A seventh star occupies the centre of the flag.
-TL|2|What does the white star represent on the flag of Timor-Leste?|A guiding light|A volcano|A single island|A royal family|The star is described as a light that guides the people.
+GD|1|What do the six stars along the red border of Grenada’s flag represent?|Six parishes|Six mountains|Six spices|Six ships|The centre star represents St George’s, the capital.
+TL|2|What does the white star represent on the flag of Timor-Leste?|A guiding light|A volcano|A single island|A royal family|The white star stands for peace and a light to guide the people.
 #History
 AG|3|Which crop was processed at Betty's Hope using two large windmills?|Sugar cane|Cocoa|Cotton|Coffee|The surviving mills recall the plantation's history of enslaved labour.
 AT|3|Which treaty formally restored Austrian sovereignty in 1955?|Austrian State Treaty|Treaty of Rome|Treaty of Paris of 1783|Treaty of Tordesillas|The agreement was signed at the Belvedere in Vienna.
-BS|3|Which settlement was the first capital of The Bahamas before Nassau?|Charles Town|Freeport|Alice Town|Dunmore Town|Charles Town was rebuilt and renamed Nassau in the 1690s.
+BS|3|What was Nassau called before it was renamed in the 1690s?|Charles Town|Freeport|Alice Town|Dunmore Town|Charles Town was rebuilt and renamed Nassau in the 1690s.
 BB|3|Which Barbados uprising of 1816 takes its name from an enslaved ranger?|Bussa's Rebellion|Baptist War|Morant Bay Rebellion|Demerara Rebellion|Bussa helped organise resistance on the Bayley's plantation.
 BE|3|In which city did the Belgian Revolution begin after an opera performance in 1830?|Brussels|Bruges|Antwerp|Ghent|The performance took place at the Théâtre de la Monnaie.
 BT|3|Who became Bhutan's first hereditary king in 1907?|Ugyen Wangchuck|Jigme Dorji Wangchuck|Jigme Singye Wangchuck|Jigme Khesar Namgyel|The ceremony took place at Punakha Dzong.
-BW|3|What was the colonial capital of Bechuanaland, located outside today's Botswana?|Mafeking|Francistown|Gaborone|Kasane|The administration moved to Gaborone just before independence.
+BW|3|Which town in present-day South Africa was the administrative centre of the Bechuanaland Protectorate?|Mafeking|Francistown|Gaborone|Kasane|The administration moved to Gaborone just before independence.
 KM|3|Which island remained under French administration when the other three became independent in 1975?|Mayotte|Anjouan|Mohéli|Grande Comore|The four islands had been administered together by France.
 CZ|3|What was the peaceful 1989 transition from communist rule in Czechoslovakia called?|Velvet Revolution|Carnation Revolution|Rose Revolution|Orange Revolution|Student protests and mass demonstrations helped bring about the transition.
 DJ|3|Which inland capital did the railway from Djibouti reach in 1917?|Addis Ababa|Nairobi|Kampala|Khartoum|The line gave Ethiopia a rail connection to the coast.
@@ -44,7 +44,7 @@ IT|3|Which city was the first capital of the unified Kingdom of Italy in 1861?|T
 CI|3|Who became the first president of independent Côte d'Ivoire?|Félix Houphouët-Boigny|Léopold Senghor|Kwame Nkrumah|Sékou Touré|He led the country from independence in 1960 until 1993.
 KI|3|Which raised coral island was known as Ocean Island during the phosphate mining era?|Banaba|Tarawa|Kiritimati|Abaiang|Many Banabans were resettled on Rabi Island in Fiji.
 LA|3|Which kingdom founded by Fa Ngum is remembered as the Land of a Million Elephants?|Lan Xang|Ayutthaya|Majapahit|Pagan|Fa Ngum founded the kingdom in the fourteenth century.
-LR|3|Which settlement joined Liberia as a county after a brief period as a separate republic in 1857?|Maryland|Bong|Nimba|Grand Gedeh|The former Republic of Maryland was centred on Cape Palmas.
+LR|3|Which short-lived republic around Cape Palmas became a county of Liberia in 1857?|Maryland|Bong|Nimba|Grand Gedeh|The former Republic of Maryland was centred on Cape Palmas.
 MH|3|Which atoll gave its name to the two-piece swimsuit unveiled in 1946?|Bikini|Majuro|Kwajalein|Jaluit|The designer borrowed the name just after a nuclear test at the atoll.
 FM|3|Which dynasty ruled from Nan Madol before the rise of the Nahnmwarki system?|Saudeleur|Tuʻi Tonga|Kamehameha|Pomare|Oral tradition links the end of Saudeleur rule to Isokelekel.
 MM|3|What was the last royal capital of Burma before British annexation in 1885?|Mandalay|Yangon|Bagan|Naypyidaw|King Thibaw was sent into exile after the fall of the city.
@@ -53,7 +53,7 @@ PW|3|Which island was the site of a major 1944 battle over an airfield in Palau?
 PS|3|Which historic city contains the archaeological mound of Tell es-Sultan?|Jericho|Hebron|Bethlehem|Nablus|The mound preserves evidence of very early permanent settlement.
 PG|3|At which highland site did ancient farmers dig extensive drainage channels?|Kuk|Port Moresby|Rabaul|Lae|Evidence at Kuk records thousands of years of wetland cultivation.
 KN|3|Which US founding figure was born on Nevis?|Alexander Hamilton|Benjamin Franklin|John Adams|James Madison|His early years were spent in the Caribbean.
-LC|3|Which field brought Saint Lucian scholar Arthur Lewis his 1979 international prize?|Economics|Chemistry|Medicine|Physics|He shared the economics award for research on development.
+LC|3|In which field did Saint Lucia’s Arthur Lewis share the 1979 prize with Theodore Schultz?|Economics|Chemistry|Medicine|Physics|He shared the economics award for research on development.
 VC|3|Which Garifuna leader resisted British expansion on Saint Vincent in the 1790s?|Joseph Chatoyer|Tacky|Bussa|Cuffy|Chatoyer is commemorated on National Heroes Day.
 SC|3|Which remote Seychelles atoll is famous for its large wild population of giant tortoises?|Aldabra|Mahé|Praslin|La Digue|Aldabra shelters a large wild population of giant tortoises.
 SB|3|Which island was the focus of a six-month Allied campaign that began in August 1942?|Guadalcanal|Malaita|Choiseul|Makira|Control of Henderson Field was an important objective.
@@ -100,7 +100,7 @@ GM|1|What kind of instrument is the Mandinka kora?|A string instrument|A bell|A 
 GM|0|What do visitors look for in the trees at Abuko Nature Reserve?|Monkeys|Polar bears|Kangaroos|Llamas|Red colobus monkeys live in the reserve's woodland.
 GM|2|What does the Wassu archaeological site contain?|Stone circles|Pyramids|Rock churches|Roman baths|Wassu is part of the Stone Circles of Senegambia World Heritage site.
 GM|1|Which crop was long at the heart of The Gambia's export economy?|Groundnuts|Tea|Olives|Cranberries|Groundnuts are also called peanuts and are pressed for oil.
-LR|1|Who became Africa's first elected female head of state in 2006?|Ellen Johnson Sirleaf|Wangari Maathai|Joyce Banda|Graça Machel|She was elected in 2005 and took office the following January.
+LR|1|Who won Liberia’s 2005 presidential election and took office in 2006?|Ellen Johnson Sirleaf|Wangari Maathai|Joyce Banda|Graça Machel|She was elected in 2005 and took office the following January.
 LR|0|What did the Firestone plantation at Harbel grow for the tyre industry?|Rubber|Tea|Cocoa|Olives|Latex is tapped from the trees and processed into rubber.
 LR|2|Which forest national park in southeastern Liberia is known for pygmy hippos?|Sapo|Serengeti|Kruger|Etosha|Sapo protects a large area of Upper Guinean rainforest.
 LR|1|Which name did European traders use for this coast because of its melegueta pepper?|Grain Coast|Gold Coast|Ivory Coast|Skeleton Coast|The pepper seeds were traded as grains of paradise.
@@ -137,7 +137,7 @@ MV|1|What provides the rhythm in a bodu beru performance?|Large drums|Glass bell
 WS|0|What is a Samoan umu used for?|Cooking on hot stones|Weaving cloth|Catching fish|Steering a canoe|Food is covered with leaves while it cooks.
 WS|2|Which author lived at Vailima and is buried on Mount Vaea?|Robert Louis Stevenson|Mark Twain|Charles Dickens|Herman Melville|The author of Treasure Island spent his final years in Samoa.
 WS|1|What did Samoa skip in December 2011 to align its week with major trading partners?|An entire calendar day|A national election|A census|A whole month|Thursday 29 December was followed by Saturday 31 December.
-SB|1|Which island contains the vast freshwater Lake Tegano?|Rennell|Guadalcanal|Malaita|Makira|The lake occupies a former lagoon on a raised coral atoll.
+SB|1|Which island is home to Lake Tegano, a former lagoon?|Rennell|Guadalcanal|Malaita|Makira|Underground passages connect the lake to the sea, making its water slightly salty.
 SB|0|What do traditional Solomon Islands panpipe ensembles blow across?|Bamboo tubes|Stone bowls|Metal strings|Animal hides|Different tube lengths produce different pitches.
 PG|0|What are the elaborate gatherings known as sing-sings famous for?|Costumes and dancing|Camel races|Snow sculptures|Ice skating|Communities gather to share music, dress and performances.
 PG|1|Which widely spoken language developed as a contact language in Papua New Guinea?|Tok Pisin|Swahili|Bislama|Tagalog|It is used in broadcasting, parliament and daily conversation.
@@ -146,7 +146,7 @@ VC|2|Which marine park in the Grenadines is known for its sea turtles?|Tobago Ca
 SS|0|What was the result of South Sudan's 2011 referendum?|Independence|Joining Kenya|Restoring a monarchy|Moving the capital|Voters overwhelmingly chose separation from Sudan.
 SS|1|Which animal holds particular cultural importance among Dinka pastoralists?|Cattle|Reindeer|Alpacas|Camels|Herds play a role in livelihoods, marriage customs and personal names.
 SL|1|What is the main purpose of the Tacugama sanctuary near Freetown?|Protecting chimpanzees|Raising horses|Breeding penguins|Growing orchids|The sanctuary cares for rescued western chimpanzees.
-SL|2|What kind of relic is the famous Sapi-Portuguese saltcellar made from?|Carved ivory|Fired clay|Woven reeds|Blown glass|Sapi artists made elaborate objects for European patrons around 1500.
+SL|2|What material did Sapi artists use to make ornate saltcellars for Portuguese patrons?|Carved ivory|Fired clay|Woven reeds|Blown glass|Sapi artists made elaborate objects for European patrons around 1500.
 #World cities
 US|0|Which city has five boroughs including Brooklyn and Queens?|New York|Chicago|Los Angeles|Boston|The five boroughs united in 1898.
 AE|0|Where would you find the Burj Khalifa?|Dubai|Abu Dhabi|Sharjah|Ajman|The skyscraper opened in 2010.

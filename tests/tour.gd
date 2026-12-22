@@ -61,6 +61,8 @@ func save_and_resume():
 	after.rng.seed = 747
 	assert(after.profile.records.has("MY") and not after.profile.checkpoint)
 	assert(after.profile.mistakes.size() == 1)
+	assert(after.profile.trips.size() == 1 and after.profile.trips.front().stops == ["MY"])
+	assert(after.profile.journal.best_wins == 1)
 	var trip = Race.new()
 	assert(after.start(trip, "SG"))
 	play(trip)
@@ -163,6 +165,12 @@ func rival_first():
 	assert(t.start(replay, "MY"))
 	finish_on(replay, 1)
 	assert(t.profile.records == saved)
+	assert(t.profile.journal.current_wins == 0 and t.profile.journal.best_wins == 1)
+	assert(t.profile.trips.map(func(trip): return trip.result) == ["Lost", "Won", "Lost"])
+	assert(t.start(Race.new(), "MY"))
+	assert(t.start(Race.new(), "SG"))
+	assert(t.profile.trips.back().result == "Restarted" and t.profile.trips.back().stops == ["MY"])
+	assert(t.profile.runs == 3)
 	for c in ["SG", "ID", "TH"]:
 		t.profile.records[c] = saved.MY.duplicate(true)
 	assert(not t.cup_open(0))

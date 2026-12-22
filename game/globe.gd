@@ -35,6 +35,7 @@ var tour
 var current = ""
 var longitude = 0.0
 var latitude = 0.0
+var reduced_motion = false
 var travel: Tween
 var dragged = 0.0
 var down = false
@@ -130,7 +131,7 @@ func fly(code, animate = true):
 	lookup.update(colours)
 	destination = surface(centres[code])
 	pin.position = destination
-	if not animate or previous == "" or previous == code:
+	if reduced_motion or not animate or previous == "" or previous == code:
 		centre(pin.position)
 		return
 
@@ -258,7 +259,8 @@ func stop_travel():
 
 
 func _process(delta):
-	elapsed += delta
+	if not reduced_motion:
+		elapsed += delta
 	pin.global_basis = Basis(Vector3.FORWARD, -.35)
 	pin.scale = Vector3.ONE * (.96 + .06 * sin(elapsed * 4.0)) * cam.size / SIZE
 
@@ -306,6 +308,8 @@ func _gui_input(event):
 
 
 func reveal_region(countries):
+	if reduced_motion:
+		return
 	# Leave the status palette untouched. Only the rendered copy pulses.
 	var flash = create_tween()
 	flash.tween_method(highlight.bind(countries), 0., 1., .48)

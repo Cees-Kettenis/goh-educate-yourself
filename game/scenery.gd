@@ -1,5 +1,5 @@
 extends "res://game/toys.gd"
-## Populate the strip players see along the route. The same board gets the same scenery.
+## Populate the route first, then the open countryside. The same board gets the same scenery.
 var rng = RandomNumberGenerator.new()
 var shores: Array[PackedVector2Array] = []
 var occupied = []
@@ -9,6 +9,7 @@ var trim: Array
 var climate = ""
 var scene_order = []
 var code = ""
+var countryside_sites = []
 var houses_built = 0
 var house_offset = 0
 
@@ -63,10 +64,112 @@ func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
 		scatter(points, unit, 10, .93, village)
 	scatter(points, unit, 3 if climate == "dust" else 2, .66, grove)
 	scatter(points, unit, 1, .31, ground_cover)
+	# Keep the same coastal selection and animated scenes for saved layouts.
+	var previous = rng.state
+	countryside(points, unit, shared_coast != null)
+	rng.state = previous
 	batch(self)
 	coast(points, unit, shared_coast)
 	for i in local_sites.size():
 		local_scene(local_sites[i], i)
+
+
+func countryside(points, unit, cup):
+	# Sample the entire island. Jitter breaks up straight rows, while the
+	# spacing keeps neighbouring patches separate on the overview.
+	var bounds = Rect2(shores[0][0], Vector2.ZERO)
+	for ring in shores:
+		for vertex in ring:
+			bounds = bounds.expand(vertex)
+	var spacing = maxf(2.85, sqrt(bounds.get_area() / (110. if cup else 570.)))
+	var patch_scale = clampf(spacing / 2.85, 1., 1.85)
+	for row in ceili(bounds.size.y / spacing):
+		for col in ceili(bounds.size.x / spacing):
+			var radius = 1.04 * patch_scale
+			var pos = null
+			for attempt in 3:
+				var offset = Vector2(rng.randf_range(.08, .92), rng.randf_range(.08, .92))
+				var site = bounds.position + (Vector2(col, row) + offset) * spacing
+				var candidate = Vector3(site.x, 0, site.y)
+				if inland(candidate, radius) and clear(candidate, radius, points, unit):
+					pos = candidate
+					break
+			if pos == null:
+				continue
+			var patch = group(self, pos)
+			patch.rotation.y = rng.randf_range(-.8, .8)
+			patch.scale = Vector3.ONE * rng.randf_range(.92, 1.18) * patch_scale
+			var roll = rng.randf()
+			if roll < .14 and not cup and houses_built + 2 <= 2 * ceili((points.size() - 1) / 10.):
+				village(patch)
+			elif roll < .34:
+				low_hills(patch)
+			elif roll < .51 and climate not in ["dust", "snow"]:
+				if code == "NL":
+					tulips(patch)
+				else:
+					terraces(patch, climate == "leaves")
+			elif climate == "dust" and roll < .8:
+				ground_cover(patch)
+			else:
+				cluster(patch, rng.randi_range(2, 4), false)
+			occupied.append([pos, radius])
+			countryside_sites.append([pos, radius])
+	# Small islands often fall between grid samples. Try one tree at the
+	# centre of each empty island, keeping the same road and shore checks.
+	if not cup and countryside_sites.size() < 4:
+		for ring in shores:
+			var bounds_local = Rect2(ring[0], Vector2.ZERO)
+			for vertex in ring:
+				bounds_local = bounds_local.expand(vertex)
+			var center = bounds_local.get_center()
+			var at = Vector3(center.x, 0, center.y)
+			if not inland(at, .68) or not clear(at, .68, points, unit):
+				continue
+			var sapling = group(self, at)
+			sapling.scale = Vector3.ONE * .94
+			tree(sapling)
+			occupied.append([at, .68])
+			countryside_sites.append([at, .68])
+
+
+# Cardinal samples can miss a narrow inlet. Check the whole footprint.
+func inland(at, margin):
+	var center = Vector2(at.x, at.z)
+	for ring in shores:
+		# Confirm with an independent horizontal ray. A ray through a
+		# coastline vertex can otherwise classify open water as land.
+		if not Geometry2D.is_point_in_polygon(center, ring):
+			continue
+		var inside = false
+		for i in ring.size():
+			var a = ring[i - 1]
+			var b = ring[i]
+			if (a.y > center.y) != (b.y > center.y):
+				if center.x < a.x + (b.x - a.x) * (center.y - a.y) / (b.y - a.y):
+					inside = not inside
+		if not inside:
+			continue
+		for i in ring.size():
+			var edge = Geometry2D.get_closest_point_to_segment(center, ring[i-1], ring[i])
+			if center.distance_squared_to(edge) < margin * margin:
+				return false
+		return true
+	return false
+
+
+func low_hills(parent):
+	var tones = ["60b647", "92ce55", "478c49"]
+	if climate == "dust":
+		tones = ["cf844b", "ffba6a", "a65e41"]
+	elif climate == "snow":
+		tones = ["819aae", "eef7fe", "577690"]
+	for i in 3:
+		var h = [.68, .39, .29][i]
+		var at = [Vector3.ZERO, Vector3(.39, 0, .18), Vector3(-.42, 0, .13)][i]
+		cone(parent, at + Vector3.UP * h * .5, .48 if i == 0 else .31, .095, h, tones[[2, 0, 1][i]], 9)
+		if not i:
+			cone(parent, at + Vector3.UP * h * .88, .20, .045, h * .37, tones[1], 9)
 
 
 # Each stretch gets a single opportunity, even if there is room for more.

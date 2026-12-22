@@ -39,6 +39,8 @@ static func intro(g):
 		for d in [-1, 1]:
 			g.world.box(bag, Vector3.RIGHT * d * .16, Vector3(.065, .49, .33), "ffd065", .02)
 		g.txt(group, Race.NAMES[Race.CAST[i]], -3, 262, 200, 48, 25)
+		if g.world.reduced_motion:
+			continue
 		var fly = group.create_tween()
 		group.position.x += 1440
 		fly.tween_interval(.14 * i)
@@ -116,3 +118,31 @@ static func passport(g):
 		g.GOLD,
 		25
 	)
+
+
+static func victory_passport(g, dim, complete):
+	var left = g.frame(dim, g.PAPER, 19, 264, 158, 216, 14, 6)
+	var right = g.frame(dim, g.PAPER, 177, 264, 158, 216, 14, 6)
+	g.frame(right, Color("dfc790"), 0, 6, 5, 204, 2)
+	g.txt(left, "PASSPORT", 0, 14, 158, 42, 21, g.BLUE)
+	g.flag(left, g.s.country, 37, 66, 84)
+	g.txt(left, Race.COUNTRIES[g.s.country], 8, 136, 142, 68, 17, g.INK, 1, true)
+	g.txt(right, "First victory", 0, 14, 158, 42, 19, g.BLUE)
+	var mark = g.seal(right, 15, 60, 128, true)
+	mark.golden = complete
+	if g.world.reduced_motion:
+		return
+	var cover = g.frame(dim, g.INK, 177, 264, 158, 216, 14, 6)
+	g.txt(cover, "GOH", 0, 45, 158, 76, 47, g.GOLD)
+	g.txt(cover, "PASSPORT", 0, 129, 158, 42, 21, g.GOLD)
+	left.pivot_offset.x = 158
+	left.scale.x = 0.
+	mark.pivot_offset = mark.size / 2
+	mark.scale = Vector2.ONE * 1.8
+	mark.hide()
+	var flip = dim.create_tween().set_trans(Tween.TRANS_SINE)
+	flip.tween_property(cover, "scale:x", 0., .32).set_ease(Tween.EASE_IN).set_delay(.35)
+	flip.tween_callback(cover.hide)
+	flip.tween_property(left, "scale:x", 1., .32).set_ease(Tween.EASE_OUT)
+	flip.tween_callback(mark.show)
+	flip.tween_property(mark, "scale", Vector2.ONE, .24).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)

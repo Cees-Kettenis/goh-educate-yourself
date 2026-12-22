@@ -10,6 +10,8 @@ Press **Space** to roll or continue after an answer. Press **A**, **B**, **C** o
 
 Open **Settings → Play settings** on the home screen, or **Esc → Play settings** on the globe. Adjust music and effects separately, switch to fullscreen, or start races with the full map in view. You can still switch between the full map and the follow camera during a race.
 
+**Reduce motion** starts races on the full map, skips camera flights, and shows moves, dice and rewards without their usual animations. It also gives you manual pages for the final credits. It leaves question timers and LAN timing unchanged.
+
 Turn on **Globe patterns** for dots on open countries, stripes on partially completed countries and crosses on completed countries. Locked countries stay plain.
 
 In World Tour, choose 15 or 30 seconds for trivia questions. **Fast travel** speeds up your dice and movement. **Quick rival turns** speeds up computer opponents independently. Cup events, free play and LAN keep their usual timers. These preferences apply to all three saves on this computer.
@@ -40,9 +42,11 @@ Your knowledge points become XP when the race ends. **My collection** shows your
 
 Open **My collection → Travel journal** to follow your first country victories in groups of ten. Hover over a flag for its name. Older saves show earlier victories as pins because those saves did not record the order.
 
-The journal records your longest streak within a race, biggest setback, narrowest cup victory and the country that took the most attempts to win. Topic rankings start after five answers in a subject. New race records begin when you start playing this version.
+Your passport opens for its first stamp when you win your first country race. **Race log** maps each new attempt, including losses, restarts and return crossings during cups. You can also see your current race. Older saves keep their first wins, but earlier attempts cannot be reconstructed.
 
-After winning the World Championship, choose **Homecoming** for a reunion with the other travellers. You can replay it from the journal. Collect all 591 stars to turn the journal into a golden passport and unlock the Atlas regalia in **My collection → Gear**. The crown uses the headwear slot.
+The journal tracks consecutive correct answers and consecutive race wins separately. A defeat ends a winning streak. Restarting an unfinished race leaves it intact. You can also see your biggest setback, narrowest cup victory and the country that took the most attempts to win. Topic rankings start after five answers in a subject. New race records begin when you start playing this version.
+
+After winning the World Championship, choose **Homecoming** to land at your home airport. **Journey recap** maps eight races at a time. **Credits** rolls your highlights and cup wins alongside your travelling companions. You can replay it from the journal. Collect all 591 stars to turn the journal into a golden passport and unlock the Atlas regalia in **My collection → Gear**. The crown uses the headwear slot.
 
 ### Travel room and discoveries
 
@@ -198,8 +202,15 @@ build/earth/venv/bin/python -m pip install shapely pillow cairosvg numpy scipy
 build/earth/venv/bin/python tools/world.py
 build/earth/venv/bin/python tools/globe.py
 build/earth/venv/bin/python tools/compile_decks.py
+build/earth/venv/bin/python tools/audit_decks.py
 godot --headless --import
 ```
+
+The audit checks supported answers against cached records, recalculates the maths answers and checks all four choices on border questions. For discovery cards it checks that UNESCO and Factbook references point to the right country. A matching reference alone cannot verify the wording of a claim.
+
+The remaining 2,151 cards received an editorial review of their main facts and teaching notes, with targeted external checks. This pass changed 43 cards, including two spelling updates to answer choices. The review does not establish independent source verification for every claim or distractor.
+
+Run `build/earth/venv/bin/python tools/audit_decks.py --review build/trivia-pending.csv` to list new or changed cards. Add `--include-reviewed` to export the full editorial report. The audit exits with an error if reviews are missing or stale. Each entry in `tools/editorial_review.csv` records the stable ID, decision, SHA-256 digest of the deck code and card data, and an optional supporting reference. After checking a flagged card, copy its ID and digest from the report into the register with a decision of `reviewed` or `revised`. Remove obsolete entries when retiring cards.
 
 The first script generates the destination list, flags, coastlines and route points. The globe script generates the country IDs, coastline and border distances, pin coordinates and walking routes. The deck compiler builds the local packs, shared bank, passport notes, picture atlas and count report. Run all three after changing country names or order. The maps focus on the main landmass or island group. Buildings and scenic details are illustrative and share regional models. Terrain grows to fit the route, while character and space sizes stay constant.
 
@@ -208,6 +219,7 @@ The first script generates the destination list, flags, coastlines and route poi
 ```sh
 godot --headless --script tests/decks.gd
 godot --headless --script tests/world.gd
+godot --headless --script tests/countryside.gd
 godot --headless --script tests/race.gd
 godot --headless --script tests/tour.gd
 godot --headless --script tests/cups.gd

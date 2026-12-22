@@ -7,6 +7,7 @@ signal step_landed(index: int, direction: int)
 
 const Race = preload("res://game/race.gd")
 var cam = Camera3D.new()
+var sea = MeshInstance3D.new()
 var scene: Node3D
 var trail
 var scenery
@@ -63,7 +64,6 @@ func _ready():
 	cam.projection = Camera3D.PROJECTION_ORTHOGONAL
 	cam.keep_aspect = Camera3D.KEEP_WIDTH
 	cam.size = 20.0
-	var sea = MeshInstance3D.new()
 	sea.mesh = PlaneMesh.new()
 	sea.mesh.size = Vector2(360, 360)
 	sea.position.y = -0.34
@@ -262,6 +262,7 @@ func boat(at, factor, color):
 const Atlas = preload("res://game/atlas.gd")
 var atlas
 var map_root: Node3D
+var reduced_motion := false
 var start_full_map := false
 var following := true
 var focus = 0
@@ -460,6 +461,8 @@ func terrain(country, at, factor, steps = 0, layout_seed = 0):
 
 func build_land(country, at, factor, layout_seed, shared_coast = null):
 	map_root = group(scene, at)
+	if reduced_motion:
+		map_root.process_mode = Node.PROCESS_MODE_DISABLED
 	map_root.scale = Vector3.ONE * factor
 	for layer in 4:
 		var surface = SurfaceTool.new()
@@ -571,12 +574,14 @@ func menu(country = 0, avatars = [], people = []):
 			var v = crossing(j / 13.0)
 			ball(scene, v, Vector3.ONE * 0.078, "fff6cf")
 		plane = make_plane(scene)
+		plane.visible = not reduced_motion
 	for j in [1, 2, 0]:
 		var pos = [Vector3(3.52, 0.05, 5.38), Vector3(0.8, 0.05, 4.62), Vector3(6.29, 0.05, 4.62)][j]
 		var plinth = island(scene, pos, 1.56, 1.27)
 		var pet = animal(plinth, cast[j])
 		if j < looks.size():
 			outfit(pet, looks[j][0], looks[j][1])
+		pet.set_process(not reduced_motion)
 		pet.greeting = true
 		pet.neighbour = [-1., 1., -1.][j]
 		pet.rotation.y = [0.0, 0.32, -0.32][j]
@@ -630,7 +635,7 @@ func board(s):
 	cam.rotation_degrees.x = -56
 	cam.size = 20
 	cam.position = cam.basis.z * 32
-	following = not start_full_map
+	following = not (start_full_map or reduced_motion)
 	focus = -1
 	camera_center = Vector3.ZERO
 	trail = preload("res://game/trail.gd").new()
@@ -697,6 +702,7 @@ func board(s):
 				birds.append([wing, d, k + i])
 	for p in s.players:
 		var pet = animal(scene, p.avatar)
+		pet.set_process(not reduced_motion)
 		outfit(pet, p.get("gear", 0), p.get("look", []))
 		pet.rotation.x = -0.32
 		pawns.append(pet)
@@ -778,6 +784,8 @@ func place(s):
 		if j == s.turn and s.phase in ["question", "reveal"]:
 			mood = Pet.card_mood(s)
 		pet.pose(mood, s.players[j].cap)
+		if reduced_motion:
+			pet._process(0.)
 		pet.position = spots[pos]
 		pet.rotation.z = 0.0
 		if sharing.size() > 1:
@@ -787,7 +795,7 @@ func place(s):
 			* TILE_SIZE
 			* (0.59 if sharing.size() == 1 else (0.36 if sharing.size() <= 3 else 0.27))
 		)
-	if focus != s.turn:
+	if focus != s.turn or reduced_motion:
 		focus = s.turn
 		if following:
 			frame_board()
@@ -878,6 +886,13 @@ func frame_board(zooming = false):
 	)
 	var duration = 0.17 if zooming else clampf(0.37 + distance * 0.036, 0.48, 0.93)
 	camera_move = scene.create_tween()
+	if reduced_motion:
+		camera_center = end
+		cam.size = follow_width if following else map_width
+		cam.rotation_degrees.x = follow_pitch if following else -56.
+		position_camera()
+		camera_move.kill()
+		return
 	camera_move.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	camera_move.tween_method(
 		func(t: float):
@@ -910,6 +925,10 @@ func move(s, speed = 1.0):
 		roll([s.die], s.sides)
 	elif s.phase == "setback":
 		roll(s.setback_dice)
+	if reduced_motion:
+		movement.tween_interval(Race.movement_delay(s))
+		movement.tween_callback(place_static.bind(s))
+		return
 	movement.tween_interval(Race.movement_delay(s))
 	var from = n.position
 	var destination = s.players[s.turn].pos
@@ -977,6 +996,16 @@ func move(s, speed = 1.0):
 	movement.tween_callback(n.stop_running)
 
 
+func place_static(s):
+	var destination = s.players[s.turn].pos
+	var country = Race.Cup.country(s, destination)
+	if country != Race.Cup.country(s, s.origin):
+		entering_country.emit(country)
+	pawns[s.turn].position = spots[destination]
+	if following:
+		frame_board()
+
+
 func fly_step(t, pawn, start, end, heading):
 	var progress = smoothstep(0., 1., t)
 	var lift = sin(PI * t)
@@ -1032,7 +1061,7 @@ func roll(results: Array, sides := 6):
 		var side = (2 * i - 1) if pair else 0
 		var block = group(dice, Vector3(side * 1.88, 2.45 if pair else 0, 0))
 		build_die(block, sides, results[i], side, duration)
-		if pair:
+		if pair and not reduced_motion:
 			# Emphasize both dice together once the second one settles.
 			var highlight = block.create_tween()
 			highlight.set_speed_scale(roll_speed)
@@ -1088,6 +1117,9 @@ func build_die(block, sides, result, side, duration):
 			)
 	# Let the second die settle a beat later, then hold both faces together.
 	var spin = Race.SETBACK_SPIN if side == 1 else 0.64
+	if reduced_motion:
+		block.rotation = -faces[result - 1]
+		return
 	var tween = block.create_tween()
 	tween.set_speed_scale(roll_speed)
 	block.rotation = Vector3(5, -7 if side == 1 else 7, 3)
@@ -1102,6 +1134,8 @@ func build_die(block, sides, result, side, duration):
 
 
 func _process(delta):
+	if reduced_motion:
+		return
 	clock += delta
 	if not title:
 		if weather:

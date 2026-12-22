@@ -2,7 +2,7 @@ config_version=5
 
 [application]
 config/name="Goh Educate Yourself"
-config/version="1.0.0"
+config/version="1.0.0-beta.1"
 config/icon="res://art/passport.svg"
 boot_splash/image="res://art/boarding.png"
 boot_splash/fullsize=false

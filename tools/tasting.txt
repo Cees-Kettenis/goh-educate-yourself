@@ -18,7 +18,7 @@ BD|cakes rice cream|Which grain forms the base of steamed {}?|Rice|Maize|Barley|
 BB|mound honey green|Which staple joins okra in Bajan {}?|Cornmeal|Cassava flour|Rice|Wheat bran
 BY|cakes toast cream|What gets grated to make Belarusian {}?|Potatoes|Apples|Carrots|Courgettes
 BE|squares toast cocoa|Which type of treat is {}?|Spiced biscuit|Chocolate truffle|Caramel pudding|Fruit tart
-BZ|puffs bread toast|What makes Belizean {} puff up as they cook?|Frying in oil|Steaming in leaves|Baking under salt|Drying in the sun
+BZ|puffs bread toast|How do cooks make these pockets of dough puff up at a Belizean breakfast?|Frying in oil|Steaming in leaves|Baking under salt|Drying in the sun
 BJ|mound rust tomato|What gives Beninese {} its red colour?|Tomato|Beetroot|Red cabbage|Paprika oil
 BT|bowl cream green tomato|What melts around the chillies in {}?|Cheese|Coconut cream|Peanut butter|Egg custard
 BO|pastry honey meat|What surprises people biting into a Bolivian {}?|Juicy filling|Frozen centre|Hollow middle|Crunchy caramel
@@ -47,7 +47,7 @@ CZ|cakes toast leaf|Which seasoning gives {} their pungent flavour?|Garlic|Vanil
 CD|bowl leaf green cream|Which plant supplies the leaves in {}?|Cassava|Grape|Cabbage|Tea
 DK|open cocoa coral leaf|How many slices of bread form a single classic {}?|One|Two|Three|Four
 DJ|grains honey meat green|Which grain is spiced and cooked with meat in {}?|Rice|Rye|Barley|Oats
-DM|bowl leaf milk green|What gives Dominican callaloo soup its colour?|Leafy greens|Green grapes|Lime juice|Avocado
+DM|bowl leaf milk green|What gives callaloo soup its green colour on the island of Dominica?|Leafy greens|Green grapes|Lime juice|Avocado
 DO|mound cream pink|What gets mashed for {}?|Green plantains|Potatoes|Cassava|Breadfruit
 EC|cakes corn toast|Which vegetable forms the outside of stuffed {}?|Potato|Pumpkin|Courgette|Carrot
 EG|grains rice bean toast|Which pair shares a bowl with the lentils in {}?|Rice and pasta|Bread and potatoes|Millet and corn|Oats and barley
@@ -83,7 +83,7 @@ IE|cakes cream toast|What makes Irish {} different from a plain flour pancake?|P
 IL|folded bread purple|Which vegetable joins egg inside a {} pita?|Aubergine|Spinach|Carrot|Courgette
 IT|bites honey tomato|What forms the layer around the filling in {}?|Rice|Potato mash|Cornmeal|Bread dough
 CI|grains cream tomato leaf|What is fermented to make the grains of {}?|Cassava|Wheat|Rice|Corn
-JM|split corn cream tomato|Which fruit is paired with salted cod in this Jamaican dish?|Ackee|Plantain|Jackfruit|Breadfruit
+JM|split corn cream tomato|Which fruit with yellow flesh joins saltfish in Jamaica’s national dish?|Ackee|Plantain|Jackfruit|Breadfruit
 JO|split rice meat cream|What dairy product flavours the sauce in {}?|Dried yogurt|Fresh cream|Butter|Whey cheese
 KZ|noodles cream meat|What sits under the boiled meat in {}?|Flat noodles|Mashed potato|Rice|Barley
 KE|mound rice milk|Which grain makes classic Kenyan {}?|Maize|Oats|Rye|Barley
@@ -97,7 +97,7 @@ LB|salad green tomato cream|Which grain joins the parsley in Lebanese {}?|Bulgur
 LS|mound cream milk|What grain is turned into Basotho {} porridge?|Maize|Oats|Barley|Rice
 LR|bowl rust green chicken|Which ingredient gives Liberian palm butter soup its rich base?|Palm fruit|Peanut paste|Coconut cream|Dairy butter
 LY|mound toast tomato|What grain traditionally forms the dome in {}?|Barley|Rice|Oats|Corn
-LI|bites cream corn|Which topping goes with the tiny dumplings in {}?|Cheese|Fruit jam|Dark chocolate|Cinnamon sugar
+LI|bites cream corn|What do cooks mix into the hot dumplings in {} before adding fried onions?|Cheese|Fruit jam|Dark chocolate|Cinnamon sugar
 LT|logs cream toast|What forms the outer layer of {} dumplings?|Potato|Cornmeal|Ground meat|Rice
 LU|cakes honey green|What gets grated into {} fritters?|Potato|Apple|Pumpkin|Beetroot
 MG|bowl leaf meat green|Which ingredient gives {} its green base?|Leafy vegetables|Pistachios|Green grapes|Avocado
@@ -109,7 +109,7 @@ MH|bites milk rice|What coats the rice balls called {}?|Coconut|Sesame|Breadcrum
 MR|split rust toast green|What protein is typically served with the rice in {}?|Fish|Goat|Beef|Lentils
 MU|folded corn honey|What is ground to fill a Mauritian {}?|Split peas|Sweet potatoes|Cashews|Rice
 MX|salad tomato bread milk|What gets cut up and tossed in salsa to make {}?|Tortillas|Plantains|Cabbage leaves|Bread rolls
-FM|chips honey cream|What are these island crisps sliced from?|Breadfruit|Potatoes|Cassava|Taro
+FM|chips honey cream|Which starchy tree fruit is sliced to make these Micronesian crisps?|Breadfruit|Potatoes|Cassava|Taro
 MD|mound corn honey|What gives {} its yellow colour?|Cornmeal|Egg yolks|Pumpkin|Turmeric rice
 MC|pastry toast leaf|Which filling would you find inside a traditional {}?|Leafy greens|Apricot jam|Chocolate|Stewed apples
 MN|pouches cream meat|How do Mongolian cooks usually prepare {}?|Steam them|Deep-fry them|Bake them|Grill them
@@ -118,7 +118,7 @@ MA|bowl tomato nut green|Which ingredient gives {} its red base?|Tomatoes|Beetro
 MZ|bowl leaf nut cream|Which leaves do cooks pound with peanuts for {}?|Cassava|Vine|Cabbage|Tea
 MM|noodles rice rust|What flavours the broth around the rice noodles in {}?|Fish|Beef|Duck|Mutton
 NA|grill meat rust|What is sold as {} at Namibian street stalls?|Grilled meat strips|Fried dough|Smoked shellfish|Dried mango
-NR|fish cream milk|What gives this Nauruan fish dish its white coating?|Coconut|Cream cheese|Rice paper|Sesame
+NR|fish cream milk|Which grated palm fruit gives this Nauruan fish dish its white coating?|Coconut|Cream cheese|Rice paper|Sesame
 NP|pouches rice tomato|Which snack would you get if you asked for {} in Nepal?|Filled dumplings|Sweet rice cakes|Curried potatoes|Fried cheese
 NZ|pit ink carrot|What acts as the oven for a traditional Māori {}?|A pit in the earth|A copper kettle|A clay tower|A bamboo cylinder
 NI|leaf green corn|Which grain forms the dough wrapped in a leaf for {}?|Corn|Wheat|Rice|Rye
@@ -129,7 +129,7 @@ MK|bake rust bean|What fills the clay dish in {}?|Beans|Minced fish|Pasta|Apples
 NO|bowl cream meat green|Which meat simmers with cabbage in {}?|Mutton|Pork|Venison|Chicken
 OM|grill cocoa toast|What cooking method gives {} its tender texture?|Slow roasting|Flash frying|Quick steaming|Brief boiling
 PK|bowl rust meat green|What type of dish is Pakistani {}?|Slow-cooked meat stew|Cold noodle salad|Sweet rice pudding|Spiced fruit relish
-PW|chips cream purple|Which root crop do Palauans slice for these crisps?|Taro|Beetroot|Parsnip|Carrot
+PW|chips cream purple|Which starchy corm, also used to make poi, is sliced for these Palauan crisps?|Taro|Beetroot|Parsnip|Carrot
 PS|open bread chicken pink|What tart spice seasons the chicken in {}?|Sumac|Cinnamon|Nutmeg|Cardamom
 PA|bowl honey chicken cream|What joins chicken in a pot of Panamanian {}?|Root vegetables|Rice noodles|Flatbread|Roasted nuts
 PG|pit ink green|What supplies heat inside a traditional {} pit?|Hot stones|Boiling seawater|Fermenting fruit|Sunlight alone
@@ -145,7 +145,7 @@ RU|flat bread milk|What are Russian {}?|Thin pancakes|Stuffed rolls|Sweet dumpli
 RW|bowl leaf green nut|Which leaves are pounded to make Rwandan {}?|Cassava|Tea|Grape|Lettuce
 KN|bowl cocoa meat cream|Despite its name, what kind of dish is {}?|Rich meat stew|Clear herbal tea|Milk pudding|Cold yoghurt drink
 LC|split green cream coral|What does green fig mean in Saint Lucian cooking?|Unripe banana|Fresh guava|Young coconut|Green papaya
-VC|grill honey leaf|What is being roasted for this Vincentian side dish?|Breadfruit|Taro|Yam|Potato
+VC|grill honey leaf|Which tree fruit is roasted to serve with fried jackfish in Saint Vincent?|Breadfruit|Taro|Yam|Potato
 WS|puffs honey milk|Which sauce surrounds the sweet buns in {}?|Coconut|Lemon|Chocolate|Strawberry
 SM|cake cocoa cream|What are the crisp layers in {} made of?|Wafers|Toasted oats|Hard caramel|Roasted seeds
 SA|grains honey chicken nut|Which grain is cooked with spices and meat for {}?|Rice|Oats|Barley|Rye
@@ -154,13 +154,13 @@ RS|squares bread cream|What goes between the filo sheets in classic Serbian {}?|
 SC|bowl milk honey cream|What liquid cooks the plantain or tubers in sweet {}?|Coconut milk|Pineapple juice|Sugarcane juice|Coffee
 SL|bowl leaf meat rust|Which part of the cassava plant is cooked as greens here?|Leaves|Roots|Flowers|Stems
 SG|squares bread green|What spread goes inside Singaporean {}?|Coconut jam|Peanut butter|Mango purée|Honey
-SK|bites cream milk|Which animal supplies the milk for traditional bryndza on these dumplings?|Sheep|Cow|Buffalo|Camel
+SK|bites cream milk|Most of the cheese in Slovenská bryndza must come from which animal’s milk?|Sheep|Yak|Buffalo|Camel
 SI|roll bread cocoa|How does a baker make the spiral in {}?|Roll up filled dough|Pipe icing on top|Layer flat biscuits|Braid plain strands
-SB|squares honey cream|Which root is grated into this Solomon Islands coconut pudding?|Cassava|Carrot|Beetroot|Ginger
+SB|squares honey cream|Which starchy root, also used to make tapioca, goes into this island pudding?|Cassava|Carrot|Beetroot|Ginger
 SO|flat cream honey|What happens to the batter before {} is cooked?|It ferments|It freezes|It is rolled flat|It is boiled dry
 ZA|loaf bread rust|What holds the curry in a serving of {}?|Hollowed loaf|Baked potato|Cabbage leaf|Tortilla
 KR|salad rice green carrot|Which grain lies under the toppings in {}?|Rice|Corn|Oats|Millet
-SS|folded cream toast|Which grain traditionally goes into Sudanese {} bread?|Sorghum|Oats|Rice|Rye
+SS|folded cream toast|Which grain is traditionally fermented to make {} bread in South Sudan?|Sorghum|Oats|Rice|Rye
 ES|bowl tomato green bread|How is Andalusian {} traditionally served?|Chilled|Boiling hot|Frozen solid|Baked
 LK|salad bread green carrot|What gets chopped up and stir-fried to make {}?|Flatbread|Rice noodles|Pastry shells|Dried tofu
 SD|bowl bean green tomato|Which beans go into classic {}?|Fava beans|Kidney beans|Black beans|Soybeans
@@ -184,7 +184,7 @@ TR|bake tomato corn|What cooks with tomatoes and peppers in {}?|Eggs|Rice|Dumpli
 UG|roll bread corn|What is rolled in chapati to make a Ugandan {}?|Omelette|Minced beef|Mashed beans|Stewed bananas
 UA|crescents milk cream|What kind of food are {}?|Filled dumplings|Potato pancakes|Cabbage rolls|Cheese fritters
 AE|bites honey cocoa|What is fried to make Emirati {}?|Sweet dough|Mashed beans|Meatballs|Rice
-GB|cups bread toast|What produces the puffed sides of {}?|Baked batter|Rolled pastry|Bread crumbs|Whipped cream
+GB|cups bread toast|What forms the crisp, puffed sides of {}?|Baked batter|Rolled pastry|Bread crumbs|Whipped cream
 US|bowl cocoa green coral|Which US state is closely associated with {}?|Louisiana|Vermont|Alaska|Utah
 UY|sub bread meat milk|What meat goes into a classic Uruguayan {} sandwich?|Steak|Goat|Lamb|Turkey
 UZ|grains honey carrot meat|Which vegetable adds orange strips to {}?|Carrots|Pumpkin|Sweet potato|Orange peppers
@@ -192,6 +192,6 @@ VU|leaf green cream|What wraps the grated starchy crops in traditional {}?|Leave
 VA|noodles cream ink|What seasons {} alongside the cheese?|Black pepper|Cinnamon|Saffron|Nutmeg
 VE|split rice ink meat|What joins beans and shredded beef in {}?|Rice|Pasta|Corn tortillas|Couscous
 VN|sub bread green carrot|What type of bread holds a Vietnamese {} filling?|Baguette|Pita|Rye loaf|Bagel
-YE|bowl rust green cream|Which herb gives {} its foamy topping?|Fenugreek|Mint|Parsley|Dill
+YE|bowl rust green cream|Which plant’s ground seeds are whipped into a foamy topping for {}?|Fenugreek|Mint|Parsley|Dill
 ZM|mound rice cream|Which grain is most often used in Zambian {}?|Maize|Oats|Barley|Wheat
 ZW|mound milk rice|What is ground to make Zimbabwean {}?|Maize|Oats|Almonds|Rye

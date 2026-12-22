@@ -85,13 +85,14 @@ func postcard():
 	g.txt(panel, name, 82, 10, 286, 48, 22 if name.length() < 23 else 16, g.BLUE, 0, true)
 	g.txt(panel, fact, 21, 54, 344, 102, 19, g.INK, 0, true)
 	var tw = panel.create_tween()
-	(
-		tw
-		. tween_property(panel, "position:x", 1026., .35)
-		. from(1455.)
-		. set_trans(Tween.TRANS_CUBIC)
-		. set_ease(Tween.EASE_OUT)
-	)
+	if not g.world.reduced_motion:
+		(
+			tw
+			. tween_property(panel, "position:x", 1026., .35)
+			. from(1455.)
+			. set_trans(Tween.TRANS_CUBIC)
+			. set_ease(Tween.EASE_OUT)
+		)
 	tw.tween_interval(7.)
 	tw.tween_property(panel, "modulate:a", 0., .55)
 	tw.tween_callback(panel.queue_free)

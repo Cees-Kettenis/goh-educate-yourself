@@ -1,8 +1,8 @@
 MY|Which metal made the Kinta Valley a mining centre?|Tin|Gold|Copper|Iron|Tin mining fuelled the growth of Ipoh in Perak.
-JP|What did the narrow post towns of the Nakasendō provide for travellers?|Places to rest|Ocean crossings|Rice terraces|Imperial tombs|Inns along this mountain route sheltered travellers between Edo and Kyoto.
+JP|What could travellers find at inns along Japan’s Nakasendō route?|Places to rest|Ocean crossings|Rice terraces|Imperial tombs|Inns along this mountain route sheltered travellers between Edo and Kyoto.
 AU|What discovery drew thousands to Ballarat in the 1850s?|Gold|Opals|Uranium|Diamonds|The Victorian gold rush turned Ballarat into a booming town.
 NL|What used to be weighed at the historic market in Alkmaar?|Cheese|Coffee|Silk|Salt|Porters carry wheels of cheese on wooden stretchers to the weighing house.
-AF|The giant figures carved into the cliffs of Bamiyan depicted whom?|Buddha|Alexander|Zoroaster|Genghis Khan|Bamiyan was once a major Buddhist centre on the Silk Road.
+AF|Who did the two giant statues carved into the cliffs at Bamiyan represent?|Buddha|Alexander|Zoroaster|Genghis Khan|Bamiyan was once a major Buddhist centre on the Silk Road.
 AL|Which leader resisted Ottoman expansion from the fortress of Krujë?|Skanderbeg|Garibaldi|Tito|Atatürk|Skanderbeg made Krujë a centre of Albanian resistance in the 1400s.
 DZ|What do the ancient paintings at Tassili n'Ajjer show once lived in the Sahara?|Giraffes|Koalas|Polar bears|Penguins|Rock art records wildlife from a much wetter period in the Sahara.
 AD|Andorra shares one of its two heads of state with which country?|France|Spain|Italy|Monaco|The French president and the bishop of Urgell are Andorra's co-princes.
@@ -17,7 +17,7 @@ BH|Before oil, what did divers seek in the waters off Muharraq?|Pearls|Amber|Jad
 BD|What language did students campaign for in Dhaka in 1952?|Bengali|Tamil|Persian|Malay|The protests are commemorated on 21 February, International Mother Language Day.
 BB|Which crop drove the growth of plantation estates in Barbados?|Sugar cane|Tea|Rubber|Olives|Enslaved Africans were forced to work on the island's sugar plantations.
 BY|Which large animal was brought back to the Białowieża Forest after disappearing in the wild?|European bison|Wildebeest|Yak|Water buffalo|A captive breeding programme helped restore the European bison.
-BE|What industry made Antwerp famous for cutting and polishing stones?|Diamonds|Marble|Slate|Granite|Antwerp has been an important centre of the diamond trade for centuries.
+BE|Which gemstones do cutters and polishers in Antwerp specialise in?|Diamonds|Marble|Slate|Granite|Antwerp has been an important centre of the diamond trade for centuries.
 BZ|Which ancient civilisation built Caracol in western Belize?|Maya|Inca|Moche|Olmec|Caracol's Caana complex still rises above the rainforest canopy.
 BJ|The royal palaces at Abomey belonged to which kingdom?|Dahomey|Kongo|Buganda|Aksum|Successive kings built palace compounds at Abomey.
 BT|Which animal gives the cliffside monastery of Paro Taktsang its nickname?|Tiger|Snow leopard|Yak|Dragon|Tiger's Nest takes its name from a legend about a flying tigress.
@@ -31,7 +31,7 @@ BF|What art form takes centre stage at FESPACO in Ouagadougou?|Film|Sculpture|Op
 BI|What do the performers of the royal ritual at Gishora play?|Drums|Harps|Flutes|Violins|Burundi's royal drummers play large wooden drums while dancing and singing.
 CV|Cesária Évora made which Cape Verdean music style famous worldwide?|Morna|Fado|Samba|Calypso|The singer was known as the Barefoot Diva.
 KH|Which empire built Angkor Wat?|Khmer|Mughal|Ottoman|Mongol|The temple was built under Suryavarman II in the 1100s.
-CM|Which West African volcano is also called Fako?|Mount Cameroon|Mount Kenya|Kilimanjaro|Mount Meru|Lava from the volcano reached the Atlantic during the 1922 eruption.
+CM|Which volcano near the Gulf of Guinea is also called Fako?|Mount Cameroon|Mount Kenya|Kilimanjaro|Mount Meru|Lava from the volcano reached the Atlantic during the 1922 eruption.
 CA|Which animal's pelts were central to the early Canadian fur trade?|Beaver|Moose|Bison|Caribou|Beaver fur was prized for making felt hats in Europe.
 CF|What enormous mammals gather at Dzanga Bai to dig for minerals?|Forest elephants|Rhinos|Giraffes|Camels|The forest clearing offers mineral-rich water below the surface.
 TD|What is the Ennedi Massif famous for in addition to its rock art?|Sandstone arches|Ice caves|Coral atolls|Lava lakes|Wind and water carved the sandstone into towers and arches.
@@ -41,7 +41,7 @@ CO|Which writer set a century of the Buendía family's history in Macondo?|Gabri
 KM|Which fragrant flower is distilled in the Comoros for use in perfume?|Ylang-ylang|Sunflower|Marigold|Daffodil|Steam distillation extracts oil from the yellow flowers of the ylang-ylang tree.
 CR|What did Costa Rica abolish after its 1948 civil war?|Its standing army|Its presidency|Its public schools|Its currency|The 1949 constitution enshrined the abolition of a permanent army.
 HR|What do players in the Sinjska Alka try to spear while riding a horse?|A metal ring|An apple|A wooden shield|A straw hat|The tournament in Sinj commemorates the town's defence in 1715.
-CU|What are the readers in traditional Cuban cigar factories paid to do?|Read aloud to workers|Grade tobacco leaves|Write export labels|Count finished cigars|A lector reads newspapers and literature as workers roll cigars by hand.
+CU|What does a lector do in a traditional Cuban cigar factory?|Read aloud to workers|Grade tobacco leaves|Write export labels|Count finished cigars|A lector reads newspapers and literature as workers roll cigars by hand.
 CY|The Latin word cuprum refers to Cyprus. Which metal does it mean?|Copper|Silver|Lead|Tin|The Latin phrase aes Cyprium eventually became cuprum, the source of Cu.
 CZ|What was thrown out of a window in the Prague defenestration of 1618?|Royal officials|A crown|Church bells|Tax records|The officials survived the fall, but the incident helped spark the Thirty Years' War.
 CD|Which animal found only in the wild in DR Congo is the giraffe's closest living relative?|Okapi|Zebra|Kudu|Bongo|The okapi has striped legs and lives in dense rainforest.
@@ -86,12 +86,12 @@ CI|Which crop links many Ivorian farms to the chocolate industry?|Cocoa|Coffee|T
 JM|Which band backed Bob Marley on recordings such as Exodus?|The Wailers|The Maytals|The Skatalites|The Heptones|Exodus was released in 1977 under the name Bob Marley and the Wailers.
 JO|How was the façade of Petra's Treasury made?|Carved into a cliff|Built from bricks|Assembled from timber|Cast in concrete|Nabataean builders worked directly into the rose-coloured sandstone.
 KZ|What left Baikonur carrying Yuri Gagarin in 1961?|Vostok 1|Apollo 11|Sputnik 1|Soyuz 1|Vostok 1 carried the first human into orbit.
-KE|Which animals make up the huge migrating herds crossing the Mara River?|Wildebeest|Gorillas|Camels|Rhinos|The herds move between the Serengeti and the Maasai Mara in search of grazing.
-KI|What did Kiribati move across its eastern islands in 1995 to align the calendar?|International Date Line|Equator|Prime Meridian|Tropic of Capricorn|The change put all of Kiribati on the same side of the date line.
+KE|Which animals make up most of the herds that cross the Mara River during the Great Migration?|Wildebeest|Gorillas|Camels|Rhinos|The herds move between the Serengeti and the Maasai Mara in search of grazing.
+KI|Which boundary shifted east around Kiribati so its islands could share a calendar date?|International Date Line|Equator|Prime Meridian|Tropic of Capricorn|Before the change, it could be Monday in the west of Kiribati and Sunday in the east.
 XK|What does the NEWBORN monument in Pristina commemorate?|Independence declaration|A sporting victory|A royal wedding|A railway opening|The sculpture was unveiled on 17 February 2008.
 KW|What did traditional Kuwaiti pearl divers work from?|Wooden boats|Oil platforms|Floating ice|Stone towers|Pearling crews spent months at sea before oil transformed Kuwait's economy.
 KG|What is Manas in Kyrgyz oral tradition?|An epic hero|A string instrument|A mountain pass|A wedding dance|Storytellers called manaschi recite the adventures of Manas.
-LA|What gives the archaeological landscape near Phonsavan its name?|Giant stone jars|Bronze bells|Clay soldiers|Stone lions|Thousands of carved vessels are scattered across the Plain of Jars.
+LA|What gives the archaeological landscape near Phonsavan its name?|Giant stone jars|Bronze bells|Clay soldiers|Stone lions|More than 2,100 stone jars once used in burial rituals give the Plain of Jars its name.
 LV|What do people traditionally light outdoors for Jāņi at midsummer?|Bonfires|Oil street lamps|Birthday candles|Floating lanterns|People gather around fires and sing through the shortest nights of the year.
 LB|What tree supplied prized timber to ancient Phoenician shipbuilders?|Cedar|Baobab|Mahogany|Eucalyptus|The cedar became a lasting symbol of Lebanon.
 LS|What makes Lesotho an enclave?|One country surrounds it|It has no rivers|It has two coastlines|Its capital is offshore|South Africa surrounds the entire kingdom.
@@ -100,7 +100,7 @@ LY|Which Roman emperor was born in Leptis Magna?|Septimius Severus|Augustus|Nero
 LI|Which river forms much of Liechtenstein's western border?|Rhine|Elbe|Seine|Po|The Rhine separates the principality from Switzerland.
 LT|What do visitors leave at a hill near Šiauliai as a sign of faith?|Crosses|Paper cranes|Prayer wheels|Stone lanterns|The Hill of Crosses was repeatedly cleared during Soviet rule and rebuilt by visitors.
 LU|What are the Bock Casemates beneath Luxembourg City?|Defensive tunnels|Roman baths|Wine barrels|Salt mines|The tunnels formed part of the city's extensive fortifications.
-MG|Which primates live in the wild only in Madagascar and nearby islands?|Lemurs|Gorillas|Gibbons|Orangutans|Madagascar is home to the ring-tailed lemur and the tiny mouse lemurs.
+MG|Which group of primates is native only to Madagascar?|Lemurs|Gorillas|Gibbons|Orangutans|Madagascar is home to the ring-tailed lemur and the tiny mouse lemurs.
 MW|What colourful group of fish is Lake Malawi especially famous for?|Cichlids|Salmon|Tuna|Swordfish|Hundreds of cichlid species evolved in the lake.
 MV|What tiny animals built the reefs that surround Maldivian lagoons?|Coral polyps|Jellyfish|Sea stars|Clams|Generations of polyps leave skeletons that help build an atoll.
 ML|What was stored in the private libraries of Timbuktu for centuries?|Handwritten manuscripts|Film reels|Vinyl records|Clay soldiers|The texts cover subjects from astronomy to law.
@@ -119,7 +119,7 @@ MZ|What do Chopi timbila orchestras play?|Wooden xylophones|Brass trumpets|Bambo
 MM|What fills the plains of Bagan along the Irrawaddy River?|Buddhist temples|Roman theatres|Stone circles|Maya pyramids|Thousands of religious structures survive from the Bagan kingdom.
 NA|What makes the dunes around Sossusvlei look red?|Iron oxide|Copper sulphate|Sea salt|Volcanic glass|A coating of oxidised iron colours the sand grains.
 NR|What was mined on Nauru for use in fertiliser?|Phosphate|Coal|Aluminium|Copper|Phosphate extraction left much of the island's interior covered in limestone pinnacles.
-NP|Which Nepali climber reached Everest's summit with Edmund Hillary in 1953?|Tenzing Norgay|Reinhold Messner|George Mallory|Junko Tabei|The pair made the first confirmed ascent on 29 May 1953.
+NP|Which Sherpa climber reached Everest's summit with Edmund Hillary in 1953?|Tenzing Norgay|Reinhold Messner|George Mallory|Junko Tabei|The pair made the first confirmed ascent on 29 May 1953.
 NZ|What type of performance is a haka?|A group dance with chanting|A shadow puppet show|A solo flute recital|A canoe race|Māori groups perform haka on occasions including welcomes and commemorations.
 NI|What natural feature did an early plan for a canal across Nicaragua aim to use?|Lake Nicaragua|Lake Titicaca|Lake Maracaibo|Lake Atitlán|The lake drains towards the Caribbean through the San Juan River.
 NE|What kind of fossils made Gadoufaoua a famous site in the Sahara?|Dinosaurs|Woolly mammoths|Sabre-toothed cats|Giant sloths|Gadoufaoua has yielded dinosaur fossils including Ouranosaurus.
@@ -176,10 +176,10 @@ TH|During Songkran, what do revellers splash on one another?|Water|Milk|Oil|Pain
 TL|What do Timorese weavers make when they produce tais?|Textiles|Jewellery|Baskets of salt|Clay bowls|Handwoven tais are given at important ceremonies and family events.
 TG|What are the tower houses of Koutammakou traditionally built from?|Earth|Ice|Steel|Glass|The Batammariba build homes with earthen walls and distinctive turrets.
 TO|What is ngatu, made by beating the inner bark of paper mulberry trees?|Barkcloth|A reed flute|A clay pot|A coconut drink|Sheets of bark are joined and decorated for important occasions.
-TT|What did early steelpan makers turn into tuned instruments?|Oil drums|Car tyres|Glass bottles|Wooden doors|Different areas of the shaped metal surface produce different notes.
+TT|Which 55-gallon containers did steelpan makers turn into musical instruments?|Oil drums|Car tyres|Glass bottles|Wooden doors|Different areas of the shaped metal surface produce different notes.
 TN|Which ancient city near Tunis was Rome's rival in the Punic Wars?|Carthage|Alexandria|Sparta|Troy|Hannibal led an army from Carthage across the Alps.
 TR|What two continents does the Bosporus separate in Istanbul?|Europe and Asia|Africa and Asia|Europe and Africa|Asia and Australia|Ferries carry passengers between the two sides of the city.
-TM|What burns in the Darvaza crater in the Karakum Desert?|Natural gas|Molten iron|Peat|Petroleum wax|Gas escaping through the ground has fed the crater's flames for decades.
+TM|Which fuel fed the flames of the Darvaza crater in the Karakum Desert for decades?|Natural gas|Molten iron|Peat|Petroleum wax|The gas rose through cracks in the ground and burned inside the crater.
 TV|Why is the internet ending .tv commercially valuable to Tuvalu?|It suggests television|It means online banking|It guarantees privacy|It speeds up streaming|Media companies pay to register addresses under Tuvalu's country domain.
 UG|What do craftspeople strip from the mutuba tree to make traditional cloth?|Bark|Roots|Seeds|Flowers|The inner bark is beaten with wooden mallets until it becomes soft and wide.
 UA|What Ukrainian object is traditionally decorated with wax and dyes to make a pysanka?|An egg|A candle|A scarf|A plate|A stylus draws lines in wax that protect parts of the shell from dye.
