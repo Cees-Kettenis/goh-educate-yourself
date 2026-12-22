@@ -40,7 +40,7 @@ func room(game):
 	game.wipe("room")
 	stage(game, game.ui, Rect2(0, 0, 1440, 810), 8.1, -14.)
 	var profile = g.tour.profile
-	var won = profile.records.keys()
+	var won = g.tour.souvenir_order()
 	# Floorboards and a lapis wall with painted panelling.
 	box(self, Vector3(0, 3.8, -2.48), Vector3(17, 8, .2), "397e88")
 	for i in 24:

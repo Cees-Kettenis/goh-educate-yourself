@@ -35,7 +35,7 @@ var clock := 0.0
 var title := false
 var dice: Node3D
 var special_dice = false
-var fast_roll = false
+var roll_speed = 1.0
 var cursor: Node3D
 var plane: Node3D
 var sails: Node3D
@@ -84,7 +84,7 @@ func reset(menu: bool):
 	weather = null
 	shower.emit(false)
 	special_dice = false
-	fast_roll = false
+	roll_speed = 1.0
 	title = menu
 	spots.clear()
 	stops.clear()
@@ -262,6 +262,7 @@ func boat(at, factor, color):
 const Atlas = preload("res://game/atlas.gd")
 var atlas
 var map_root: Node3D
+var start_full_map := false
 var following := true
 var focus = 0
 var preview = -1
@@ -577,6 +578,7 @@ func menu(country = 0, avatars = [], people = []):
 		if j < looks.size():
 			outfit(pet, looks[j][0], looks[j][1])
 		pet.greeting = true
+		pet.neighbour = [-1., 1., -1.][j]
 		pet.rotation.y = [0.0, 0.32, -0.32][j]
 		pet.rotation.x = -0.25
 		pet.scale = Vector3.ONE * (1.51 if j == 0 else 1.34)
@@ -628,7 +630,7 @@ func board(s):
 	cam.rotation_degrees.x = -56
 	cam.size = 20
 	cam.position = cam.basis.z * 32
-	following = true
+	following = not start_full_map
 	focus = -1
 	camera_center = Vector3.ZERO
 	trail = preload("res://game/trail.gd").new()
@@ -702,6 +704,8 @@ func board(s):
 	cursor.scale = Vector3.ONE * TILE_SIZE
 	cone(cursor, Vector3.ZERO, 0, 0.2, 0.3, "ffe528", 6)
 	place(s)
+	if not following:
+		frame_board()
 
 
 func build_stops(s):
@@ -768,6 +772,7 @@ func place(s):
 		var pet = pawns[j]
 		pet.visible = s.phase not in ["order", "order_die"]
 		pet.ready_to_roll = j == s.turn and s.phase == "roll"
+		pet.waiting = j != s.turn and s.players.size() > 2 and s.round >= 4
 		pet.stop_running()
 		var mood = Pet.Mood.HAPPY if j in s.finishers else Pet.Mood.IDLE
 		if j == s.turn and s.phase in ["question", "reveal"]:
@@ -892,16 +897,15 @@ func position_camera():
 	cam.position = camera_center + cam.basis.z * (cam.size * 1.1 + 12.0)
 
 
-func move(s):
-	fast_roll = s.players[s.turn].get("bot", false)
+func move(s, speed = 1.0):
+	roll_speed = speed
 	special_dice = s.players[s.turn].get("gear", 0) == 4
 	var n = pawns[s.turn]
 	cursor.visible = false
 	n.ready_to_roll = false
 	n.pose(Pet.Mood.IDLE, s.players[s.turn].cap)
 	movement = n.create_tween()
-	if fast_roll:
-		movement.set_speed_scale(Race.BOT_SPEED)
+	movement.set_speed_scale(roll_speed)
 	if s.phase == "moving" and not s.get("route", 0):
 		roll([s.die], s.sides)
 	elif s.phase == "setback":
@@ -953,6 +957,10 @@ func move(s):
 				Race.STEP_SECONDS
 			)
 		last_heading = heading
+		if step > 0:
+			for other in s.players.size():
+				if other != s.turn and s.players[other].pos == j - 1 and j > 1:
+					movement.tween_callback(pawns[other].react_to_pass)
 		if j == s.origin + step:
 			movement.parallel().tween_property(
 				n, "scale", Vector3.ONE * TILE_SIZE * 0.59, Race.STEP_SECONDS
@@ -1027,8 +1035,7 @@ func roll(results: Array, sides := 6):
 		if pair:
 			# Emphasize both dice together once the second one settles.
 			var highlight = block.create_tween()
-			if fast_roll:
-				highlight.set_speed_scale(Race.BOT_SPEED)
+			highlight.set_speed_scale(roll_speed)
 			highlight.tween_interval(Race.SETBACK_SPIN)
 			(
 				highlight
@@ -1037,8 +1044,7 @@ func roll(results: Array, sides := 6):
 				. set_ease(Tween.EASE_OUT)
 			)
 	var lifetime = dice.create_tween()
-	if fast_roll:
-		lifetime.set_speed_scale(Race.BOT_SPEED)
+	lifetime.set_speed_scale(roll_speed)
 	lifetime.tween_interval(duration)
 	lifetime.tween_callback(dice.queue_free)
 
@@ -1083,8 +1089,7 @@ func build_die(block, sides, result, side, duration):
 	# Let the second die settle a beat later, then hold both faces together.
 	var spin = Race.SETBACK_SPIN if side == 1 else 0.64
 	var tween = block.create_tween()
-	if fast_roll:
-		tween.set_speed_scale(Race.BOT_SPEED)
+	tween.set_speed_scale(roll_speed)
 	block.rotation = Vector3(5, -7 if side == 1 else 7, 3)
 	(
 		tween

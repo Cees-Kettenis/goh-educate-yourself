@@ -7,8 +7,11 @@ signal left(reason: String)
 const Race = preload("res://game/race.gd")
 const PORT = 37951
 const DISCOVERY = 37952
-const PROTOCOL = "goh-trivia-15"
+const PROTOCOL = "goh-trivia-16"
 var race = Race.new()
+var relaxed := false
+var fast_travel := false
+var quick_rivals := false
 var persist := true
 var save_dir = "user://"
 var s: Dictionary = {}
@@ -44,7 +47,7 @@ func join_traveller(animal: int, style: int, items: Array, alias_name: String):
 		animal < 0
 		or animal not in Race.CAST
 		or style < 0
-		or style >= Race.Cup.FIRST_MEDAL + Race.Cup.ENAMEL.size()
+		or style > Race.Cup.CROWN
 	):
 		return
 	if not preload("res://game/clothes.gd").valid(items):
@@ -255,6 +258,16 @@ func expire_phase() -> bool:
 	return true
 
 
+func question_ms():
+	return 30000 if race.tour and relaxed else Race.QUESTION_MS
+
+
+func movement_speed():
+	if race.player_is_bot():
+		return Race.BOT_SPEED * (1.6 if quick_rivals else 1.0)
+	return 1.75 if race.tour and fast_travel else 1.0
+
+
 func publish():
 	# A disconnect can republish the same phase. Keep the original deadline.
 	if race.s.phase != s.get("phase"):
@@ -269,13 +282,13 @@ func publish():
 			)
 		if race.player_is_bot():
 			if race.s.phase == "roll":
-				advance = 0.40
+				advance = 0.20 if quick_rivals else 0.40
 			elif race.s.phase in ["reveal", "event"]:
-				advance = 0.84
-			else:
-				advance /= Race.BOT_SPEED
+				advance = 0.50 if quick_rivals else 0.84
+		if race.s.phase in Race.MOVE_PHASES:
+			advance /= movement_speed()
 		if race.s.phase == "question":
-			phase_end_ms = match_time_ms() + Race.QUESTION_MS
+			phase_end_ms = match_time_ms() + question_ms()
 		elif race.s.phase == "reveal" and race.s.chosen == -1:
 			phase_end_ms = match_time_ms() + Race.TIMEOUT_REVEAL_MS
 		else:

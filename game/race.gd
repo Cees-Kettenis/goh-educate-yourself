@@ -6,6 +6,14 @@ const LENGTHS = [30, 50, 70]
 # Keep the original model IDs for saved travellers and the portrait atlas.
 const CAST = [0, 1, 2, 3, 4, 9]
 const NAMES = {0: "Jia Ren", 1: "Cees", 2: "Faris", 3: "Bexter", 4: "Jayid", 9: "Anne"}
+const SETBACK_LINES = {
+	0: "I meant to do that.",
+	1: "I checked the maths twice.",
+	2: "Wake me when we get there.",
+	3: "This was always Plan B.",
+	4: "So much for dinner at six.",
+	9: "At least I know the way."
+}
 const SPECIES = {0: "Corgi", 1: "Polar bear", 2: "Kitten", 3: "Tiger", 4: "Horse", 9: "Koala"}
 const BIO = {
 	0: "A loud Chinese corgi who insists he’s British. His trivia record inspired this game.",
@@ -201,6 +209,9 @@ func start():
 		p.merge(
 			{
 				"pos": 0,
+				"sixes": 0,
+				"backtracked": 0,
+				"worst_drop": 0,
 				"help_used": false,
 				"fork_used": false,
 				"risk_used": false,
@@ -284,8 +295,10 @@ func act(actor: int, op: String, value: int, lan: bool) -> bool:
 	if s.phase == "lobby":
 		return setup(actor, op, value, lan)
 	if s.phase == "over":
-		if tour or actor != 1 or op != "again":
+		if tour or actor != 1 or op not in ["again", "surprise"]:
 			return false
+		if op == "surprise":
+			s.country = (s.country + randi_range(1, COUNTRIES.size() - 1)) % COUNTRIES.size()
 		s.phase = "lobby"
 		if lan:
 			for i in range(s.players.size() - 1, 0, -1):
@@ -319,6 +332,8 @@ func act(actor: int, op: String, value: int, lan: bool) -> bool:
 			s.sides = p.next_sides
 			p.next_sides = 6
 			s.die = randi_range(1, s.sides)
+			if s.die == 6:
+				p.sixes = p.get("sixes", 0) + 1
 			move(s.die, "moving")
 		"question":
 			if op == "help" and not p.get("help_used", false):
@@ -413,6 +428,10 @@ static func roll_duration(phase: String) -> float:
 func move(distance: int, phase: String):
 	s.phase = phase
 	s.origin = player().pos
+	if phase == "setback":
+		var p = player()
+		p.backtracked = p.get("backtracked", 0) - distance
+		p.worst_drop = maxi(p.get("worst_drop", 0), -distance)
 	player().pos = mini(s.length, s.origin + distance)
 
 

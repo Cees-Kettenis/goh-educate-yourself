@@ -483,7 +483,19 @@ func medallion(parent, region):
 
 
 func outfit(pet, style, look = []):
-	if style >= Cup.FIRST_MEDAL:
+	if style == Cup.CROWN:
+		pet.graduation = group(pet.head, Vector3(0, .63, 0))
+		var crown = pet.graduation
+		cone(crown, Vector3.ZERO, .41, .46, .21, "ffbd27", 16)
+		cone(crown, Vector3.ZERO, .422, .453, .095, "116496", 16)
+		for i in 8:
+			var tip = group(crown, Vector3.BACK.rotated(Vector3.UP, i * TAU / 8) * .395)
+			cone(tip, Vector3.UP * .19, .154, .019, .27, "ffce40", 6)
+			ball(tip, Vector3.UP * .33, Vector3.ONE * .079, "16dabd")
+		cone(pet.collar, Vector3.ZERO, .56, .52, .20, "105784")
+		cone(pet.collar, Vector3.DOWN * .085, .57, .57, .052, "ffca35")
+		medallion(group(pet.core, Vector3(0, -.037, .57)), 0)
+	elif style >= Cup.FIRST_MEDAL:
 		var region = style - Cup.FIRST_MEDAL
 		for side in [-1, 1]:
 			var ribbon = group(pet.core, Vector3(.112 * side, .091, .452))

@@ -1,5 +1,6 @@
 extends RefCounted
 ## Persist country codes. Slot order matches the ticket's three stars.
+const CROWN = preload("res://game/cup_route.gd").CROWN
 const EMPTY = ["", "", ""]
 const SLOTS = ["Shoes", "Top", "Head"]
 const PATTERNS = [
@@ -31,10 +32,10 @@ func dress(pet, look, gear):
 	if look[1]:
 		var top = catalog[look[1]]
 		pet.torso.hide()
-		if gear not in [3, 7]:
+		if gear not in [3, 7, CROWN]:
 			pet.collar.hide()
 		pet.hem = shirt(pet.core, pet.arms, top, gear, pet.legs)
-	if look[2] and gear not in [6, 7]:
+	if look[2] and gear not in [6, 7, CROWN]:
 		pet.headwear = hat(pet.head, look[2])
 		if pet.mane and catalog[look[2]].hat not in ["bloom", "braid"]:
 			pet.mane.hide()
@@ -95,7 +96,7 @@ func shirt(core, arms, d, gear, legs = []):
 	var back = t.ball(core, Vector3(0, -.286, 0), Vector3(hem * 1.98, .22, hem * 1.87), a)
 	t.cone(core, Vector3(0, -.307, 0), hem + .005, hem, .057, c, 32).scale.z = .95
 	t.cone(core, Vector3(0, -.253, 0), hem - .003, hem - .01, .025, b, 32).scale.z = .95
-	if gear not in [3, 7]:
+	if gear not in [3, 7, CROWN]:
 		t.cone(core, Vector3(0, .151, 0), .47, .435, .122, a, 32)
 		t.cone(core, Vector3(0, .11, 0), .472, .47, .032, b, 32)
 	for i in 2:

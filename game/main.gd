@@ -19,6 +19,7 @@ var travel = preload("res://game/tour_ui.gd").new(self, tour)
 var world = preload("res://game/world.gd").new()
 var net = preload("res://game/session.gd").new()
 var audio = preload("res://game/audio.gd").new()
+var preferences = preload("res://game/preferences.gd").new(self)
 var layer = CanvasLayer.new()
 var ui: Control
 var overlay: Control
@@ -71,6 +72,7 @@ func _ready():
 	add_child(net)
 	add_child(layer)
 	add_child(audio)
+	preferences.load_settings()
 	world.step_landed.connect(audio.landed)
 	world.shower.connect(audio.shower)
 	world.entering_country.connect(welcome)
@@ -78,6 +80,8 @@ func _ready():
 	net.rooms_changed.connect(render_rooms)
 	net.left.connect(home)
 	home()
+	if audio.enabled and not preferences.enabled("arrived"):
+		preload("res://game/arrival.gd").intro(self)
 
 
 func wipe(where):
@@ -415,11 +419,18 @@ func home(reason = ""):
 	logo("GOH", 68, 172, GOLD)
 	logo("Educate", 228, 99, PAPER)
 	logo("Yourself", 319, 103, PAPER)
-	btn(ui, "World Tour", 68, 465, 385, 77, save_picker.bind(true), GOLD, 35)
-	btn(ui, "Multiplayer", 68, 559, 385, 62, multiplayer_menu, PAPER, 27)
-	btn(ui, "Wardrobe", 68, 638, 385, 62, wardrobe.open, PAPER, 27)
+	if tour.profile.checkpoint:
+		btn(ui, "Continue journey", 68, 454, 385, 61, travel.launch.bind(-1, true), GOLD, 30)
+		btn(ui, "World Tour", 68, 525, 385, 52, save_picker.bind(true), PAPER, 25)
+		btn(ui, "Multiplayer", 68, 588, 385, 52, multiplayer_menu, PAPER, 25)
+		btn(ui, "Wardrobe", 68, 651, 385, 52, wardrobe.open, PAPER, 25)
+	else:
+		btn(ui, "World Tour", 68, 465, 385, 77, save_picker.bind(true), GOLD, 35)
+		btn(ui, "Multiplayer", 68, 559, 385, 62, multiplayer_menu, PAPER, 27)
+		btn(ui, "Wardrobe", 68, 638, 385, 62, wardrobe.open, PAPER, 27)
 	btn(ui, "Settings", 68, 718, 216, 47, navigation, INK, 22, PAPER)
 	btn(ui, "Quit", 299, 718, 154, 47, shutdown, INK, 22, PAPER)
+	txt(ui, "v" + ProjectSettings.get_setting("application/config/version", "1.0"), 1280, 752, 130, 38, 19, PAPER, 2)
 	if reason:
 		var note = dialog(620, 263)
 		txt(note, reason, 33, 29, 554, 122, 28, INK, 1, true)
@@ -437,7 +448,7 @@ func multiplayer_menu():
 
 func navigation():
 	var on_tour = screen == "tour"
-	var p = dialog(734, 531 if on_tour else 395)
+	var p = dialog(734, 597 if on_tour else 461)
 	txt(p, "Tour menu" if on_tour else "Settings", 36, 22, 418, 60, 39, INK, 0)
 	btn(p, "Back", 562, 26, 136, 51, dismiss, SKY, 23)
 	var totals = (
@@ -453,13 +464,23 @@ func navigation():
 		y += 72
 	btn(p, "Study notes", 36, y, 321, 56, travel.study, SKY, 23)
 	btn(p, "Tour guide", 377, y, 321, 56, travel.guide, SKY, 23)
-	sound_buttons(p, 36, y + 76, 154)
+	btn(p, "Play settings", 36, y + 76, 321, 48, preferences.open, SKY, 21)
 	btn(p, "How to play", 377, y + 76, 321, 48, help, INK, 21, PAPER)
+	sound_buttons(p, 36, y + 142, 154)
 	if on_tour:
-		btn(p, "Home", 211, 450, 312, 50, home, INK, 22, PAPER)
+		btn(p, "Home", 377, y + 142, 321, 48, home, INK, 22, PAPER)
+	else:
+		btn(p, "Replay intro", 377, y + 142, 321, 48, replay_intro, SKY, 21)
+
+
+func replay_intro():
+	dismiss()
+	preload("res://game/arrival.gd").intro(self)
 
 
 func dialog(w, h, back: Callable = dismiss):
+	if ui and ui.has_node("Arrival"):
+		ui.get_node("Arrival").queue_free()
 	# Switching between menu pages must not resume the race.
 	clear_dialog()
 	dialog_back = back
@@ -591,7 +612,12 @@ func help():
 	txt(note, "How to play", 0, 16, 748, 57, 41)
 	txt(
 		note,
-		"Highest roll starts. Everyone plays once per turn. You have 15 seconds to answer. A miss limits your next roll as shown below.",
+		(
+			"You go first. You have %d seconds to answer. A miss limits your next roll as shown below."
+			% (30 if net.relaxed else 15)
+			if screen == "tour" or (screen == "match" and net.race.tour)
+			else "Highest roll starts in multiplayer. You have 15 seconds to answer. A miss limits your next roll as shown below."
+		),
 		37,
 		77,
 		674,
@@ -648,8 +674,8 @@ func help():
 	btn(note, "Got it", 507, 649, 210, 59, back, GOLD)
 
 
-func credits():
-	var note = dialog(895, 704, help)
+func credits(back = help):
+	var note = dialog(895, 704, back)
 	var viewer = TextEdit.new()
 	note.add_child(viewer)
 	viewer.position = Vector2(30, 25)
@@ -668,7 +694,7 @@ func credits():
 	for key in licenses:
 		content += "\n" + key + "\n" + licenses[key] + "\n"
 	viewer.text = content
-	btn(note, "Back", 300, 619, 295, 57, help, GOLD)
+	btn(note, "Back", 300, 619, 295, 57, back, GOLD)
 
 
 func browse():
@@ -802,6 +828,8 @@ func refresh():
 				if s.picture.begins_with("sound-"):
 					audio.call_sound(s.picture.trim_prefix("sound-"))
 			"reveal":
+				if s.get("party_kind", "") and s.locked.size() == s.participants.size():
+					audio.play("flip", -10., 1.45)
 				audio.play("right" if s.chosen == s.correct else "wrong")
 				if s.chosen != s.correct and not s.players[s.turn].get("bot", false):
 					missed.append([s.prompt, Race.solution(s), s.fact])
@@ -812,7 +840,7 @@ func refresh():
 	)
 	if s.phase in Race.MOVE_PHASES:
 		if previous != s.phase:
-			world.move(s)
+			world.move(s, net.movement_speed())
 	else:
 		world.place(s)
 	wipe("match")
@@ -857,6 +885,11 @@ func refresh():
 			var p = s.players[s.turn]
 			if old_round != s.round or previous in ["lobby", "order_die"]:
 				announce_turn()
+			elif not s.has("tour") and s.players.size() > 1:
+				var prompt = frame(ui, INK, 501, 95, 438, 59, 26, 5)
+				var turn = Race.display(p) + " to roll"
+				txt(prompt, turn, 8, 0, 422, 59, 30 if turn.length() < 19 else 25, GOLD)
+
 			if s.stamp >= 0 and active:
 				stamp_note(ui, s.stamp)
 			if active:
@@ -892,9 +925,11 @@ func refresh():
 			var result = (
 				"%d + %d  •  Back %d spaces!" % [s.setback_dice[0], s.setback_dice[1], distance]
 			)
+			if distance >= 10:
+				label.add_theme_font_size_override("font_size", 21)
+				result += "\n" + Race.SETBACK_LINES[s.players[s.turn].avatar]
 			var reveal = label.create_tween()
-			if s.players[s.turn].get("bot", false):
-				reveal.set_speed_scale(Race.BOT_SPEED)
+			reveal.set_speed_scale(net.movement_speed())
 			reveal.tween_interval(Race.SETBACK_SPIN)
 			reveal.tween_callback(label.set.bind("text", result))
 	if s.phase != "over":
@@ -1531,7 +1566,7 @@ func update_clock():
 			last_tick = seconds
 			audio.play("tick", -17.0, 1.0 + (3 - seconds) * 0.13)
 		countdown.text = "%d s" % seconds
-		time_bar.size.x = time_bar.get_parent().size.x * left / Race.QUESTION_MS
+		time_bar.size.x = time_bar.get_parent().size.x * left / net.question_ms()
 		var tint = Color("ce3045") if seconds <= 5 else INK
 		time_bar.modulate = tint
 		countdown.add_theme_color_override("font_color", tint)
@@ -1748,6 +1783,9 @@ func celebrate(dim):
 func multiplayer_results(dim):
 	var p = frame(dim, PAPER, 390, 57, 660, 693, 36, 10)
 	btn(dim, "Passport", 25, 24, 199, 48, open_passport, GOLD, 22)
+	btn(dim, "Class awards", 25, 89, 199, 48, preload("res://game/awards.gd").open.bind(self), MINT, 22)
+	if net.mode != "guest":
+		btn(dim, "Random rematch", 25, 154, 245, 48, net.command.bind("surprise"), SKY, 22)
 	var winner = s.players[s.turn]
 	animated_pet(
 		p,
@@ -1834,6 +1872,21 @@ func _unhandled_input(event):
 
 
 func _unhandled_key_input(event):
+	if (
+		screen == "match" and active and not overlay
+		and event.pressed and not event.echo and not event.get_modifiers_mask()
+	):
+		if s.phase == "question" and not s.party_kind and event.keycode in [KEY_A, KEY_B, KEY_C, KEY_D]:
+			var answer = event.keycode - KEY_A
+			if answer not in s.hidden:
+				trips.submit(answer)
+		elif event.keycode == KEY_SPACE:
+			if s.phase == "order":
+				net.command("opening_roll")
+			elif s.phase == "roll":
+				net.command("roll")
+			elif s.phase == "reveal" and s.chosen != -1:
+				net.command("next")
 	if event.is_action_pressed("ui_cancel"):
 		if is_instance_valid(overlay):
 			dialog_back.call()
@@ -1988,7 +2041,7 @@ func animated_pet(parent, avatar, mood, wearing, pos, factor, gear = 0, look = [
 	parent.add_child(view)
 	var camera = Camera3D.new()
 	camera.projection = Camera3D.PROJECTION_ORTHOGONAL
-	var hat = wearing or gear in [6, 7] or (look and look[2] != "")
+	var hat = wearing or gear in [6, 7, Clothes.CROWN] or (look and look[2] != "")
 	camera.size = 3.35 if hat else 3.02
 	camera.position = Vector3(0, 1.5 if hat else 1.32, 5)
 	view.add_child(camera)

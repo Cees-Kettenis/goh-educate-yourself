@@ -34,11 +34,14 @@ var travel := 0.0
 var bearing := 0.0
 var distance_steps := 0.0
 var greeting := false
+var neighbour := 0.0
 var champion := false
 var graduation: Node3D
 var headwear: Node3D
 var spin = false
 var ready_to_roll := false
+var surprise := 0.0
+var waiting := false
 
 
 static func card_mood(state) -> Mood:
@@ -100,6 +103,7 @@ func think():
 
 
 func _process(delta):
+	surprise = maxf(0., surprise - delta)
 	elapsed += delta
 	phase += delta
 	var sway = sin(phase * 2.6)
@@ -168,6 +172,11 @@ func _process(delta):
 		run_pose()
 	elif mood != Mood.THINKING:
 		personality(jump, droop)
+		flourish(jump, droop)
+	if greeting and neighbour != 0.:
+		var glance = smoothstep(.56, .96, sin(phase * .83))
+		head.rotation.y += neighbour * .62 * glance
+		head.rotation.z += neighbour * .11 * glance
 	if champion:
 		for i in 2:
 			var a = smoothstep(.32, 1., elapsed)
@@ -402,3 +411,49 @@ func personality(jump, droop):
 			head.rotation.z += .29 * beat
 			head.rotation.y += .52 * sin(phase * .94)
 			arms[0].rotation.z -= .5 * beat
+
+
+func react_to_pass():
+	surprise = .86
+
+
+func flourish(jump, droop):
+	# Each gesture returns to the normal pose between beats.
+	var beat = sin(elapsed * TAU / 1.225)
+	var cheer = jump if mood == Mood.HAPPY else 0.
+	var sigh = droop * exp(-elapsed * .64)
+	match kind:
+		Kind.CORGI:
+			arms[0].rotation.z -= cheer * .88
+			ears[1].rotation.z += sigh * .57
+		Kind.BEAR:
+			for i in 2:
+				arms[i].rotation.x -= cheer * 1.5
+				arms[i].rotation.z *= 1. - cheer * .91
+			head.rotation.x += sigh * .45
+		Kind.CAT:
+			head.rotation.z += cheer * .38 * beat
+			arms[1].rotation.x -= .91 * sigh
+			feet[0].position.z += .21 * cheer
+		Kind.TIGER:
+			body.rotation.y += cheer * .85 * beat
+			arms[0].rotation.x -= cheer * 1.15
+			head.rotation.y -= sigh * .48
+		Kind.HORSE:
+			feet[int(beat > 0)].position.z += .37 * cheer
+			head.rotation.x -= cheer * .27
+			body.rotation.x += sigh * .18
+		Kind.KOALA:
+			body.rotation.z += cheer * .35 * beat
+			arms[0].rotation.z -= cheer * .73
+			head.rotation.z -= sigh * .53
+	if surprise > 0. and mood == Mood.IDLE:
+		var startle = sin(PI * surprise / .86)
+		head.rotation.y += .67 * startle
+		body.position.y += .14 * startle
+		arms[1].rotation.z += .98 * startle
+	elif waiting and mood == Mood.IDLE and not ready_to_roll:
+		var nod = smoothstep(.7, 1., cos(phase * .54))
+		head.rotation.x += nod * .52
+		eyes[0].scale.y *= 1. - nod * .95
+		eyes[1].scale.y *= 1. - nod * .95

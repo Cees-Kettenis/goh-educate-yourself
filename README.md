@@ -2,7 +2,23 @@
 
 A trivia game for people who were absolutely certain until the answers came out.
 
+## Controls and settings
+
+The opening sequence plays on first launch. Choose **Skip** to go straight to the menu or **Settings → Replay intro** to watch it again.
+
+Press **Space** to roll or continue after an answer. Press **A**, **B**, **C** or **D** to answer an individual question. Party rounds use the keys shown beside each player.
+
+Open **Settings → Play settings** on the home screen, or **Esc → Play settings** on the globe. Adjust music and effects separately, switch to fullscreen, or start races with the full map in view. You can still switch between the full map and the follow camera during a race.
+
+Turn on **Globe patterns** for dots on open countries, stripes on partially completed countries and crosses on completed countries. Locked countries stay plain.
+
+In World Tour, choose 15 or 30 seconds for trivia questions. **Fast travel** speeds up your dice and movement. **Quick rival turns** speeds up computer opponents independently. Cup events, free play and LAN keep their usual timers. These preferences apply to all three saves on this computer.
+
 ## World Tour
+
+On a fresh globe, **Create your passport** lets you pick a character and enter a name before your first race. You can also start immediately and change your traveller later in the wardrobe.
+
+If the active save has an unfinished race, choose **Continue journey** on the home screen to go straight to your saved turn.
 
 Press **F5** in Godot and choose **World Tour**. Select **Save 1** to continue your original journey or start a separate tour in **Save 2** or **Save 3**. Pick any of the 197 countries on a new save. Drag the globe to spin, scroll to zoom or use **Find country** to search by name or code. Your first race sets your starting country. Win it to earn your first star and open nearby stops in that region.
 
@@ -19,6 +35,14 @@ After leaving a race, choose **Resume** on the country card to continue or **New
 Choose **Goals & rewards** to preview the clothing for each star. The results screen shows your best streak, accuracy and new rewards. Choose **Try outfit** to see your traveller wearing the new pieces or **Continue travelling** to return to the globe.
 
 Your knowledge points become XP when the race ends. **My collection** shows your 3D souvenirs, passport clues, topic scores and gear. Missed local questions can return only on their own country’s board after an intervening trip. General questions can return on any board that includes them. A correct comeback earns two extra points.
+
+### Travel journal and homecoming
+
+Open **My collection → Travel journal** to follow your first country victories in groups of ten. Hover over a flag for its name. Older saves show earlier victories as pins because those saves did not record the order.
+
+The journal records your longest streak within a race, biggest setback, narrowest cup victory and the country that took the most attempts to win. Topic rankings start after five answers in a subject. New race records begin when you start playing this version.
+
+After winning the World Championship, choose **Homecoming** for a reunion with the other travellers. You can replay it from the journal. Collect all 591 stars to turn the journal into a golden passport and unlock the Atlas regalia in **My collection → Gear**. The crown uses the headwear slot.
 
 ### Travel room and discoveries
 
@@ -58,7 +82,7 @@ The [197 events](data/challenges.json) use ten puzzle types, from matching Malay
 
 ### Save slots
 
-Press **Esc** on the home screen or globe, then choose **Switch** beside the active save number to switch between three local saves. Your original progress stays in Save 1. Older saves keep earned stars, completed cups and the current race. The earliest recorded win sets the starting region. Each slot has its own traveller, wardrobe, XP, stars, cups, souvenirs, passport stamps, study notes, question history and unfinished race. The game remembers the last slot you chose. Shared-PC and LAN games use that slot's traveller.
+Press **Esc** on the home screen or globe, then choose **Switch** beside the active save number to switch between three local saves. Your original progress stays in Save 1. Older saves keep earned stars, completed cups and the current race. The starting country determines the first region. The game keeps the previous profile as a backup and tries it if the main profile is missing, empty or unreadable. Each slot has its own traveller, wardrobe, XP, stars, cups, souvenirs, passport stamps, study notes, question history and unfinished race. The game remembers the last slot you chose. Shared-PC and LAN games use that slot's traveller.
 
 To reuse a slot, select **World Tour**, choose **Delete** beside that save and confirm the slot number. This permanently clears that slot, including its traveller, unlocks, unfinished race and question history. **Cancel** or **Esc** keeps the save.
 
@@ -77,6 +101,8 @@ The world boards share four music themes. Malaysia has a Malay zapin-inspired tu
 Choose **Multiplayer** then **Host LAN** for a game on a trusted local network. Everyone else selects **Join LAN** and chooses the lobby or types the host's IPv4 address. Each computer controls one character. Guests pick a character and select **Ready**. A change to the route clears guest readiness. The host starts the race. Use the same game version on every computer.
 
 If discovery fails, check that the devices can reach each other. The host uses UDP 37951 for the game and UDP 37952 for discovery. LAN play has no password or encryption. A guest who disconnects during a race hands their piece to the host until the next lobby. Closing the host ends the game.
+
+At the finish, **Class awards** shows a group picture and awards for correct answers, sixes rolled, spaces lost at END and knowledge points. Players share tied awards. **Random rematch** keeps the group and picks a different country. LAN guests confirm readiness again in the lobby.
 
 ### Party rounds
 
@@ -143,6 +169,8 @@ godot --headless --export-release Windows
 godot --headless --export-release macOS
 ```
 
+For a clean three-platform release with Windows icon and version metadata, run `bash tools/release.sh` from the repository root. The script uses the three local release templates above, Godot, ImageMagick, Node.js, npm and sha256sum. It installs resedit 2.0.3 under the ignored build directory on first use. It writes the games and checksums to `build/release-1.0.0/`. The original templates stay intact. Run `python3 tools/arrival.py` only to regenerate the opening music.
+
 ## Question data
 
 Every board has 700 playable questions. The four difficulty piles contain 280, 187, 140 and 93 cards. Each starts with the available local cards, then fills the remaining places from one offline general knowledge bank. The [country report](tools/question_counts.csv) lists the local and general counts per tier. The same general cards can appear on different boards.
@@ -191,6 +219,8 @@ godot --headless --script tests/wardrobe.gd
 godot --headless --script tests/local.gd
 godot --headless --script tests/pets.gd
 godot --headless --script tests/timer.gd
+godot --headless --script tests/preferences.gd
+godot --headless --script tests/polish.gd
 godot --headless --script tests/sound.gd
 godot --headless --fixed-fps 30 --script tests/camera.gd
 ```

@@ -64,7 +64,7 @@ GA|Which doctor founded a hospital at Lambaréné in 1913?|Albert Schweitzer|Lou
 GM|What shape best describes the main territory of The Gambia?|A narrow river corridor|A chain of atolls|A circular plateau|A mountain basin|Its boundaries follow the lower course of the Gambia River.
 GE|What ferments in large clay vessels called qvevri?|Wine|Yogurt|Soy sauce|Cider|Traditional Georgian winemakers bury the vessels in the ground.
 DE|What did Johannes Gutenberg use to reproduce pages in Mainz?|Movable metal type|Photocopiers|Carbon paper|Laser printers|Gutenberg's workshop printed its famous Bible in the 1450s.
-GH|What is kente made by interlacing colourful threads?|Cloth|Pottery|Jewellery|Perfume|Narrow woven strips are sewn together into a larger textile.
+GH|What kind of product is kente, known for its colourful patterns in Ghana?|Cloth|Pottery|Jewellery|Perfume|Narrow woven strips are sewn together into a larger textile.
 GR|Which goddess was honoured by the Parthenon?|Athena|Hera|Artemis|Aphrodite|The temple stood on the Acropolis overlooking Athens.
 GD|Which spice appears on Grenada's flag?|Nutmeg|Cinnamon|Pepper|Saffron|The island's spice trade is represented by an open nutmeg pod.
 GT|Which ancient city has temple pyramids rising above the Petén rainforest?|Tikal|Cusco|Teotihuacan|Palenque|Tikal was one of the largest cities of the Maya world.

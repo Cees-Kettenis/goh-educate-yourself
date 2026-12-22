@@ -3,6 +3,8 @@ render_mode unshaded;
 
 uniform sampler2D borders : filter_linear, repeat_enable;
 uniform sampler2D palette : source_color, filter_nearest, repeat_disable;
+uniform sampler2D symbols : filter_nearest, repeat_disable;
+uniform bool patterns = false;
 varying vec3 local;
 
 void vertex() {
@@ -21,7 +23,22 @@ void fragment() {
 	float coast = (distances.x - 128.) / 31.;
 	float border = distances.y / 63.;
 	float aa = clamp(length(fwidth(p)) * float(size.x) / TAU * .43, .18, 1.25);
-	vec3 land = texture(palette, vec2((id * 255. + .5) / 256., .5)).rgb;
+	vec4 region = texture(palette, vec2((id * 255. + .5) / 256., .5));
+	vec3 land = region.rgb;
+	if (patterns) {
+		float symbol = texture(symbols, vec2((id * 255. + .5) / 256., .5)).r;
+		vec2 cell_uv = fract(FRAGCOORD.xy / 19.) - .5;
+		float stripe = abs(fract((FRAGCOORD.x + FRAGCOORD.y) / 18.) - .5);
+		float ink = 0.;
+		if (symbol > .85) {
+			ink = 1. - smoothstep(.065, .12, min(abs(cell_uv.x),abs(cell_uv.y)));
+		} else if (symbol > .5) {
+			ink = 1. - smoothstep(.075, .14, stripe);
+		} else if (symbol > .15) {
+			ink = 1. - smoothstep(.12, .19, length(cell_uv));
+		}
+		land = mix(land, vec3(.02,.07,.13), ink * .75);
+	}
 	float edge = min(coast, border);
 	land = mix(vec3(.088, .29, .33), land, smoothstep(.65, .72 + aa * 1.6, edge));
 	vec3 sea = mix(vec3(.005, .23, .54), vec3(.012, .63, .82), smoothstep(-1., .8, NORMAL.y));

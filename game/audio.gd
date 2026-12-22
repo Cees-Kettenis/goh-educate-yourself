@@ -26,11 +26,24 @@ var fade: Tween
 var enabled = DisplayServer.get_name() != "headless"
 
 
+func set_level(bus, percent):
+	var index = AudioServer.get_bus_index(bus)
+	AudioServer.set_bus_mute(index, percent == 0)
+	AudioServer.set_bus_volume_db(index, linear_to_db(maxf(percent, 1.) / 100.))
+
+
 func _ready():
+	for bus in ["Music", "Effects"]:
+		if AudioServer.get_bus_index(bus) == -1:
+			AudioServer.add_bus()
+			AudioServer.set_bus_name(AudioServer.bus_count - 1, bus)
+	music.bus = "Music"
+	rain.bus = "Effects"
 	add_child(music)
 	add_child(rain)
 	for i in 5:
 		var voice = AudioStreamPlayer.new()
+		voice.bus = "Effects"
 		add_child(voice)
 		voices.append(voice)
 

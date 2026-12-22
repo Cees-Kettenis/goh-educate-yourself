@@ -391,12 +391,14 @@ def basics(pack):
         currency = w.money[c]
         # A country name in the currency would give this away.
         unit = currency.split()[-1].lower()
+        # Keep geographic names and acronyms such as CFA in their original case.
+        display = " ".join([*currency.split()[:-1], unit]).replace("Israeli New ", "Israeli new ")
         if unit not in ("francs", "units", "marka") and len(unit) > 2:
             pack.add(
                 0,
                 "Money",
                 "purchase",
-                f"Which currency unit would you use at a market in {home}?",
+                f"Which currency is used in {home}?",
                 unit.capitalize(),
                 [
                     "Dollar",
@@ -412,18 +414,25 @@ def basics(pack):
                     "Baht",
                     "Ringgit",
                 ],
-                f"The currency of {home} is the {currency.lower()} ({w.ccy[c]}).",
+                f"The currency of {home} is the {display} ({w.ccy[c]}).",
             )
     if c in w.peak and c not in "AG VC FM VA NL AU IL PS CN BT ID IN CO MH FR AM GB".split():
         mountain = w.peak[c]
+        elevation = w.field(w.books[c], "Geography", "Elevation", "highest point")
+        height = re.search(r" (\d{1,3}(?:,\d{3})?) m\b", elevation)
+        detail = f" at {height[1]} m above sea level" if height else ""
+        # Both sides of the border name the same peak in their own language.
+        alternatives = [
+            None if {c, k} == {"AL", "MK"} else w.peak.get(k) for k in near[:20]
+        ]
         pack.add(
             2,
             "Mountains",
             "summit",
             f"Which is the highest point in {home}?",
             mountain,
-            [w.peak.get(k) for k in near[:20]],
-            f"{mountain} is the highest point in {home}.",
+            alternatives,
+            f"{mountain} is the highest point in {home}{detail}.",
         )
     if c in w.anthem and c not in "TV NZ ZA DK".split():
         song = w.anthem[c]
@@ -432,7 +441,7 @@ def basics(pack):
                 2,
                 "Music",
                 "anthem",
-                f"Which title belongs to the national anthem of {home}?",
+                f"What is the title of the national anthem of {home}?",
                 song,
                 [w.anthem.get(k) for k in near[:12]],
                 f"“{song}” is the national anthem of {home}.",
@@ -442,6 +451,8 @@ def basics(pack):
         and w.border[c]
     ):
         b = rng.choice(w.border[c])
+        others = [w.article(k) for k in w.border[c] if k != b]
+        extra = f" It also borders {others[0]}." if others else ""
         pack.add(
             0,
             "Neighbours",
@@ -449,7 +460,7 @@ def basics(pack):
             f"Which of these countries shares a land border with {home}?",
             names[b],
             [names[k] for k in near[:15] if k not in w.border[c] and c not in w.border[k]],
-            f"{names[c]} shares a land border with {w.article(b)}.",
+            f"{home[0].upper() + home[1:]} shares a land border with {w.article(b)}.{extra}",
         )
     indep = w.field(w.books[c], "Government", "Independence")
     match = re.fullmatch(r"\d+ (\w+) (\d{4}) \(from (?:the )?([A-Za-z ]+)\)", indep)
@@ -839,7 +850,7 @@ def culture(pack):
         ):
             continue
         q = {
-            "Arts": f"Which creative field brought {name} fame?",
+            "Arts": f"Which art form is {name} known for?",
             "Discovery": f"Which field is {name} known for?",
             "Sport": f"In which sport did {name} compete?",
         }[topic]

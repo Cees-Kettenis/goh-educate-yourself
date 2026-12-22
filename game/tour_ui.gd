@@ -1,5 +1,6 @@
 extends RefCounted
 ## Campaign screens share the game's buttons, type and card colours.
+const Journal = preload("res://game/journal.gd")
 const Clothes = preload("res://game/clothes.gd")
 const Race = preload("res://game/race.gd")
 const Pet = preload("res://game/pet.gd")
@@ -19,6 +20,7 @@ var globe
 var ticket
 var code = "MY"
 var choosing_start = false
+var legend
 var wardrobe_button
 var collection_page = 0
 
@@ -88,16 +90,26 @@ func open(target = ""):
 		PAPER
 	)
 	g.menu_button()
-	var key = g.frame(g.ui, Color("103653dd"), 34, 747, 692, 46, 23)
+	update_patterns()
+	if tour.storage_error:
+		g.txt(g.ui, "Save failed. Check available disk space.", 852, 737, 490, 43, 20, GOLD)
+	draw_ticket()
+
+
+func update_patterns():
+	var enabled = g.preferences.enabled("patterns")
+	globe.skin.set_shader_parameter("patterns", enabled)
+	if is_instance_valid(legend):
+		legend.queue_free()
+	legend = g.frame(g.ui, Color("103653dd"), 34, 747, 692, 46, 23)
 	var swatches = [Globe.UNAVAILABLE, Globe.OPEN, Globe.PARTIAL, Globe.COMPLETE]
 	var labels = ["Locked", "Open", "In progress", "Complete"]
 	for i in swatches.size():
 		var x = [30, 195, 332, 521][i]
-		g.frame(key, swatches[i], x, 13, 20, 20, 10)
-		g.txt(key, labels[i], x + 30, 0, 155, 46, 20, PAPER, 0)
-	if tour.storage_error:
-		g.txt(g.ui, "Save failed. Check available disk space.", 852, 737, 490, 43, 20, GOLD)
-	draw_ticket()
+		g.frame(legend, swatches[i], x, 13, 20, 20, 10)
+		if enabled:
+			g.txt(legend, ["", "•", "/", "+"][i], x, 8, 20, 30, 22, INK)
+		g.txt(legend, labels[i], x + 30, 0, 155, 46, 20, PAPER, 0)
 
 
 func guide():
@@ -238,7 +250,9 @@ func draw_ticket():
 			if not tour.profile.entry:
 				hint = "Choose any first stop in " + tour.chapters[region] + "."
 		var current = tour.active_region()
-		if current >= 0 and tour.cup_open(current) and not resume:
+		if not tour.profile.origin and not tour.profile.get("passport_ready", false):
+			g.btn(ticket, "Create your passport", 46, 551, 524, 54, preload("res://game/arrival.gd").passport.bind(g), MINT, 23)
+		elif current >= 0 and tour.cup_open(current) and not resume:
 			g.btn(
 				ticket,
 				"Race in the %s Cup" % tour.chapters[current],
@@ -458,6 +472,21 @@ func results(dim):
 	var p = g.frame(dim, PAPER, 357, 134, 726, 542, 36, 10)
 	var show_items = r.won and t.cup < 0 and (r.rewards or r.first)
 	var headline = "You won!" if r.won else Race.display(g.s.players[g.s.turn]) + " won"
+	var world_win = r.won and t.cup == tour.routes.size()
+	if world_win:
+		headline = "World Champion!"
+	elif r.won and t.cup < 0 and (r.first or r.rewards):
+		var complete = tour.stars(t.code).count(true) == 3
+		headline = "Three stars!" if complete else ("First victory!" if tour.profile.records.size() == 1 and r.first else "You won!")
+		var mark = g.seal(dim, 132, 271, 173, true)
+		mark.golden = complete
+		mark.pivot_offset = mark.size / 2
+		mark.scale = Vector2.ONE * 2.5
+		mark.modulate.a = 0
+		var stamp = mark.create_tween().set_parallel()
+		stamp.tween_property(mark, "modulate:a", 1., .22)
+		stamp.tween_property(mark, "scale", Vector2.ONE, .35).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		g.animated_pet(dim, person.avatar, Pet.Mood.HAPPY, false, Vector2(1092, 251), .95, person.gear, person.look)
 	g.txt(p, headline, 18, 14, 690, 65, 42)
 	var subtitle = r.name + ("   •   Things unlocked" if show_items else "")
 	if t.cup >= 0 and t.cup < tour.routes.size():
@@ -516,6 +545,9 @@ func results(dim):
 	if not r.won:
 		g.btn(p, "World Tour", 42, 451, 268, 61, open.bind(t.code), SKY, 23)
 		g.btn(p, "Retry", 326, 451, 358, 61, retry.bind(t.code, t.cup), GOLD, 26)
+	elif world_win:
+		g.btn(p, "World Tour", 40, 451, 249, 61, return_to_tour, SKY, 23)
+		g.btn(p, "Homecoming", 308, 451, 376, 61, Journal.homecoming.bind(g), GOLD, 26)
 	elif champion:
 		g.btn(p, "View medal", 42, 451, 240, 61, medal_case.bind(t.cup), SKY, 23)
 		g.btn(p, "World Tour", 300, 451, 384, 61, return_to_tour, GOLD, 25)
@@ -587,7 +619,7 @@ func collection(page = 0):
 	g.audio.select()
 	sky()
 	g.btn(g.ui, "World Tour", 38, 29, 197, 54, open, INK, 22, PAPER)
-	g.txt(g.ui, "My collection", 258, 22, 309, 64, 38, PAPER, 0)
+	g.btn(g.ui, "Travel journal", 258, 29, 292, 54, Journal.open.bind(g), GOLD, 22)
 	g.btn(g.ui, "Travel room", 573, 29, 216, 54, room, GOLD, 22)
 	g.btn(g.ui, "Study notes", 1030, 29, 201, 54, study, MINT, 22)
 	g.btn(g.ui, "Home", 1251, 29, 146, 54, g.home, INK, 22, PAPER)
@@ -641,7 +673,7 @@ func collection(page = 0):
 		BLUE
 	)
 	var shelf = g.frame(g.ui, Color("103653"), 525, 114, 870, 643, 33, 9)
-	var keys = profile.records.keys()
+	var keys = tour.souvenir_order()
 	keys.reverse()
 	collection_page = clampi(page, 0, maxi(0, (keys.size() - 1) / 6))
 	g.txt(shelf, "Souvenir shelf", 30, 18, 510, 56, 33, PAPER, 0)
@@ -811,7 +843,7 @@ func medal_case(region = -1):
 
 
 func gear_menu():
-	var p = g.dialog(790, 548)
+	var p = g.dialog(790, 622)
 	g.txt(p, "Travel gear", 35, 18, 500, 63, 34, INK, 0)
 	g.btn(p, "Back", 612, 23, 141, 51, g.dismiss, SKY, 22)
 	for i in tour.GEAR.size():
@@ -840,11 +872,19 @@ func gear_menu():
 		b.disabled = not ready
 
 
+	var crown = tour.Cup.CROWN
+	var earned = tour.can_equip(crown)
+	var caption = "Atlas regalia   •   %d / %d stars" % [tour.star_count(), tour.codes.size() * 3]
+	if earned:
+		caption = "Atlas regalia equipped" if tour.profile.gear == crown else "Equip Atlas regalia"
+	g.btn(p, caption, 32, 514, 724, 69, equip.bind(crown), GOLD, 24).disabled = not earned
+
+
 func equip(item):
 	if not tour.can_equip(item):
 		return
 	tour.profile.gear = item
-	if item in [6, 7]:
+	if item in [6, 7, tour.Cup.CROWN]:
 		tour.profile.look[2] = ""
 	g.net.traveller(tour.profile)
 	tour.save()

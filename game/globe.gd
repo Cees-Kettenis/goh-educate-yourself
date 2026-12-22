@@ -27,6 +27,9 @@ var planet: Node3D
 var pin: Node3D
 var plane: Node3D
 var colours = Image.create_empty(256, 1, false, Image.FORMAT_RGB8)
+var patterns = Image.create_empty(256, 1, false, Image.FORMAT_R8)
+var pattern_lookup: ImageTexture
+var skin = ShaderMaterial.new()
 var lookup: ImageTexture
 var tour
 var current = ""
@@ -76,8 +79,9 @@ func create(parent, progress, code):
 	earth.mesh.height = 2.0
 	earth.mesh.radial_segments = 144
 	earth.mesh.rings = 80
-	var skin = ShaderMaterial.new()
 	skin.shader = preload("res://art/globe.gdshader")
+	pattern_lookup = ImageTexture.create_from_image(patterns)
+	skin.set_shader_parameter("symbols", pattern_lookup)
 	lookup = ImageTexture.create_from_image(colours)
 	skin.set_shader_parameter("borders", IDs)
 	skin.set_shader_parameter("palette", lookup)
@@ -116,9 +120,13 @@ func fly(code, animate = true):
 	origin = destination
 	current = code
 	for i in tour.codes.size():
-		colours.set_pixel(i + 1, 0, country_color(tour.codes[i]))
+		var color = country_color(tour.codes[i])
+		var symbol = [UNAVAILABLE, OPEN, PARTIAL, COMPLETE].find(color) / 3.0
+		patterns.set_pixel(i + 1, 0, Color(symbol, 0., 0.))
+		colours.set_pixel(i + 1, 0, color)
 	# The globe atlas reserves 255 for land without a playable board.
 	colours.set_pixel(255, 0, UNAVAILABLE)
+	pattern_lookup.update(patterns)
 	lookup.update(colours)
 	destination = surface(centres[code])
 	pin.position = destination
@@ -308,7 +316,7 @@ func reveal_region(countries):
 func highlight(weight, countries):
 	var frame = colours.duplicate()
 	for code in countries:
-		frame.set_pixel(
-			tour.codes.find(code) + 1, 0, country_color(code).lerp(Color("ffdb48"), weight)
-		)
+		var index = tour.codes.find(code) + 1
+		var color = colours.get_pixel(index, 0)
+		frame.set_pixel(index, 0, color.lerp(Color("ffdb48"), weight))
 	lookup.update(frame)

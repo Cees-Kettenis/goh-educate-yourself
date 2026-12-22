@@ -201,6 +201,7 @@ func check_region_unlock(game):
 	press(game.overlay, "Back")
 	for code in game.tour.routes[0]:
 		if not game.tour.profile.records.has(code):
+			game.tour.profile.win_order.append(code)
 			game.tour.profile.records[code] = {
 				"stars": [true, false, false], "accuracy": 50, "wins": 1
 			}

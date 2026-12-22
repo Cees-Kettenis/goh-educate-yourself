@@ -213,8 +213,8 @@ func draw_grid():
 				else "Unlock each piece by earning stars."
 			)
 		)
-	elif look[2] and g.tour.profile.gear in [6, 7]:
-		tip = "Saving replaces your graduation cap."
+	elif look[2] and g.tour.profile.gear in [6, 7, Clothes.CROWN]:
+		tip = "Saving replaces your equipped headgear."
 	elif not g.tour.star_count():
 		tip = "Win a World Tour race to earn your first pair of shoes."
 	g.txt(grid, tip, 0, 560, 383, 64, 19, g.BLUE, 0, true)
@@ -239,7 +239,7 @@ func draw_model():
 	details.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	g.frame(details, g.SKY, 39, 96, 440, 466, 55)
 	var gear = g.tour.profile.gear
-	if look[2] and gear in [6, 7]:
+	if look[2] and gear in [6, 7, Clothes.CROWN]:
 		gear = 0
 	g.animated_pet(details, avatar, Pet.Mood.IDLE, false, Vector2(47, 29), 1.37, gear, look)
 	g.btn(details, "<", 52, 284, 51, 51, change_pet.bind(-1), g.INK, 22, g.PAPER)

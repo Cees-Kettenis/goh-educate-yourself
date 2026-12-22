@@ -132,6 +132,9 @@ var profile = {
 	"nickname": "",
 	"xp": 0,
 	"records": {},
+	"journal": {},
+	"win_order": [],
+	"passport_ready": false,
 	"cups": {},
 	"mistakes": [],
 	"topics": {},
@@ -143,6 +146,7 @@ var profile = {
 }
 var path: String
 var storage_error = false
+var recovered = false
 var question = []
 var summary = {}
 var rng = RandomNumberGenerator.new()
@@ -158,13 +162,17 @@ func _init(file := "user://world-tour.cfg"):
 	if path.is_empty():
 		return
 	var cfg = ConfigFile.new()
-	if cfg.load(path) == OK or cfg.load(path + ".bak") == OK:
+	# An empty file is valid ConfigFile syntax, but contains no traveller.
+	if cfg.load(path) != OK or not cfg.has_section("tour"):
+		cfg = ConfigFile.new()
+		recovered = cfg.load(path + ".bak") == OK and cfg.has_section("tour")
+	if cfg.has_section("tour"):
 		for key in profile:
 			var value = cfg.get_value("tour", key, profile[key])
 			if typeof(value) == typeof(profile[key]):
 				profile[key] = value
 
-	# Older profiles stored wins in visit order, but no starting country.
+	# Preserve the existing starting-country fallback for legacy tours.
 	if not profile.origin:
 		if profile.records:
 			profile.origin = profile.records.keys()[0]
@@ -206,7 +214,7 @@ func can_wear(look):
 func save_traveller(look, avatar, nickname):
 	if not can_wear(look) or avatar not in Race.CAST:
 		return false
-	if look[2] and profile.gear in [6, 7]:
+	if look[2] and profile.gear in [6, 7, Clothes.CROWN]:
 		profile.gear = 0
 	profile.look = look.duplicate()
 	profile.avatar = avatar
@@ -224,10 +232,12 @@ func save():
 	storage_error = cfg.save(path + ".tmp") != OK
 	if not storage_error:
 		var full = ProjectSettings.globalize_path(path)
-		if FileAccess.file_exists(path):
+		if not recovered and FileAccess.file_exists(path):
 			storage_error = DirAccess.rename_absolute(full, full + ".bak") != OK
 		if not storage_error:
 			storage_error = DirAccess.rename_absolute(full + ".tmp", full) != OK
+			if not storage_error:
+				recovered = false
 	if storage_error:
 		push_warning("Could not save your World Tour.")
 
@@ -312,6 +322,15 @@ func stars(code):
 	return profile.records.get(code, {}).get("stars", [false, false, false])
 
 
+func earlier_wins():
+	# ConfigFile sorts dictionary keys. Older saves have no reliable route order.
+	return profile.records.keys().filter(func(code): return code not in profile.win_order)
+
+
+func souvenir_order():
+	return earlier_wins() + profile.win_order
+
+
 func star_count():
 	var total = 0
 	for c in profile.records:
@@ -332,12 +351,16 @@ func title_text():
 
 
 func gear_name(item):
+	if item == Cup.CROWN:
+		return "Atlas regalia"
 	if item >= Cup.FIRST_MEDAL:
 		return chapters[item - Cup.FIRST_MEDAL] + " medal"
 	return GEAR[item]
 
 
 func can_equip(item):
+	if item == Cup.CROWN:
+		return star_count() == codes.size() * 3
 	if item >= Cup.FIRST_MEDAL:
 		var region = item - Cup.FIRST_MEDAL
 		return region < chapters.size() and profile.cups.has(chapters[region])
@@ -638,6 +661,8 @@ func finish(s):
 			best.stars[i] = best.stars[i] or earned[i]
 		best.accuracy = maxi(best.accuracy, accuracy)
 		best.wins += 1
+		if not profile.records.has(t.code):
+			profile.win_order.append(t.code)
 		profile.records[t.code] = best
 		if profile.entry == t.code:
 			profile.entry = ""
@@ -675,6 +700,27 @@ func finish(s):
 	profile.mistakes = profile.mistakes.filter(func(m): return m.card[9].id not in t.seen)
 	profile.mistakes.append_array(t.mistakes)
 	profile.mistakes = profile.mistakes.slice(-40)
+	var journal = profile.journal
+	journal.streak = maxi(journal.get("streak", 0), t.best_streak)
+	if p.get("worst_drop", 0) > journal.get("drop", 0):
+		journal.drop = p.worst_drop
+		journal.setback = name
+	if won and t.cup >= 0:
+		var gap = s.length
+		for rival in s.players.slice(1):
+			gap = mini(gap, s.length - rival.pos)
+		if gap < journal.get("gap", 999):
+			journal.gap = gap
+			journal.cup = name if name == WORLD else name + " Cup"
+	if t.cup < 0 and (not profile.records.has(t.code) or before < profile.records.size()):
+		var attempts = journal.get("attempts", {})
+		attempts[t.code] = attempts.get(t.code, 0) + 1
+		if won and attempts[t.code] > journal.get("tries", 0):
+			journal.tries = attempts[t.code]
+			journal.hardest = name
+		journal.attempts = attempts
+	if rewards and can_equip(Cup.CROWN):
+		next = "All %d stars! Atlas regalia unlocked" % star_count()
 	profile.runs += 1
 	profile.xp += p.points
 	for i in range(1, GEAR.size() - 1):

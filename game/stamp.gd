@@ -3,6 +3,7 @@ extends Control
 var country: int
 var collected: bool
 var ink: Color
+var golden = false
 const PAPER = Color("fff6de")
 
 
@@ -12,6 +13,8 @@ func _draw():
 		if collected
 		else Color("a5adac")
 	)
+	if golden:
+		ink = Color("b4740a")
 	draw_set_transform(size * 0.5, -0.12, Vector2.ONE * size.x / 100.)
 	draw_circle(Vector2.ZERO, 47, ink, true, -1, true)
 	draw_circle(Vector2.ZERO, 43, PAPER, false, 2, true)

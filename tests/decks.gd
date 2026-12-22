@@ -54,6 +54,10 @@ func _initialize():
 				prompts[key] = true
 				facts[card[9].id] = true
 				notes[card[6]] = true
+				# The two local names describe the same summit on the border.
+				if card[2] in ["Maja e Korabit", "Golem Korab"]:
+					for option in card.slice(3, 6):
+						assert(option not in ["Maja e Korabit", "Golem Korab"])
 				var choices = {}
 				for option in card.slice(2, 6):
 					assert(not choices.has(option.to_lower()))

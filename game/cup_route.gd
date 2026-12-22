@@ -24,6 +24,7 @@ const ENAMEL = [
 	"008d93",
 	"379343"
 ]
+const CROWN = 27 # Save IDs 8 through 26 belong to the regional medals.
 const FLIGHT_SECONDS = 1.55
 static var codes = Places.all.map(func(place): return place.code)
 
