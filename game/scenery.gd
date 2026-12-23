@@ -1,4 +1,4 @@
-extends "res://game/toys.gd"
+extends "res://game/culture.gd"
 ## Populate the route first, then the open countryside. The same board gets the same scenery.
 var rng = RandomNumberGenerator.new()
 var shores: Array[PackedVector2Array] = []
@@ -10,6 +10,7 @@ var climate = ""
 var scene_order = []
 var code = ""
 var countryside_sites = []
+var cultural_sites = []
 var houses_built = 0
 var house_offset = 0
 
@@ -44,6 +45,18 @@ func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
 		if site != null:
 			local_sites.append(site)
 			occupied.append([site, 0.897])
+	# Use two village-sized sites, away from each other and the animated stops.
+	for j in 2:
+		var anchor = int(points.size() * (.22 if j == 0 else .77))
+		var site = find_site(points, unit, anchor)
+		if site != null:
+			var model = group(self, site)
+			model.rotation.y = .28 if j == 0 else -.28
+			var kind = profiles[code][j + 1]
+			local_model(model, code, kind)
+			assert(model.get_child_count() > 0, code + " " + kind)
+			cultural_sites.append([site, kind])
+			occupied.append([site, .897])
 	# Leave clear ground around the landmarks and the moving pieces.
 	for i in occupied.size():
 		occupied[i] = [occupied[i][0], occupied[i][1] + .67]
@@ -51,7 +64,7 @@ func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
 	if not expanded and shared_coast == null:
 		var sights = [
 			[market, terraces.bind(false), lodge, city],
-			[pagoda, gate, city, terraces.bind(true)],
+			[pagoda, city, terraces.bind(true)],
 			[city, canyon],
 			[tulips, canal_house, pasture],
 		][country]
@@ -61,7 +74,10 @@ func populate(atlas, points, unit, landmarks, layout_seed, shared_coast = null):
 	# Allow at most one settlement per ten spaces. Short cup legs already
 	# have their own flag, monument and four or five moving scenes.
 	if shared_coast == null:
-		scatter(points, unit, 10, .93, village)
+		# Count the two new scenes against the generic village budget.
+		var remaining = ceili((points.size() - 1) / 10.) - cultural_sites.size()
+		if remaining > 0:
+			scatter(points, unit, ceili((points.size() - 1.) / remaining), .93, village)
 	scatter(points, unit, 3 if climate == "dust" else 2, .66, grove)
 	scatter(points, unit, 1, .31, ground_cover)
 	# Keep the same coastal selection and animated scenes for saved layouts.
@@ -100,7 +116,7 @@ func countryside(points, unit, cup):
 			patch.rotation.y = rng.randf_range(-.8, .8)
 			patch.scale = Vector3.ONE * rng.randf_range(.92, 1.18) * patch_scale
 			var roll = rng.randf()
-			if roll < .14 and not cup and houses_built + 2 <= 2 * ceili((points.size() - 1) / 10.):
+			if roll < .14 and not cup and houses_built + 2 <= 2 * (ceili((points.size() - 1) / 10.) - cultural_sites.size()):
 				village(patch)
 			elif roll < .34:
 				low_hills(patch)
@@ -823,17 +839,6 @@ func pagoda(n):
 			PI / 4
 		)
 	cone(n, Vector3.UP * 1.473, 0.077, 0.008, 0.411, "ffc229")
-
-
-func gate(n):
-	for d in [-1, 1]:
-		cone(n, Vector3(0.391 * d, 0.55, 0), 0.075, 0.063, 1.1, "e7351d")
-		cone(n, Vector3(0.391 * d, 0.139, 0), 0.088, 0.083, 0.222, "232e45")
-		ball(n, Vector3(0.524 * d, 0.631, 0), Vector3(0.132, 0.205, 0.135), "ffa32f")
-	for y in [0.78, 1.007]:
-		box(n, Vector3.UP * y, Vector3(1.225, 0.097, 0.12), "cc2e14")
-	box(n, Vector3.UP * 1.102, Vector3(1.34, 0.111, 0.213), "1f2947")
-	box(n, Vector3.UP * 0.89, Vector3(0.124, 0.252, 0.1), "ffc23c")
 
 
 func city(n):

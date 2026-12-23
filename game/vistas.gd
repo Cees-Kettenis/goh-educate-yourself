@@ -1,4 +1,4 @@
-extends "res://game/toys.gd"
+extends "res://game/culture.gd"
 ## The flag is sampled from the same sheet as the picker. Architectural details
 ## use the two main colours of that destination's flag.
 const Destinations = preload("res://game/destinations.gd")
@@ -25,6 +25,12 @@ func flagpole(base, id):
 
 func monument(n, atlas):
 	var code = atlas.style.code
+	var kind = profiles[code][0]
+	if kind != "original":
+		var model = group(n)
+		model.scale = Vector3.ONE * 1.48
+		local_model(model, code, kind)
+		return
 	var tint = atlas.style.trim[0]
 	var second = atlas.style.trim[1]
 	var random = RandomNumberGenerator.new()
@@ -110,30 +116,7 @@ func monument(n, atlas):
 				if j == 2:
 					cone(tower, Vector3.UP * (h + 0.25), 0.09, 0.02, 0.65, "f6e7bb")
 		_:
-			if "Europe" in atlas.style.regions:
-				box(n, Vector3.UP * 0.56, Vector3(1.47, 1.12, 0.82), "ffe1ae")
-				box(n, Vector3(0, 0.37, 0.43), Vector3(0.37, 0.74, 0.08), "633937")
-				for j in 3:
-					var h = random.randf_range(1.15, 1.64) if j != 1 else 1.95
-					var tower = group(n, Vector3((j - 1) * 0.73, 0, -0.41 if j == 1 else 0.29))
-					cone(tower, Vector3.UP * h / 2, 0.36, 0.31, h, "fdd18e", 8)
-					cone(tower, Vector3.UP * (h + 0.34), 0.45, 0, 0.79, tint, 8)
-					box(tower, Vector3(0, h - 0.36, 0.29), Vector3(0.17, 0.29, 0.07), "29435d")
-			else:
-				for j in 3:
-					var h = random.randf_range(0.67, 1.26) if j != 1 else 2.15
-					var peak = group(n, Vector3((j - 1) * 0.77, 0, 0.42 * (1 - j % 2)))
-					var color = ["299856", "647895", "ce7133", "589651"][atlas.theme]
-					cone(peak, Vector3.UP * h / 2, 0.93, 0.14, h, color, 7)
-					cone(
-						peak,
-						Vector3.UP * h * 0.92,
-						0.325,
-						0.12,
-						h * 0.23,
-						["91d741", "fff6f2", "ffcb65", "b8d652"][atlas.theme],
-						7
-					)
+			assert(false, "Missing monument for " + code)
 
 
 func trophy(base, region):

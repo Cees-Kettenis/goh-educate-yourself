@@ -15,10 +15,17 @@ func run():
 	root.add_child(world)
 	var routes = {}
 	var combinations = {}
+	var culture_sets = {}
+	assert(Destinations.culture.size() == Race.COUNTRIES.size())
 	var coasts = {}
 	var min_sea = 10
 	for i in Race.COUNTRIES.size():
 		var d = Destinations.all[i]
+		var profile = Destinations.culture[d.code]
+		assert(profile.size() == 5 and Color.html_is_valid(profile[3]) and Color.html_is_valid(profile[4]))
+		var models = profile.slice(0, 3)
+		assert(not culture_sets.has(models), d.name)
+		culture_sets[models] = true
 		assert(i in Destinations.matches(d.regions[0], d.name))
 		assert(i in Destinations.matches("All", d.code))
 		var game = Race.new()

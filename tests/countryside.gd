@@ -23,6 +23,8 @@ static func inside(sample, rings):
 
 func inspect_land(scenery, points):
 	var sites = scenery.countryside_sites
+	assert(scenery.cultural_sites.size() == 2, scenery.code)
+	assert(scenery.cultural_sites[0][1] != scenery.cultural_sites[1][1])
 	var unit = scenery.scale.x
 	for i in sites.size():
 		var p = sites[i][0]
